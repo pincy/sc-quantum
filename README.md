@@ -1,4 +1,4 @@
-# sc-quantum – Quantum range and flight time analysis (Star Citizen 4.10.2-LIVE)
+# sc-quantum – Quantum range and flight time analysis (Star Citizen 4.10.3-LIVE)
 
 Working directory for a ranking of ships by quantum range, grouped by quantum drive size, plus a flight time
 simulation. All data comes from the Star Citizen Wiki API and is stored locally so the API does not have to be
@@ -16,7 +16,7 @@ queried again.
 
 | Path | Description |
 |---|---|
-| `ships/p1..p12.json` | Ship records from the API (310 entries, version 4.10.2-LIVE.12881860), stored page by page |
+| `ships/p1..p12.json` | Ship records from the API (310 entries, version 4.10.3-LIVE.13165946), stored page by page |
 | `drives/<uuid>.json` | 59 quantum drive modules (all `QuantumDrive` items in the API) |
 | `version.json` | Game version the local data was fetched for |
 | `update_data.py` | Refreshes everything after a patch (fetch, combos, ranking, flight times, table) |
@@ -35,8 +35,10 @@ queried again.
 - Ships: <https://api.star-citizen.wiki/api/v2/vehicles> (30 per page, parameter `page[number]`)
 - Quantum drives: <https://api.star-citizen.wiki/api/v2/items?filter[type]=QuantumDrive&page[size]=100>
   (detail page per item via the `link` field)
-- Version: <https://api.star-citizen.wiki/api/v2/game-versions> (currently 4.10.2-LIVE.12881860, 2026-10-09)
+- Version: <https://api.star-citizen.wiki/api/v2/game-versions> (currently 4.10.3-LIVE.13165946, 2026-11-12)
 - Prices: field `uex_prices.purchase` of the API (data from UEX, <https://uexcorp.space>), community data.
+  When the API returns no purchase prices at all, the generated combinations include every quantum-capable ship
+  with a stock quantum drive; ship prices remain blank in the web table.
 
 The API requires a browser User-Agent (otherwise HTTP 403 on `/api/items/...`).
 The data is not updated automatically. After a new patch run:
@@ -57,14 +59,15 @@ on ships but missing from the item list are fetched via the ship ports. Then it 
 ### Quantum range
 
 ```
-range (Gm) = tank (SCU) / fuel_consumption_scu_per_gm
+range (Gm) = tank (SCU) / quantum_fuel_requirement
 ```
 
 - Tank: `quantum.quantum_fuel_capacity` of the ship (stock loadout).
-- `fuel_consumption_scu_per_gm`: field of the drive (`quantum_drive.fuel_consumption_scu_per_gm`).
+- `quantum_fuel_requirement`: field of the drive (`quantum_drive.quantum_fuel_requirement`).
+  The API's `fuel_consumption_scu_per_gm` is currently scaled incorrectly, while this field equals
+  `fuel_rate × 1,000,000` and preserves the pre-4.10.3 consumption values.
 - The formula reproduces the minimum of the SPViewer span (checked with Cutlass Black, Cutter Rambler,
   Starlancer MAX). The SPViewer maximum (about 20–25 % higher) is unexplained and not used.
-- The field is rounded to 3 decimals in the API. For size 1 (0.004/0.005) the error is large.
   For the Taurus the value therefore differs from SPViewer (385 instead of 350 Gm).
 - The ship field `quantum.quantum_range` used earlier (based on `quantum_fuel_requirement`) does not match
   SPViewer and is not used.
@@ -114,7 +117,7 @@ python3 flighttime.py        # comparison list sorted by total time, writes flig
 
 The comparison combinations are in `COMBOS` (Corsair, C2, 315p, Cutlass Black, C1 Spirit, Constellation variants).
 
-#### Result (seconds, 4.10.2)
+#### Result (seconds, 4.10.3)
 
 | # | Ship + drive | Total |
 |---|---|---|

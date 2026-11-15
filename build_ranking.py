@@ -7,13 +7,14 @@ import json
 rows = json.load(open('combos.json'))
 md = [
     "# Star Citizen 4.10.2-LIVE – Quantum range per ship × quantum drive\n",
-    "Formula: **range (Gm) = QT tank (SCU) / fuel_consumption_scu_per_gm**. This is the lower bound of the SPViewer "
+    "Formula: **range (Gm) = QT tank (SCU) / quantum_fuel_requirement**. This is the lower bound of the SPViewer "
     "range span; the SPViewer maximum is unexplained. Only drives of matching size are combined. Only purchasable "
     "ships (UEX purchase price). Size and tank come from the stock loadout. ★ = stock drive.\n",
     "Sources: ships https://api.star-citizen.wiki/api/v2/vehicles, drives "
     "https://api.star-citizen.wiki/api/v2/items?filter[type]=QuantumDrive (version 4.10.2-LIVE.12881860). "
     "Placeholder drives and the Mauler drive are excluded.\n",
-    "Note: `fuel_consumption_scu_per_gm` is rounded to 3 decimals in the API; for size 1 (0.004/0.005) the error is large.\n",
+    "The API field `fuel_consumption_scu_per_gm` is currently scaled incorrectly; this ranking uses "
+    "`quantum_fuel_requirement` instead.\n",
 ]
 for size in sorted({r['size'] for r in rows}):
     group = sorted((r for r in rows if r['size'] == size), key=lambda r: -r['rng'])

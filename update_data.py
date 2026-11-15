@@ -92,25 +92,36 @@ def build_combos():
             continue
         drives.append(d)
 
+    vehicles = []
+    for f in sorted(os.listdir(f'{ROOT}/ships'), key=lambda n: int(n[1:-5])):
+        vehicles.extend(json.load(open(f'{ROOT}/ships/{f}'))['data'])
+
+    def has_purchase_price(vehicle):
+        return any(p.get('price_buy') for p in (vehicle.get('uex_prices') or {}).get('purchase', []))
+
+    require_purchase_price = any(has_purchase_price(vehicle) for vehicle in vehicles)
+    if not require_purchase_price:
+        print('warning: no UEX ship purchase prices available; including all quantum-capable ships')
+
     ships = {}
-    files = sorted(os.listdir(f'{ROOT}/ships'), key=lambda n: int(n[1:-5]))
-    for f in files:
-        for d in json.load(open(f'{ROOT}/ships/{f}'))['data']:
-            stock = []
-            drive_ports(d.get('ports'), stock)
-            q = d.get('quantum') or {}
-            buy = [p['price_buy'] for p in (d.get('uex_prices') or {}).get('purchase', []) if p.get('price_buy')]
-            if not stock or not d.get('is_spaceship') or not q.get('quantum_fuel_capacity') or not buy:
-                continue
-            ships.setdefault(d['game_name'], dict(name=d['game_name'], size=stock[0]['size'], stock=stock[0]['name'],
-                                                  tank=q['quantum_fuel_capacity'], mass=d['mass_total']))
+    for d in vehicles:
+        stock = []
+        drive_ports(d.get('ports'), stock)
+        q = d.get('quantum') or {}
+        if (not stock or not d.get('is_spaceship') or not q.get('quantum_fuel_capacity')
+                or require_purchase_price and not has_purchase_price(d)):
+            continue
+        ships.setdefault(d['game_name'], dict(name=d['game_name'], size=stock[0]['size'], stock=stock[0]['name'],
+                                              tank=q['quantum_fuel_capacity'], mass=d['mass_total']))
 
     rows = []
     for s in ships.values():
         for d in drives:
             if d['size'] != s['size']:
                 continue
-            c = d['quantum_drive']['fuel_consumption_scu_per_gm']
+            c = d['quantum_drive'].get('quantum_fuel_requirement')
+            if not c:
+                raise RuntimeError(f'missing quantum fuel requirement for drive: {d["name"]}')
             rows.append(dict(**s, qd=d['name'], grade=d['grade'], cls=d['classification_label'], c=c,
                              rng=s['tank'] / c, spd=d['quantum_drive']['modes'][0]['drive_speed'] / 1e6,
                              stk=d['name'] == s['stock']))
@@ -131,7 +142,7 @@ def update_readme():
     text = open(path, encoding='utf-8').read()
     subs = [
         (r'(Star Citizen )\S+(\))', rf'\g<1>{short}\g<2>', 1),
-        (r'(\(\d+ entries, version )[^,)]+(,)', rf'\g<1>{code}\g<2>', 1),
+        (r'(\(\d+ entries, version )[^,)]+(\))', rf'\g<1>{code}\g<2>', 1),
         (r'(\(currently )[^,)]+, [\d-]+(\))', rf'\g<1>{code}, {date}\g<2>', 1),
         (r'(#### Result \(seconds, )[^)]+(\))', rf'\g<1>{base}\g<2>', 1),
     ]
