@@ -2,18 +2,109 @@ import json
 import os
 import tempfile
 import unittest
+from unittest.mock import patch
 
 from database_import import (
     _cached_ship,
     _cached_ships,
+    _cached_drives,
+    _drive_record,
+    _ship_record,
     import_database,
     iter_database_records,
     quantum_range_gm,
     read_database_version,
 )
+import update_data
 
 
 class DatabaseImportTest(unittest.TestCase):
+    def test_legacy_import_helpers_use_active_compact_cache_without_directories(self):
+        with tempfile.TemporaryDirectory() as root:
+            cache = {"schema_version": 1,
+                     "ships": {"ship": {"class_name": "TEST_Ship", "name": "Test Ship", "price": 123},
+                               "removed": {"class_name": "TEST_Removed", "name": "Removed"}},
+                     "drives": {"drive": {"name": "Test Drive", "price": 45}},
+                     "active": {"ships": ["ship"], "drives": ["drive"]}}
+            for name, value in (("data_cache.json", cache),
+                                ("data_origins.json", {"schema_version": 1})):
+                with open(os.path.join(root, name), "w", encoding="utf-8") as file:
+                    json.dump(value, file)
+            exact, aliases, prices = _cached_ships(root)
+            cached = _cached_ship("TEST_Ship", exact, aliases, prices)
+            self.assertEqual(cached["uex_prices"]["purchase"][0]["price_buy"], 123)
+            self.assertNotIn("test_removed", exact)
+            self.assertEqual(_cached_drives(root)["drive"]["uex_prices"]["purchase"][0]["price_buy"], 45)
+
+    def test_partial_ship_and_drive_records_can_be_merged_with_cache(self):
+        ship = {"record_name": "EntityClassDefinition.TEST_Ship", "data": {"Components": [
+            {"_Type_": "VehicleComponentParams"},
+        ]}}
+        self.assertIsNone(_ship_record(ship))
+        self.assertIsNotNone(_ship_record(ship, allow_partial=True))
+        drive = {"record_name": "EntityClassDefinition.QDRV_TEST", "data": {"Components": [
+            {"_Type_": "SAttachableComponentParams",
+             "AttachDef": {"Type": "QuantumDrive", "Size": 1}},
+        ]}}
+        self.assertEqual(_drive_record(drive, None, allow_partial=True)["quantum_drive"]["modes"],
+                         [{"type": "normal_jump"}])
+
+    def test_imports_quantum_tank_hardpoint(self):
+        ship = {
+            "record_name": "EntityClassDefinition.GAMA_Railen",
+            "data": {"Components": [
+                {"_Type_": "VehicleComponentParams"},
+                {"_Type_": "SEntityComponentDefaultLoadoutParams", "loadout": {
+                    "entries": [
+                        {"_Type_": "SItemPortLoadoutEntryParams",
+                         "itemPortName": "hardpoint_quantum_drive",
+                         "entityClassName": "QDRV_TEST"},
+                        {"_Type_": "SItemPortLoadoutEntryParams",
+                         "itemPortName": "hardpoint_quantum_tank",
+                         "entityClassName": "QTNK_TEST"},
+                    ],
+                }},
+            ]},
+        }
+        self.assertEqual(_ship_record(ship)["tank_refs"], ["qtnk_test"])
+
+    def test_includes_railen_without_price_but_not_other_unpriced_ships(self):
+        def ship(class_name, name, price):
+            return {
+                "class_name": class_name,
+                "game_name": name,
+                "is_spaceship": True,
+                "mass_total": 1,
+                "quantum": {"quantum_fuel_capacity": 8.8},
+                "ports": [{"equipped_item": {
+                    "type": "QuantumDrive", "size": 2, "name": "Bolon",
+                }}],
+                "uex_prices": {"purchase": [{"price_buy": price}] if price else []},
+            }
+
+        with tempfile.TemporaryDirectory() as root:
+            from data_cache import _ship, _drive
+            ships = [ship("GAMA_Railen", "Gatac Railen", None),
+                     ship("TEST_Priced", "Priced", 100),
+                     ship("TEST_Unpriced", "Unpriced", None)]
+            drive = {"name": "Bolon", "size": 2, "grade": "C", "classification_label": "Quantum Drive",
+                     "quantum_drive": {"quantum_fuel_consumption_mscu_per_gm": 20,
+                                       "modes": [{"drive_speed": 100000000}]}}
+            cache = {"schema_version": 1, "ships": {str(i): _ship(s) for i, s in enumerate(ships)},
+                     "drives": {"drive": _drive(drive)},
+                     "active": {"ships": ["0", "1", "2"], "drives": ["drive"]}}
+            for name, data in (("data_cache.json", cache),
+                               ("data_origins.json", {"schema_version": 1})):
+                with open(os.path.join(root, name), "w", encoding="utf-8") as file:
+                    json.dump(data, file)
+            with patch.object(update_data, "ROOT", root):
+                update_data.build_combos()
+            with open(os.path.join(root, "combos.json"), encoding="utf-8") as file:
+                rows = json.load(file)
+        self.assertEqual({row["name"] for row in rows}, {"Gatac Railen", "Priced"})
+        railen = next(row for row in rows if row["name"] == "Gatac Railen")
+        self.assertEqual(railen["rng"], 440)
+
     def test_imports_native_records_and_preserves_cached_prices(self):
         ship_id = "11111111-1111-1111-1111-111111111111"
         drive_id = "22222222-2222-2222-2222-222222222222"

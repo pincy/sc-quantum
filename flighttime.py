@@ -1,9 +1,10 @@
 """Flight time simulation: undock -> QT 60 Gm -> target -> gain distance -> QT 3 Gm -> target -> gain distance -> QT 30 Gm -> target.
 
-All inputs come from the persisted API data (ships/, drives/).
+Inputs come from the compact game-data cache.
 The assumptions are documented in README.md.
 """
-import json, glob, os, math, sys
+import json, math, sys
+from data_cache import active_records
 
 UNDOCK_SCM_M = 5_000      # SCM after undocking
 NAV_TO_QT_M = 10_000      # NAV to the quantum point
@@ -87,17 +88,25 @@ def has_flight_data(s):
     return all(sp.get(k) for k in ('scm', 'max', 'zero_to_scm', 'zero_to_max', 'max_to_zero'))
 
 
+def has_drive_flight_data(d):
+    modes = (d.get('quantum_drive') or {}).get('modes') or []
+    if not modes:
+        return False
+    mode = modes[0]
+    return (all(mode.get(k) for k in ('drive_speed', 'stage_one_accel_rate', 'stage_two_accel_rate'))
+            and all(mode.get(k) is not None for k in ('engage_speed', 'spool_up_time', 'cooldown_time')))
+
+
 def load():
+    _, records = active_records('.')
     ships = {}
-    for f in sorted(glob.glob('ships/p*.json')):
-        for s in json.load(open(f))['data']:
-            if has_flight_data(s) or s['game_name'] not in ships:
-                ships.setdefault(s['game_name'], s)
-                if not has_flight_data(ships[s['game_name']]):
-                    ships[s['game_name']] = s
+    for s in records['ships']:
+        if has_flight_data(s) or s['game_name'] not in ships:
+            ships.setdefault(s['game_name'], s)
+            if not has_flight_data(ships[s['game_name']]):
+                ships[s['game_name']] = s
     drives = {}
-    for f in os.listdir('drives'):
-        dr = json.load(open('drives/' + f))['data']
+    for dr in records['drives']:
         drives[dr['name']] = dr
     return ships, drives
 
@@ -140,6 +149,9 @@ if __name__ == '__main__':
             continue
         if not has_flight_data(ships[sn]):
             print('KEINE FLUGDATEN', sn, file=sys.stderr)
+            continue
+        if dn not in drives or not has_drive_flight_data(drives[dn]):
+            print('KEINE ANTRIEBSDATEN', dn, file=sys.stderr)
             continue
         p, info = simulate(ships[sn], drives[dn])
         rows.append((sn, dn, drives[dn]['size'], p, info, sum(p.values())))

@@ -222,7 +222,7 @@ def _loadout_entries(value):
             yield from _loadout_entries(child)
 
 
-def _ship_record(record):
+def _ship_record(record, allow_partial=False):
     data = record.get("data") or {}
     components = data.get("Components") or []
     vehicle = next(
@@ -236,7 +236,7 @@ def _ship_record(record):
          if c.get("_Type_") == "SEntityComponentDefaultLoadoutParams"),
         None,
     )
-    if not loadout:
+    if not loadout and not allow_partial:
         return None
 
     stock_drive = None
@@ -246,9 +246,9 @@ def _ship_record(record):
         reference = _reference_class(entry)
         if port == "hardpoint_quantum_drive":
             stock_drive = reference
-        elif "quantum_fuel" in port:
+        elif "quantum_fuel" in port or port == "hardpoint_quantum_tank":
             tank_refs.append(reference)
-    if not stock_drive or not tank_refs:
+    if (not stock_drive or not tank_refs) and not allow_partial:
         return None
 
     return {
@@ -325,7 +325,7 @@ def _quantum_fuel_consumption(components):
     return amount
 
 
-def _drive_record(record, cached):
+def _drive_record(record, cached, allow_partial=False):
     class_name = _record_class(record)
     if "_template" in class_name.casefold():
         return None
@@ -345,8 +345,9 @@ def _drive_record(record, cached):
     requirement = params.get("quantumFuelRequirement")
     fuel_consumption = _quantum_fuel_consumption(components)
     standard = _jump_mode(params.get("params"), "normal_jump")
-    if not requirement or not standard or "drive_speed" not in standard:
+    if not allow_partial and (not requirement or not standard or "drive_speed" not in standard):
         raise ValueError(f"incomplete quantum-drive data: {class_name}")
+    standard = standard or {"type": "normal_jump"}
 
     result = copy.deepcopy(cached or {})
     uuid = record.get("record_id")
@@ -461,8 +462,15 @@ def _cached_ships(root):
     aliases = {}
     prices_by_name = {}
     seen_prices_by_name = {}
-    for path in sorted(glob.glob(os.path.join(root, "ships", "p*.json"))):
-        for ship in iter_json_data_records(path):
+    if os.path.exists(os.path.join(root, "data_cache.json")):
+        from data_cache import active_records
+        _, records = active_records(root)
+        sources = [records["ships"]]
+    else:
+        sources = (iter_json_data_records(path) for path in sorted(
+            glob.glob(os.path.join(root, "ships", "p*.json"))))
+    for source in sources:
+        for ship in source:
             name = ship.get("game_name")
             cached_prices = ship.get("uex_prices") or {}
             if name:
@@ -490,9 +498,16 @@ def _cached_ships(root):
 
 def _cached_drives(root):
     by_uuid = {}
-    for path in sorted(glob.glob(os.path.join(root, "drives", "*.json"))):
-        with open(path, encoding="utf-8") as source:
-            drive = json.load(source).get("data", {})
+    if os.path.exists(os.path.join(root, "data_cache.json")):
+        from data_cache import active_records
+        _, records = active_records(root)
+        drives = records["drives"]
+    else:
+        drives = []
+        for path in sorted(glob.glob(os.path.join(root, "drives", "*.json"))):
+            with open(path, encoding="utf-8") as source:
+                drives.append(json.load(source).get("data", {}))
+    for drive in drives:
         if drive.get("uuid"):
             by_uuid[drive["uuid"].casefold()] = drive
     return by_uuid
@@ -590,10 +605,32 @@ def _normalise_ship(ship, drive, tank_capacity, exact, aliases, prices_by_name,
     }
 
 
-def import_database(database_path, output_dir, cache_root):
+def _fresh_ship(ship, drive, tank_capacity, flight_characteristics):
+    characteristics = flight_characteristics.get(ship["class_name"].casefold()) or {}
+    return {
+        "uuid": ship["uuid"], "class_name": ship["class_name"],
+        "game_name": _fallback_ship_name(ship.get("game_name_token"), ship["class_name"]),
+        "_generated_name": ship["class_name"] not in SHIP_NAME_OVERRIDES,
+        "is_spaceship": True,
+        "ports": [{"equipped_item": {
+            "type": "QuantumDrive", "uuid": drive["uuid"],
+            "name": drive["name"], "size": drive["size"],
+        }}] if drive else [],
+        "quantum": {"quantum_fuel_capacity": tank_capacity},
+        "mass_total": characteristics.get("mass_kg"),
+        "cargo_capacity": None,
+        "speed": _normalise_speed(None, characteristics),
+        "uex_prices": {},
+    }
+
+
+def import_database(database_path, output_dir, cache_root, fresh_only=False):
     """Write normalized API-compatible data files into output_dir."""
-    exact_ships, ship_aliases, cached_prices = _cached_ships(cache_root)
-    cached_drives = _cached_drives(cache_root)
+    if fresh_only:
+        exact_ships, ship_aliases, cached_prices, cached_drives = {}, {}, {}, {}
+    else:
+        exact_ships, ship_aliases, cached_prices = _cached_ships(cache_root)
+        cached_drives = _cached_drives(cache_root)
     source_ships = []
     drives = {}
     tanks = {}
@@ -601,14 +638,17 @@ def import_database(database_path, output_dir, cache_root):
 
     for array, record in iter_database_records(database_path):
         if array == "ships":
-            ship = _ship_record(record)
+            ship = _ship_record(record, allow_partial=fresh_only)
             if ship:
                 source_ships.append(ship)
         elif array == "quantum_drives":
             drive = _drive_record(
-                record, cached_drives.get((record.get("record_id") or "").casefold())
+                record, cached_drives.get((record.get("record_id") or "").casefold()),
+                allow_partial=fresh_only,
             )
             if drive:
+                if fresh_only:
+                    drive["_generated_name"] = True
                 drives[_record_class(record).casefold()] = drive
         elif array == "quantum_fuel_tanks":
             tank = _tank_record(record)
@@ -623,21 +663,31 @@ def import_database(database_path, output_dir, cache_root):
     missing_tank = 0
     ships = []
     for ship in source_ships:
-        drive = drives.get(ship["stock_drive"])
+        drive = drives.get(ship["stock_drive"]) if ship["stock_drive"] else None
+        unresolved = [ref for ref in ship["tank_refs"] if ref not in tanks]
+        if fresh_only:
+            missing_drive += not bool(drive)
+            missing_tank += bool(unresolved) or not ship["tank_refs"]
+            tank_capacity = (
+                sum(tanks[ref] for ref in ship["tank_refs"])
+                if ship["tank_refs"] and not unresolved else None
+            )
+            ships.append(_fresh_ship(ship, drive, tank_capacity, flight_characteristics))
+            continue
         if not drive:
             missing_drive += 1
             continue
-        unresolved = [ref for ref in ship["tank_refs"] if ref not in tanks]
         if unresolved:
             missing_tank += 1
             continue
         tank_capacity = sum(tanks[ref] for ref in ship["tank_refs"])
         if tank_capacity <= 0:
             continue
-        ships.append(_normalise_ship(
+        normalized = _normalise_ship(
             ship, drive, tank_capacity, exact_ships, ship_aliases, cached_prices,
             flight_characteristics,
-        ))
+        )
+        ships.append(normalized)
 
     if not drives or not tanks or not ships:
         raise ValueError(
@@ -655,13 +705,14 @@ def import_database(database_path, output_dir, cache_root):
             json.dump({"data": drive}, out, ensure_ascii=False)
 
     unmatched_prices = sum(not _has_purchase_price(ship) for ship in ships)
-    print(
-        f"database.json: {len(ships)} ships, {len(drives)} drives, {len(tanks)} quantum fuel tanks; "
-        f"{unmatched_prices} ships without cached purchase prices"
-    )
+    summary = f"database.json: {len(ships)} ships, {len(drives)} drives, {len(tanks)} quantum fuel tanks"
+    if not fresh_only:
+        summary += f"; {unmatched_prices} ships without cached purchase prices"
+    print(summary)
     if missing_drive or missing_tank:
+        action = "imported with missing fields" if fresh_only else "skipped"
         print(
-            f"warning: skipped {missing_drive} ships with unresolved stock drives and "
+            f"warning: {action}: {missing_drive} ships with unresolved stock drives and "
             f"{missing_tank} ships with unresolved quantum fuel tanks"
         )
     return {"ships": len(ships), "drives": len(drives), "tanks": len(tanks)}

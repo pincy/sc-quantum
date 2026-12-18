@@ -48,6 +48,7 @@ body {
 }
 
 a { color: var(--accent); }
+.stale { color: #d97706; cursor: help; font-weight: 700; }
 
 header { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; margin-bottom: .5rem; }
 h1 { margin: 0; font-size: 1.35rem; font-weight: 650; letter-spacing: .01em; }

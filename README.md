@@ -17,8 +17,8 @@ metadata are retained from the local Star Citizen Wiki API cache.
 | Path | Description |
 |---|---|
 | `database.json` | Optional local game-database export with ships, quantum drives and quantum fuel tanks (not committed) |
-| `ships/p*.json` | Normalized ship records, stored in pages |
-| `drives/<uuid>.json` | Normalized quantum-drive records |
+| `data_cache.json` | Compact ship and drive fields and active snapshot, keyed by UUID |
+| `data_origins.json` | Per-field source and original game version |
 | `version.json` | Game version the local data was fetched for |
 | `update_data.py` | Refreshes everything after a patch (fetch, combos, ranking, flight times, table) |
 | `combos.json` | Ship × drive combinations of matching size with range and speed |
@@ -37,7 +37,7 @@ metadata are retained from the local Star Citizen Wiki API cache.
   game-database export.
 - Cached ship and drive metadata, including UEX prices: <https://api.star-citizen.wiki/> and <https://uexcorp.space>.
 - Reference PDF: [IFCS3_0.pdf](https://drive.google.com/file/d/1poxfPYfm32r84G4WWWJ6uK-rU6ijl85g/view).
-- Version: from the Star Citizen API or `database.json` (currently 4.10.3-LIVE.13165946, 2026-11-12).
+- Version: from the Star Citizen API or `database.json` (currently 4.10.3-LIVE.13220821, 2026-11-18).
 - Prices: locally cached `uex_prices.purchase` data (from UEX, <https://uexcorp.space>), community data. A database
   import preserves cached prices for matching ships and drives; new records without a cache entry have no price.
 
@@ -53,10 +53,19 @@ python3 update_data.py --no-fetch  # only rebuild the derived files from the loc
 ```
 
 `update_data.py` downloads API records or imports native ship, quantum-drive, quantum-fuel-tank and flight
-characteristics records into a temporary directory before replacing `ships/` and `drives/`. `--database` works
-offline. It preserves cached prices and supplementary ship metadata, deduplicating repeated price entries. When
+characteristics records into a temporary directory before updating the compact cache. `--database` works
+offline. Both import paths merge missing fields from the compact cache, keyed by ship or drive UUID. Existing
+values keep their original field-level source and version, even across repeated imports; a fresh value replaces
+the cached value. Ships absent from a snapshot remain in the cache but are not added to the generated table.
+Legacy cached fields have an unknown version rather than an assumed one. The website marks values from another
+or an unknown version, including results calculated from those values. Prices are cached as their lowest known
+purchase price; a missing price stays empty. When
 the export contains usable `game_version` metadata, it also updates `version.json` and the README version; if not,
-the existing version is retained. It then rebuilds `combos.json`, `ranking.md`, `flighttime.json` and `web/data.js`.
+the existing version is retained and the current data version is shown as unknown. Outputs are built in the
+temporary directory before replacing the current files. It then rebuilds
+`combos.json`, `ranking.md`, `flighttime.json` and `web/data.js`.
+For an older cache without an active snapshot, `--no-fetch` migrates the snapshot from the old `ships/` and
+`drives/` files; a fresh import also establishes it.
 It needs only the Python standard library.
 
 ## Calculations
@@ -78,11 +87,12 @@ range (Gm) = tank (SCU) * 1,000 / QuantumFuel consumption (mSCU/Gm)
 
 ### Combinations
 
-- Only ships with a stock quantum drive, a tank size and at least one aUEC purchase price (130 ships).
-  Ships that cannot be bought (for example Wikelo specials, Idris, Javelin) are excluded.
+- Ships need a stock quantum drive, a tank size and at least one cached aUEC purchase price. The Gatac Railen
+  is also included without a purchase price; price-dependent filters can still hide it. Other ships without a
+  cached purchase price (for example Wikelo specials, Idris, Javelin) are excluded.
 - The drive size is taken from the stock loadout. Only drives of this size are combined.
 - Excluded: placeholder drive and Mauler drive.
-- If several records share a name, the lowest purchase price over all records is used.
+- If several records share a name, the first eligible record is used in the table; its price is shown.
 
 ### Flight time simulation (`flighttime.py`)
 
@@ -157,10 +167,12 @@ Features:
 
 - Sticky header, virtual rendering (Tabulator), so large tables stay responsive.
 - Sort by clicking the column headers; clicking again toggles the direction.
-  **Shift+click** adds further columns as the next sort keys.
+  **Shift+click** adds further columns as the next sort keys. The default is range descending,
+  then flight total ascending.
 - Dark theme by default, with a light theme toggle (stored in the browser).
 - Frozen Ship column, column groups, grade badges, range bars and a green-to-red color scale for the flight times.
-- Show/hide columns via the *Columns* menu (stored in the browser).
+- Show/hide columns via the *Columns* menu (stored in the browser). Drive speed, cooldown and spool
+  are hidden by default; existing saved column choices take precedence.
 - Filters: search (ship/drive), QD size, grade, minimum cargo, maximum price in million aUEC, stock drive only,
   with price only, complete rows only (hides rows with an empty value in any visible column, so hiding a column
   such as the flight times changes the result). The price limit uses the total price (ship + drive); for a stock drive the ship price.

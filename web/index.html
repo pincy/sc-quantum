@@ -18,15 +18,18 @@
 
 <details class="info">
   <summary>About this data</summary>
-  <p>Range (Gm) = tank / SCU per Gm. Sources:
+  <p>Range (Gm) = tank (SCU) × 1,000 / consumption (mSCU/Gm). Sources:
     <a href="https://api.star-citizen.wiki/api/v2/vehicles">ships</a>,
     <a href="https://api.star-citizen.wiki/api/v2/items?filter[type]=QuantumDrive">modules</a>;
-    prices from UEX (lowest purchase price, community data). Only purchasable ships, only drives of matching size.</p>
+    prices from UEX (lowest purchase price, community data). Ships require a cached purchase price except for
+    the Gatac Railen; drives must match the stock drive size.</p>
   <p>Flight time is a modelled route (undock, NAV, then QT jumps of 60 Gm, 3 Gm and 30 Gm with 30 km approaches)
     based on the API acceleration and speed values, not a measured in-game time; the assumptions are described in the
     <a href="https://github.com/pincy/sc-quantum#readme">README</a>.</p>
   <p>Click a column header to sort (click again: toggle direction). <b>Shift+click</b> adds another column as the next
-    sort key. The price limit uses the total price (ship + drive); for a stock drive the ship price is used.</p>
+    sort key. By default, range is descending and flight time breaks ties in ascending order.
+    The price limit uses the total price (ship + drive); for a stock drive the ship price is used.</p>
+  <p>⚠ marks values that depend on cached data from another or an unknown game version. Hover for details.</p>
 </details>
 
 <div class="toolbar">

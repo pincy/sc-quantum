@@ -1,5 +1,5 @@
 const TEXT = new Set([0, 2, 3, 22]);
-const DEFAULT_SORT = [{ column: 'c5', dir: 'desc' }];
+const DEFAULT_SORT = [{ column: 'c5', dir: 'desc' }, { column: 'c14', dir: 'asc' }];
 const FLIGHT = [14, 15, 16, 17, 18, 19];
 const GROUPS = [
   ['Ship', 'g-combo', [0]],
@@ -36,9 +36,9 @@ HEAD.forEach((_, i) => {
   stats[i] = { min: Math.min(...vals), max: Math.max(...vals) };
 });
 
-const hidden = new Set(JSON.parse(localStorage.getItem('hiddenCols') || '[]'));
+const hidden = new Set(JSON.parse(localStorage.getItem('hiddenCols') ?? '["c6","c7","c8"]'));
 
-function formatter(i) {
+function valueFormatter(i) {
   if (i === 3) return cell => {
     const v = cell.getValue() || '';
     const [g, cls] = v.split(' - ');
@@ -56,7 +56,17 @@ function formatter(i) {
     return `<span class="heat" style="background:hsla(${Math.round(140 * (1 - t))},70%,50%,.22)">${fmt(v)}</span>`;
   };
   if (i === 22) return cell => cell.getValue() ? '<span class="stock-mark">✓</span>' : '';
-  return cell => { const v = cell.getValue(); return v === null ? '' : fmt(v); };
+  return cell => { const v = cell.getValue(); return v === null ? '' : esc(fmt(v)); };
+}
+
+function formatter(i) {
+  const render = valueFormatter(i);
+  return cell => {
+    const content = render(cell);
+    const warnings = cell.getRow().getData()._warnings?.[i];
+    if (!warnings || cell.getValue() === null || cell.getValue() === '') return content;
+    return `${content}<span class="stale" title="${esc(warnings.join('\n'))}" aria-label="Cached data from another or unknown version"> ⚠</span>`;
+  };
 }
 
 const columns = GROUPS.map(([title, cssClass, idx]) => ({
@@ -68,14 +78,17 @@ const columns = GROUPS.map(([title, cssClass, idx]) => ({
     field: 'c' + i,
     visible: !hidden.has('c' + i),
     sorter: TEXT.has(i) ? 'string' : 'number',
-    sorterParams: { alwaysEmptyLast: true },
+    sorterParams: { alignEmptyValues: 'bottom' },
     headerSortStartingDir: TEXT.has(i) ? 'asc' : 'desc',
     hozAlign: i === 22 ? 'center' : TEXT.has(i) ? 'left' : 'right',
     formatter: formatter(i),
   })),
 }));
 
-const data = ROWS.map(r => Object.fromEntries(r.map((v, i) => ['c' + i, v])));
+const data = ROWS.map((r, index) => ({
+  ...Object.fromEntries(r.map((v, i) => ['c' + i, v])),
+  _warnings: typeof META === 'undefined' ? {} : META[index],
+}));
 
 const table = new Tabulator('#table', {
   data,
@@ -83,6 +96,7 @@ const table = new Tabulator('#table', {
   height: '72vh',
   layout: 'fitDataFill',
   columnHeaderSortMulti: true,
+  sortOrderReverse: true,
   initialSort: DEFAULT_SORT,
 });
 
@@ -99,7 +113,7 @@ function applyFilters() {
   table.setFilter(d => {
     if (size && d.c1 != size) return false;
     if (grades.size && !grades.has((d.c3 || '').charAt(0))) return false;
-    if (d.c9 < c) return false;
+    if (c > 0 && (d.c9 === null || d.c9 < c)) return false;
     if (st && !d.c22) return false;
     if (pr && d.c13 === null) return false;
     if (complete && visibleFields().some(f => d[f] === null)) return false;
