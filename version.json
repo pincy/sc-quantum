@@ -1,6 +1,6 @@
 {
- "code": "4.10.3-LIVE.13165946",
+ "code": "4.10.3-LIVE.13220821",
  "channel": "live",
- "released_at": "2026-11-12T00:00:00+00:00",
- "is_default": true
+ "is_default": true,
+ "released_at": "2026-11-18T00:00:00+00:00"
 }

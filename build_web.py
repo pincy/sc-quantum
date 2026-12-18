@@ -1,7 +1,7 @@
 import json, glob, os
 import flighttime
 
-HDR = ["Ship", "QD size", "Quantum drive", "Grade", "SCU/Gm", "Range Gm", "Speed Mm/s",
+HDR = ["Ship", "QD size", "Quantum drive", "Grade", "mSCU/Gm", "Range Gm", "Speed Mm/s",
        "Cooldown s", "Spool s", "Cargo SCU", "SCM m/s", "Ship aUEC", "Drive aUEC", "Total aUEC",
        "Flight total s", "QT 60 Gm s", "QT 3 Gm s", "QT 30 Gm s", "Spool+wait s", "Short-range s",
        "Tank SCU", "Mass t", "Stock"]
@@ -25,11 +25,15 @@ ships = {}
 for f in sorted(glob.glob('ships/p*.json')):
     for d in json.load(open(f))['data']:
         b = prices(d)
-        s = ships.setdefault(d['game_name'], dict(price=None, cargo=0, scm=0, priced=False))
+        s = ships.setdefault(d['game_name'], dict(price=None, cargo=0, scm=None, priced=False))
         if b:
             s['price'] = min(b) if s['price'] is None else min(s['price'], min(b))
+        scm = (d.get('speed') or {}).get('scm')
         if b and not s['priced'] or not s.get('seen'):
-            s.update(cargo=d['cargo_capacity'] or 0, scm=d['speed']['scm'], priced=bool(b), seen=True)
+            s.update(cargo=d['cargo_capacity'] or 0,
+                     scm=scm if scm is not None else s['scm'], priced=bool(b), seen=True)
+        elif s['scm'] is None and scm is not None:
+            s['scm'] = scm
 
 raw_ships, raw_drives = flighttime.load()
 rows = []

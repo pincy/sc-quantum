@@ -1,8 +1,8 @@
 # sc-quantum – Quantum range and flight time analysis (Star Citizen 4.10.3-LIVE)
 
 Working directory for a ranking of ships by quantum range, grouped by quantum drive size, plus a flight time
-simulation. All data comes from the Star Citizen Wiki API and is stored locally so the API does not have to be
-queried again.
+simulation. Game data can be imported from a local `database.json` export; UEX prices and supplementary ship
+metadata are retained from the local Star Citizen Wiki API cache.
 
 > **Note:** This project was generated 100% by AI (GitHub Copilot CLI). Results have not been independently
 > verified; see [Known limitations](#known-limitations).
@@ -16,11 +16,12 @@ queried again.
 
 | Path | Description |
 |---|---|
-| `ships/p1..p12.json` | Ship records from the API (310 entries, version 4.10.3-LIVE.13165946), stored page by page |
-| `drives/<uuid>.json` | 59 quantum drive modules (all `QuantumDrive` items in the API) |
+| `database.json` | Optional local game-database export with ships, quantum drives and quantum fuel tanks (not committed) |
+| `ships/p*.json` | Normalized ship records, stored in pages |
+| `drives/<uuid>.json` | Normalized quantum-drive records |
 | `version.json` | Game version the local data was fetched for |
 | `update_data.py` | Refreshes everything after a patch (fetch, combos, ranking, flight times, table) |
-| `combos.json` | All ship × drive combinations of matching size (2532) with range and speed |
+| `combos.json` | Ship × drive combinations of matching size with range and speed |
 | `build_ranking.py` | Generates `ranking.md` from `combos.json` |
 | `ranking.md` | Ranking as Markdown, per size sorted by range |
 | `flighttime.py` | Flight time simulation (module and command line) |
@@ -32,13 +33,13 @@ queried again.
 
 ## Data sources
 
-- Ships: <https://api.star-citizen.wiki/api/v2/vehicles> (30 per page, parameter `page[number]`)
-- Quantum drives: <https://api.star-citizen.wiki/api/v2/items?filter[type]=QuantumDrive&page[size]=100>
-  (detail page per item via the `link` field)
-- Version: <https://api.star-citizen.wiki/api/v2/game-versions> (currently 4.10.3-LIVE.13165946, 2026-11-12)
-- Prices: field `uex_prices.purchase` of the API (data from UEX, <https://uexcorp.space>), community data.
-  When the API returns no purchase prices at all, the generated combinations include every quantum-capable ship
-  with a stock quantum drive; ship prices remain blank in the web table.
+- Ships, quantum drives, quantum fuel tanks and flight characteristics: the optional local `database.json`
+  game-database export.
+- Cached ship and drive metadata, including UEX prices: <https://api.star-citizen.wiki/> and <https://uexcorp.space>.
+- Reference PDF: [IFCS3_0.pdf](https://drive.google.com/file/d/1poxfPYfm32r84G4WWWJ6uK-rU6ijl85g/view).
+- Version: from the Star Citizen API or `database.json` (currently 4.10.3-LIVE.13220821, 2026-11-18).
+- Prices: locally cached `uex_prices.purchase` data (from UEX, <https://uexcorp.space>), community data. A database
+  import preserves cached prices for matching ships and drives; new records without a cache entry have no price.
 
 The API requires a browser User-Agent (otherwise HTTP 403 on `/api/items/...`).
 The data is not updated automatically. After a new patch run:
@@ -46,31 +47,34 @@ The data is not updated automatically. After a new patch run:
 ```
 cd sc-quantum
 python3 update_data.py             # fetch from the API and rebuild everything
+python3 update_data.py --database  # import ./database.json and rebuild everything
+python3 update_data.py --database /path/to/database.json
 python3 update_data.py --no-fetch  # only rebuild the derived files from the local data
 ```
 
-`update_data.py` downloads all ship pages and quantum drives into a temporary directory and replaces `ships/`,
-`drives/` and `version.json` only if every request succeeded (failed requests are retried). Drives that are equipped
-on ships but missing from the item list are fetched via the ship ports. Then it updates the version in `README.md` (from `version.json`) and rebuilds `combos.json`,
-`ranking.md`, `flighttime.json` and `web/data.js`. It needs only the Python standard library.
+`update_data.py` downloads API records or imports native ship, quantum-drive, quantum-fuel-tank and flight
+characteristics records into a temporary directory before replacing `ships/` and `drives/`. `--database` works
+offline. It preserves cached prices and supplementary ship metadata, deduplicating repeated price entries. When
+the export contains usable `game_version` metadata, it also updates `version.json` and the README version; if not,
+the existing version is retained. It then rebuilds `combos.json`, `ranking.md`, `flighttime.json` and `web/data.js`.
+It needs only the Python standard library.
 
 ## Calculations
 
 ### Quantum range
 
 ```
-range (Gm) = tank (SCU) / quantum_fuel_requirement
+range (Gm) = tank (SCU) * 1,000 / QuantumFuel consumption (mSCU/Gm)
 ```
 
 - Tank: `quantum.quantum_fuel_capacity` of the ship (stock loadout).
-- `quantum_fuel_requirement`: field of the drive (`quantum_drive.quantum_fuel_requirement`).
-  The API's `fuel_consumption_scu_per_gm` is currently scaled incorrectly, while this field equals
-  `fuel_rate × 1,000,000` and preserves the pre-4.10.3 consumption values.
-- The formula reproduces the minimum of the SPViewer span (checked with Cutlass Black, Cutter Rambler,
-  Starlancer MAX). The SPViewer maximum (about 20–25 % higher) is unexplained and not used.
-  For the Taurus the value therefore differs from SPViewer (385 instead of 350 Gm).
-- The ship field `quantum.quantum_range` used earlier (based on `quantum_fuel_requirement`) does not match
-  SPViewer and is not used.
+- Drive consumption: `ItemResourceDeltaConsumption` in the drive's `Travelling` state, for resource
+  `QuantumFuel`, using `resourceAmountPerSecond.microResourceUnits`. A value of 20 means 20 mSCU/Gm.
+- The API path reads the matching `resource_network.states[Travelling].deltas[QuantumFuel].rate` and scales
+  it by 1,000,000 to the same mSCU/Gm value. If neither source provides this rate, `quantum_fuel_requirement`
+  is converted to mSCU/Gm as a compatibility fallback.
+- The formula now produces an estimated range from the drive's per-distance fuel consumption. It has not yet
+  been revalidated against SPViewer or other range calculators.
 
 ### Combinations
 
@@ -95,9 +99,12 @@ Assumptions:
 - Acceleration SCM = `scm / zero_to_scm`, NAV = `max / zero_to_max`, braking = `max / max_to_zero`.
   These are the API fields `speed.*`. Constant acceleration.
 - NAV mode is assumed to run at `speed.max`.
-- QT: stage 1 up to `engage_speed` with `stage_one_accel_rate`, stage 2 up to `drive_speed` with
-  `stage_two_accel_rate`. Braking is assumed to mirror acceleration (the API gives no values).
-  If the distance is too short for top speed, the peak speed is calculated.
+- QT follows the empirical [quantum-travel model](https://starcitizen.tools/Guide:Quantum_travel_mechanics):
+  stage 1 accelerates constantly to `engage_speed`; stage 2 ramps acceleration linearly from
+  `stage_one_accel_rate` to `stage_two_accel_rate`. Deceleration mirrors acceleration. For short jumps, the
+  model accelerates through half the distance and then mirrors the profile; longer jumps add a cruise phase.
+- The [drive-performance guide](https://starcitizen.tools/Guide:Quantum_drive_performance) ranks drives by
+  time-to-distance. This project's route is a custom multi-jump scenario, not that guide's ranking score.
 - The drive spool time (`spool_up_time`) counts in full before each jump.
   In game it can partly overlap with the approach, so the result is rather conservative.
 - Drive cooldown: only the waiting time left after approach and distance gaining is counted.
@@ -164,7 +171,7 @@ Columns (in this order):
 | Columns | Content |
 |---|---|
 | Ship, QD size, Quantum drive, Grade | The combination; Grade is the letter plus drive class (Civ, Ind, Mil, Sta, Com), e.g. `A - Mil` |
-| SCU/Gm, Range Gm | Range calculation |
+| mSCU/Gm, Range Gm | QuantumFuel consumption and calculated range |
 | Speed Mm/s, Cooldown s, Spool s | Drive values |
 | Cargo SCU, SCM m/s | Ship values |
 | Ship aUEC, Drive aUEC, Total aUEC | Lowest UEX purchase prices |
@@ -174,13 +181,16 @@ Columns (in this order):
 | **Short-range s** | SCM, NAV, 3 × approach and 2 × gaining distance |
 | Tank SCU, Mass t, Stock | Quantum fuel tank, ship mass including loadout, ✓ = the drive is the ship's stock drive |
 
-The flight time columns are calculated for all combinations. For ships without complete flight data in the API
-(Aopoa Khartu-al, Aopoa San'tok.yāi, Drake Herald, Esperia Prowler Utility) they are empty.
+The flight time columns are calculated for combinations with complete flight data. Cells remain empty when
+required acceleration or braking-time values are missing from both the database export and API cache.
 
 ## Known limitations
 
 - Community data (wiki API, UEX), not official. Prices and values change with patches.
-- No comparison with Erkul or SPViewer except for the four reference ships. The SPViewer range maximum is unexplained.
-  The SPViewer API (`data.spviewer.eu/spvapi`) requires a token and is not used.
+- The quantum-travel model is empirically derived from Alpha 4.10.0 position data, not an official CIG formula.
+- The new range formula based on `ItemResourceDeltaConsumption` has not yet been validated against SPViewer or
+  other calculators. The SPViewer API (`data.spviewer.eu/spvapi`) requires a token and is not used.
 - According to the API the Avenger Stalker has 0 SCU cargo (only 0.71 SCU vehicle inventory); not verified.
 - Ship size (QD size) comes from the stock loadout. Whether a ship can take other sizes is not checked.
+- No size-based estimate is currently used for missing `max_to_zero` values. A future fallback may approximate it
+  from `zero_to_max`, but observed ratios vary substantially and any such value must be marked as estimated.

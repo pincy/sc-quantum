@@ -22,7 +22,6 @@ COMBOS = [  # (ship game_name, drive)
     ("RSI Constellation Mk IV Andromeda", "SunFire"),
     ("RSI Constellation Mk IV Aquila", "SunFire"),
     ("RSI Constellation Mk IV Phoenix", "SunFire"),
-    ("RSI Constellation Mk IV Phoenix Emerald", "SunFire"),
     ("RSI Constellation Mk IV Taurus", "SunFire"),
     ("RSI Constellation Mk V Centaurus", "SunFire"),
 ]
@@ -50,19 +49,37 @@ def move(dist, v0, vmax, a_up, a_down=None, stop=True):
 
 
 def qt_time(dist, d):
-    """QT flight: two acceleration stages, braking mirrors acceleration."""
+    """QT flight: ramped two-stage acceleration, with mirrored deceleration."""
     v_e, v_max = d["engage_speed"], d["drive_speed"]
     a1, a2 = d["stage_one_accel_rate"], d["stage_two_accel_rate"]
     t1, d1 = accel_run(0, v_e, a1)
-    t2, d2 = accel_run(v_e, v_max, a2)
-    if 2 * (d1 + d2) <= dist:
-        return 2 * (t1 + t2) + (dist - 2 * (d1 + d2)) / v_max, v_max
+    t2 = 2 * (v_max - v_e) / (a1 + a2)
+    d2 = v_e * t2 + 0.5 * a1 * t2**2 + (a2 - a1) * t2**2 / 6
+    accel_distance = d1 + d2
+    if 2 * accel_distance <= dist:
+        return 2 * (t1 + t2) + (dist - 2 * accel_distance) / v_max, v_max
+
     half = dist / 2
     if half <= d1:
         v = math.sqrt(2 * a1 * half)
         return 2 * v / a1, v
-    v = math.sqrt(v_e * v_e + 2 * a2 * (half - d1))
-    return 2 * (t1 + (v - v_e) / a2), v
+
+    target_distance = half - d1
+    low, high = 0.0, t2
+    for _ in range(60):
+        stage_time = (low + high) / 2
+        stage_distance = (
+            v_e * stage_time
+            + 0.5 * a1 * stage_time**2
+            + (a2 - a1) * stage_time**3 / (6 * t2)
+        )
+        if stage_distance < target_distance:
+            low = stage_time
+        else:
+            high = stage_time
+    stage_time = (low + high) / 2
+    peak_speed = v_e + a1 * stage_time + (a2 - a1) * stage_time**2 / (2 * t2)
+    return 2 * (t1 + stage_time), peak_speed
 
 
 def has_flight_data(s):
@@ -120,6 +137,9 @@ if __name__ == '__main__':
     for sn, dn in COMBOS:
         if sn not in ships:
             print('FEHLT', sn, file=sys.stderr)
+            continue
+        if not has_flight_data(ships[sn]):
+            print('KEINE FLUGDATEN', sn, file=sys.stderr)
             continue
         p, info = simulate(ships[sn], drives[dn])
         rows.append((sn, dn, drives[dn]['size'], p, info, sum(p.values())))

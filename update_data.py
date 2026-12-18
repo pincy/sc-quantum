@@ -1,15 +1,23 @@
-"""Refreshes the local data base after a Star Citizen patch.
+"""Refreshes local data after a Star Citizen patch.
 
 Steps:
   1. Fetch all ships (ships/pN.json) and all quantum drives (drives/<uuid>.json) from the Star Citizen Wiki API.
      Data is downloaded into a temporary directory first; the old data is only replaced if everything succeeded.
+     Alternatively, import ships, quantum drives and quantum fuel tanks from a local database.json export.
   2. Rebuild combos.json (ship x drive of matching size).
   3. Regenerate ranking.md, flighttime.json and web/data.js.
   4. Write the game version from version.json into README.md (title, contents, data sources, result heading).
 
-Usage:  python3 update_data.py [--no-fetch]   (--no-fetch only rebuilds the derived files)
+Usage:  python3 update_data.py [--database [PATH] | --no-fetch]
 """
-import json, os, shutil, subprocess, sys, tempfile, time, urllib.request
+import argparse, json, os, shutil, subprocess, sys, tempfile, time, urllib.request
+from database_import import (
+    has_explicit_quantum_fuel_consumption,
+    import_database,
+    quantum_fuel_consumption_mscu_per_gm,
+    quantum_range_gm,
+    read_database_version,
+)
 
 API = 'https://api.star-citizen.wiki/api'
 HEADERS = {'User-Agent': 'Mozilla/5.0 (sc-quantum updater)'}
@@ -69,11 +77,12 @@ def fetch_all(tmp):
     return default
 
 
-def swap(tmp):
+def swap(tmp, include_version=True):
     for name in ('ships', 'drives'):
         shutil.rmtree(f'{ROOT}/{name}', ignore_errors=True)
         shutil.move(f'{tmp}/{name}', f'{ROOT}/{name}')
-    shutil.move(f'{tmp}/version.json', f'{ROOT}/version.json')
+    if include_version:
+        shutil.move(f'{tmp}/version.json', f'{ROOT}/version.json')
 
 
 def drive_ports(ports, out):
@@ -115,18 +124,29 @@ def build_combos():
                                               tank=q['quantum_fuel_capacity'], mass=d['mass_total']))
 
     rows = []
+    legacy_fallback_drives = set()
     for s in ships.values():
         for d in drives:
             if d['size'] != s['size']:
                 continue
-            c = d['quantum_drive'].get('quantum_fuel_requirement')
+            quantum_drive = d['quantum_drive']
+            resource_network = d.get('resource_network')
+            c = quantum_fuel_consumption_mscu_per_gm(quantum_drive, resource_network)
             if not c:
-                raise RuntimeError(f'missing quantum fuel requirement for drive: {d["name"]}')
+                raise RuntimeError(f'missing QuantumFuel consumption for drive: {d["name"]}')
+            if not has_explicit_quantum_fuel_consumption(quantum_drive, resource_network):
+                legacy_fallback_drives.add(d['name'])
             rows.append(dict(**s, qd=d['name'], grade=d['grade'], cls=d['classification_label'], c=c,
-                             rng=s['tank'] / c, spd=d['quantum_drive']['modes'][0]['drive_speed'] / 1e6,
+                             rng=quantum_range_gm(s['tank'], quantum_drive, resource_network),
+                             spd=quantum_drive['modes'][0]['drive_speed'] / 1e6,
                              stk=d['name'] == s['stock']))
     json.dump(rows, open(f'{ROOT}/combos.json', 'w'))
     print(f'combos.json: {len(ships)} ships, {len(drives)} drives, {len(rows)} combinations')
+    if legacy_fallback_drives:
+        print(
+            f'warning: {len(legacy_fallback_drives)} drives lack ItemResourceDeltaConsumption '
+            'QuantumFuel data; converted quantum_fuel_requirement to mSCU/Gm as a fallback'
+        )
 
 
 def update_readme():
@@ -142,7 +162,6 @@ def update_readme():
     text = open(path, encoding='utf-8').read()
     subs = [
         (r'(Star Citizen )\S+(\))', rf'\g<1>{short}\g<2>', 1),
-        (r'(\(\d+ entries, version )[^,)]+(\))', rf'\g<1>{code}\g<2>', 1),
         (r'(\(currently )[^,)]+, [\d-]+(\))', rf'\g<1>{code}, {date}\g<2>', 1),
         (r'(#### Result \(seconds, )[^)]+(\))', rf'\g<1>{base}\g<2>', 1),
     ]
@@ -156,7 +175,35 @@ def update_readme():
 
 def main():
     os.chdir(ROOT)
-    if '--no-fetch' not in sys.argv:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--no-fetch', action='store_true', help='only rebuild derived files')
+    parser.add_argument(
+        '--database', nargs='?', const=os.path.join(ROOT, 'database.json'), metavar='PATH',
+        help='import native game data from PATH (defaults to database.json)',
+    )
+    args = parser.parse_args()
+    if args.no_fetch and args.database:
+        parser.error('--no-fetch and --database cannot be used together')
+
+    if args.database:
+        tmp = tempfile.mkdtemp(prefix='sc-update-', dir=ROOT)
+        try:
+            path = os.path.abspath(args.database)
+            if not os.path.isfile(path):
+                raise FileNotFoundError(f'database file not found: {path}')
+            version = read_database_version(path)
+            import_database(path, tmp, ROOT)
+            if version:
+                with open(f'{tmp}/version.json', 'w', encoding='utf-8') as out:
+                    json.dump(version, out, indent=1)
+            swap(tmp, include_version=version is not None)
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+        if version:
+            print('data version:', version['code'])
+        else:
+            print('version.json unchanged (no usable game_version metadata in database.json)')
+    elif not args.no_fetch:
         tmp = tempfile.mkdtemp(prefix='sc-update-', dir=ROOT)
         try:
             version = fetch_all(tmp)
@@ -164,7 +211,8 @@ def main():
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
         print('data version:', version['code'])
-    update_readme()
+    if not args.database or version:
+        update_readme()
     build_combos()
     for script in ('build_ranking.py', 'flighttime.py', 'build_web.py'):
         print('running', script)
