@@ -37,7 +37,7 @@ metadata are retained from the local Star Citizen Wiki API cache.
   game-database export.
 - Cached ship and drive metadata, including UEX prices: <https://api.star-citizen.wiki/> and <https://uexcorp.space>.
 - Reference PDF: [IFCS3_0.pdf](https://drive.google.com/file/d/1poxfPYfm32r84G4WWWJ6uK-rU6ijl85g/view).
-- Version: from the Star Citizen API or `database.json` (currently 4.10.3-LIVE.13220821, 2026-11-18).
+- Version: from the Star Citizen API or `database.json` (currently 4.10.3-LIVE.13165946, 2026-11-12).
 - Prices: locally cached `uex_prices.purchase` data (from UEX, <https://uexcorp.space>), community data. A database
   import preserves cached prices for matching ships and drives; new records without a cache entry have no price.
 
