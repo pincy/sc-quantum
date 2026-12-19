@@ -24,6 +24,7 @@ API = 'https://api.star-citizen.wiki/api'
 HEADERS = {'User-Agent': 'Mozilla/5.0 (sc-quantum updater)'}
 ROOT = os.path.dirname(os.path.abspath(__file__))
 EXCLUDED_DRIVES = {'Mauler Quantum Drive'}
+EXCLUDED_DRIVE_CLASSES = {'qdrv_s04_vncl_mauler', 'qdrv_aegs_s04_javelin_scitem'}
 INCLUDE_WITHOUT_PRICE = {'gama_railen'}
 
 
@@ -98,7 +99,8 @@ def build_combos():
     _, records = active_records(ROOT)
     drives = []
     for d in records['drives']:
-        if not d.get('name') or 'PLACEHOLDER' in d['name'] or d['name'] in EXCLUDED_DRIVES:
+        if (not d.get('name') or 'PLACEHOLDER' in d['name'] or d['name'] in EXCLUDED_DRIVES
+                or (d.get('class_name') or '').casefold() in EXCLUDED_DRIVE_CLASSES):
             continue
         drives.append(d)
 

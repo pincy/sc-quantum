@@ -139,8 +139,8 @@ def _merge(old, old_origins, fresh, version, source, generated_name=False):
     for field, value in fresh.items():
         if value is None or value == "":
             continue
-        if generated_name and values.get(field) and (
-                field in ("name", "stock_name") or value == "Unknown"):
+        if values.get(field) and (value == "Unknown" or
+                                  generated_name and field in ("name", "stock_name")):
             continue
         values[field] = value
         origins[field] = {"version": version, "source": source}

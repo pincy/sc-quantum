@@ -1,4 +1,4 @@
-# sc-quantum – Quantum range and flight time analysis (Star Citizen 4.10.3-LIVE)
+# sc-quantum – Quantum range and flight time analysis (Star Citizen 5.0.0-LIVE)
 
 Working directory for a ranking of ships by quantum range, grouped by quantum drive size, plus a flight time
 simulation. Game data can be imported from a local `database.json` export; UEX prices and supplementary ship
@@ -37,7 +37,7 @@ metadata are retained from the local Star Citizen Wiki API cache.
   game-database export.
 - Cached ship and drive metadata, including UEX prices: <https://api.star-citizen.wiki/> and <https://uexcorp.space>.
 - Reference PDF: [IFCS3_0.pdf](https://drive.google.com/file/d/1poxfPYfm32r84G4WWWJ6uK-rU6ijl85g/view).
-- Version: from the Star Citizen API or `database.json` (currently 4.10.3-LIVE.13220821, 2026-11-18).
+- Version: from the Star Citizen API or `database.json` (currently 5.0.0-LIVE.13468618, 2026-12-18).
 - Prices: locally cached `uex_prices.purchase` data (from UEX, <https://uexcorp.space>), community data. A database
   import preserves cached prices for matching ships and drives; new records without a cache entry have no price.
 
@@ -59,8 +59,10 @@ values keep their original field-level source and version, even across repeated 
 the cached value. Ships absent from a snapshot remain in the cache but are not added to the generated table.
 Legacy cached fields have an unknown version rather than an assumed one. The website marks values from another
 or an unknown version, including results calculated from those values. Prices are cached as their lowest known
-purchase price; a missing price stays empty. When
-the export contains usable `game_version` metadata, it also updates `version.json` and the README version; if not,
+purchase price; a missing price stays empty. When the database export provides resolved English names or
+quantum-drive classes, those fields are refreshed;
+obvious generated ship names and missing drive classes retain existing cached values.
+When the export contains usable `game_version` metadata, it also updates `version.json` and the README version; if not,
 the existing version is retained and the current data version is shown as unknown. Outputs are built in the
 temporary directory before replacing the current files. It then rebuilds
 `combos.json`, `ranking.md`, `flighttime.json` and `web/data.js`.
@@ -134,7 +136,7 @@ python3 flighttime.py        # comparison list sorted by total time, writes flig
 
 The comparison combinations are in `COMBOS` (Corsair, C2, 315p, Cutlass Black, C1 Spirit, Constellation variants).
 
-#### Result (seconds, 4.10.3)
+#### Result (seconds, 5.0.0)
 
 | # | Ship + drive | Total |
 |---|---|---|

@@ -1,4 +1,5 @@
 import json
+import io
 import os
 import tempfile
 import unittest
@@ -9,6 +10,8 @@ from database_import import (
     _cached_ships,
     _cached_drives,
     _drive_record,
+    _fresh_ship,
+    _JsonStream,
     _ship_record,
     import_database,
     iter_database_records,
@@ -16,9 +19,88 @@ from database_import import (
     read_database_version,
 )
 import update_data
+from data_cache import _merge, merge_import
 
 
 class DatabaseImportTest(unittest.TestCase):
+    def test_stream_reads_numbers_across_chunk_boundaries(self):
+        source = '{"other":[-12.345e+6,0.12,1234567],"game_version":' \
+                 '{"available":true,"release_version":"5.0.0","requested_p4_change_num":"42"}}'
+        with tempfile.TemporaryDirectory() as root:
+            path = os.path.join(root, "database.json")
+            with open(path, "w", encoding="utf-8") as file:
+                file.write(source)
+            for size in range(1, 21):
+                with self.subTest(chunk_size=size), patch("database_import.CHUNK_SIZE", size):
+                    self.assertEqual(read_database_version(path)["code"], "5.0.0-LIVE.42")
+                    stream = _JsonStream(io.StringIO("-12.345e+6,"))
+                    self.assertEqual(stream.read_value(), -12.345e+6)
+                    self.assertEqual(stream.peek(), ",")
+
+    def test_fresh_export_names_and_drive_class_update_provenance(self):
+        ship = {"record_id": "ship", "record_name": "EntityClassDefinition.TEST_Ship",
+                "english_name": "New Ship", "data": {"Components": [
+                    {"_Type_": "VehicleComponentParams", "vehicleName": "@vehicle_NameTEST_Ship"},
+                    {"_Type_": "SEntityComponentDefaultLoadoutParams", "loadout": {"entries": [
+                        {"_Type_": "SItemPortLoadoutEntryParams", "itemPortName": "hardpoint_quantum_drive",
+                         "entityClassName": "QDRV_TEST"},
+                        {"_Type_": "SItemPortLoadoutEntryParams", "itemPortName": "hardpoint_quantum_tank",
+                         "entityClassName": "QTNK_TEST"},
+                    ]}},
+                ]}}
+        drive = {"record_id": "drive", "record_name": "EntityClassDefinition.QDRV_TEST",
+                 "english_name": "New Drive", "item_class": "Military", "data": {"Components": [
+                     {"_Type_": "SAttachableComponentParams",
+                      "AttachDef": {"Type": "QuantumDrive", "Size": 1, "Grade": 1}},
+                 ]}}
+        tank = {"record_name": "EntityClassDefinition.QTNK_TEST", "data": {"Components": [
+            {"_Type_": "SAttachableComponentParams", "AttachDef": {"Type": "QuantumFuelTank"}},
+            {"_Type_": "ResourceContainer", "capacity": {"standardCargoUnits": 1}},
+        ]}}
+        with tempfile.TemporaryDirectory() as root, tempfile.TemporaryDirectory() as output:
+            cache = {"schema_version": 1, "ships": {"ship": {"name": "Old Ship"}},
+                     "drives": {"drive": {"name": "Old Drive", "class": "Civilian"}}}
+            old_origin = {"version": "4.10", "source": "api"}
+            origins = {"schema_version": 1, "ships": {"ship": {"name": old_origin}},
+                       "drives": {"drive": {"name": old_origin, "class": old_origin}}}
+            for name, value in (("data_cache.json", cache), ("data_origins.json", origins)):
+                with open(os.path.join(root, name), "w", encoding="utf-8") as file:
+                    json.dump(value, file)
+            path = os.path.join(root, "database.json")
+            with open(path, "w", encoding="utf-8") as file:
+                json.dump({"ships": [ship], "quantum_drives": [drive], "quantum_fuel_tanks": [tank]}, file)
+            import_database(path, output, root, fresh_only=True)
+            merge_import(root, output, "5.0", "database")
+            with open(os.path.join(output, "data_cache.json"), encoding="utf-8") as file:
+                result = json.load(file)
+            with open(os.path.join(output, "data_origins.json"), encoding="utf-8") as file:
+                source = json.load(file)
+            self.assertEqual(result["ships"]["ship"]["name"], "New Ship")
+            self.assertEqual(result["ships"]["ship"]["stock_name"], "New Drive")
+            self.assertEqual(result["drives"]["drive"]["class"], "Military")
+            for kind, key, field in (("ships", "ship", "name"), ("ships", "ship", "stock_name"),
+                                     ("drives", "drive", "name"), ("drives", "drive", "class")):
+                self.assertEqual(source[kind][key][field], {"version": "5.0", "source": "database"})
+
+    def test_fallback_names_and_unknown_classes_keep_cached_values(self):
+        record = {"record_id": "ship", "record_name": "EntityClassDefinition.TEST_Ship",
+                  "english_name": "TEST Ship", "data": {"Components": [
+                      {"_Type_": "VehicleComponentParams", "vehicleName": "@vehicle_NameTEST_Ship"},
+                  ]}}
+        ship = _fresh_ship(_ship_record(record, allow_partial=True), None, None, {})
+        self.assertTrue(ship["_generated_name"])
+        values, origins = _merge({"name": "Better Ship"}, {"name": {"version": "4.10", "source": "api"}},
+                                 {"name": ship["game_name"]}, "5.0", "database", ship["_generated_name"])
+        self.assertEqual(values["name"], "Better Ship")
+        self.assertEqual(origins["name"]["version"], "4.10")
+        values, _ = _merge({"class": "Military"}, {}, {"class": "Unknown"}, "5.0", "database")
+        self.assertEqual(values["class"], "Military")
+        drive = {"record_name": "EntityClassDefinition.QDRV_TEST",
+                 "description_data": [{"name": "Class", "value": "Industrial"}],
+                 "data": {"Components": [{"_Type_": "SAttachableComponentParams",
+                                          "AttachDef": {"Type": "QuantumDrive", "Size": 1}}]}}
+        self.assertEqual(_drive_record(drive, None, allow_partial=True)["class"], "Industrial")
+
     def test_legacy_import_helpers_use_active_compact_cache_without_directories(self):
         with tempfile.TemporaryDirectory() as root:
             cache = {"schema_version": 1,
@@ -90,9 +172,11 @@ class DatabaseImportTest(unittest.TestCase):
             drive = {"name": "Bolon", "size": 2, "grade": "C", "classification_label": "Quantum Drive",
                      "quantum_drive": {"quantum_fuel_consumption_mscu_per_gm": 20,
                                        "modes": [{"drive_speed": 100000000}]}}
+            excluded = [dict(drive, name="Javelin", class_name="QDRV_AEGS_S04_Javelin_SCItem"),
+                        dict(drive, name="Mauler", class_name="QDRV_S04_VNCL_Mauler")]
             cache = {"schema_version": 1, "ships": {str(i): _ship(s) for i, s in enumerate(ships)},
-                     "drives": {"drive": _drive(drive)},
-                     "active": {"ships": ["0", "1", "2"], "drives": ["drive"]}}
+                     "drives": {"drive": _drive(drive), **{str(i): _drive(d) for i, d in enumerate(excluded)}},
+                     "active": {"ships": ["0", "1", "2"], "drives": ["drive", "0", "1"]}}
             for name, data in (("data_cache.json", cache),
                                ("data_origins.json", {"schema_version": 1})):
                 with open(os.path.join(root, name), "w", encoding="utf-8") as file:
@@ -102,6 +186,7 @@ class DatabaseImportTest(unittest.TestCase):
             with open(os.path.join(root, "combos.json"), encoding="utf-8") as file:
                 rows = json.load(file)
         self.assertEqual({row["name"] for row in rows}, {"Gatac Railen", "Priced"})
+        self.assertEqual(len(rows), 2)
         railen = next(row for row in rows if row["name"] == "Gatac Railen")
         self.assertEqual(railen["rng"], 440)
 

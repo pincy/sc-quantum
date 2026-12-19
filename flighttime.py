@@ -14,17 +14,17 @@ QT2_M = 30e9
 ARRIVAL_M = 30_000        # distance to the target after the QT drop
 GAIN_M = 10_000           # distance gained before the next jump (NAV, from standstill)
 
-COMBOS = [  # (ship game_name, drive)
-    ("Drake Corsair", "SunFire"),
-    ("Crusader C2 Hercules Starlifter", "Erebos"),
-    ("Origin 315p", "FoxFire"),
-    ("Drake Cutlass Black", "SunFire"),
-    ("Crusader C1 Spirit", "SunFire"),
-    ("RSI Constellation Mk IV Andromeda", "SunFire"),
-    ("RSI Constellation Mk IV Aquila", "SunFire"),
-    ("RSI Constellation Mk IV Phoenix", "SunFire"),
-    ("RSI Constellation Mk IV Taurus", "SunFire"),
-    ("RSI Constellation Mk V Centaurus", "SunFire"),
+COMBOS = [  # (ship class_name, drive)
+    ("DRAK_Corsair", "SunFire"),
+    ("CRUS_Starlifter_C2", "Erebos"),
+    ("ORIG_315p", "FoxFire"),
+    ("DRAK_Cutlass_Black", "SunFire"),
+    ("CRUS_Spirit_C1", "SunFire"),
+    ("RSI_Constellation_Andromeda_GS", "SunFire"),
+    ("RSI_Constellation_Aquila_GS", "SunFire"),
+    ("RSI_Constellation_Phoenix", "SunFire"),
+    ("RSI_Constellation_Taurus", "SunFire"),
+    ("RSI_Constellation_Mk5_Centaurus", "SunFire"),
 ]
 
 
@@ -97,14 +97,15 @@ def has_drive_flight_data(d):
             and all(mode.get(k) is not None for k in ('engage_speed', 'spool_up_time', 'cooldown_time')))
 
 
-def load():
+def load(ship_key='game_name'):
     _, records = active_records('.')
     ships = {}
     for s in records['ships']:
-        if has_flight_data(s) or s['game_name'] not in ships:
-            ships.setdefault(s['game_name'], s)
-            if not has_flight_data(ships[s['game_name']]):
-                ships[s['game_name']] = s
+        key = s.get(ship_key)
+        if key and (has_flight_data(s) or key not in ships):
+            ships.setdefault(key, s)
+            if not has_flight_data(ships[key]):
+                ships[key] = s
     drives = {}
     for dr in records['drives']:
         drives[dr['name']] = dr
@@ -141,7 +142,7 @@ def simulate(ship, drive):
 
 
 if __name__ == '__main__':
-    ships, drives = load()
+    ships, drives = load('class_name')
     rows = []
     for sn, dn in COMBOS:
         if sn not in ships:
@@ -154,7 +155,7 @@ if __name__ == '__main__':
             print('KEINE ANTRIEBSDATEN', dn, file=sys.stderr)
             continue
         p, info = simulate(ships[sn], drives[dn])
-        rows.append((sn, dn, drives[dn]['size'], p, info, sum(p.values())))
+        rows.append((ships[sn]['game_name'], dn, drives[dn]['size'], p, info, sum(p.values())))
     rows.sort(key=lambda r: r[5])
     json.dump([dict(ship=r[0], drive=r[1], size=r[2], parts=r[3], info=r[4], total=r[5]) for r in rows],
               open('flighttime.json', 'w'), indent=1)

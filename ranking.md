@@ -1,4 +1,4 @@
-# Star Citizen 4.10.3-LIVE – Quantum range per ship × quantum drive
+# Star Citizen 5.0.0-LIVE – Quantum range per ship × quantum drive
 
 Formula: **range (Gm) = QT tank (SCU) × 1,000 / QuantumFuel consumption (mSCU/Gm)**, using the `ItemResourceDeltaConsumption` QuantumFuel value in the Travelling state. Only drives of matching size are combined. Ships require a cached UEX purchase price, except for the Gatac Railen. Size and tank come from the stock loadout. ★ = stock drive.
 
@@ -34,9 +34,9 @@ When neither source provides the raw QuantumFuel value, `quantum_fuel_requiremen
 | 21 | Anvil Terrapin | LightFire | C | Quantum Drive | 1.6 | 5 | 320.0 | 239 |
 | 22 | Anvil Terrapin | Wayfare | D | Quantum Drive | 1.6 | 5 | 320.0 | 170 |
 | 23 | Anvil Terrapin | Goliath | C | Quantum Drive | 1.6 | 5 | 320.0 | 219 |
-| 24 | MISC Hull A | Spectre | A | Quantum Drive | 1.2 | 4 | 300.0 | 218 |
-| 25 | MISC Hull A | Zephyr | B | Quantum Drive | 1.2 | 4 | 300.0 | 184 |
-| 26 | MISC Hull A | Drift | C | Quantum Drive | 1.2 | 4 | 300.0 | 167 |
+| 24 | Hull A | Spectre | A | Quantum Drive | 1.2 | 4 | 300.0 | 218 |
+| 25 | Hull A | Zephyr | B | Quantum Drive | 1.2 | 4 | 300.0 | 184 |
+| 26 | Hull A | Drift | C | Quantum Drive | 1.2 | 4 | 300.0 | 167 |
 | 27 | Anvil Terrapin Medic | Eos ★ | C | Quantum Drive | 1.4 | 5 | 280.0 | 199 |
 | 28 | Anvil Terrapin Medic | Voyage | B | Quantum Drive | 1.4 | 5 | 280.0 | 208 |
 | 29 | Anvil Terrapin Medic | Expedition | C | Quantum Drive | 1.4 | 5 | 280.0 | 189 |
@@ -60,41 +60,41 @@ When neither source provides the raw QuantumFuel value, `quantum_fuel_requiremen
 | 47 | Banu Defender | Spectre | A | Quantum Drive | 1.1 | 4 | 275.0 | 218 |
 | 48 | Banu Defender | Zephyr | B | Quantum Drive | 1.1 | 4 | 275.0 | 184 |
 | 49 | Banu Defender | Drift | C | Quantum Drive | 1.1 | 4 | 275.0 | 167 |
-| 50 | Drake Golem OX | Spectre | A | Quantum Drive | 1.1 | 4 | 275.0 | 218 |
-| 51 | Drake Golem OX | Zephyr | B | Quantum Drive | 1.1 | 4 | 275.0 | 184 |
-| 52 | Drake Golem OX | Drift | C | Quantum Drive | 1.1 | 4 | 275.0 | 167 |
+| 50 | Golem OX | Spectre | A | Quantum Drive | 1.1 | 4 | 275.0 | 218 |
+| 51 | Golem OX | Zephyr | B | Quantum Drive | 1.1 | 4 | 275.0 | 184 |
+| 52 | Golem OX | Drift | C | Quantum Drive | 1.1 | 4 | 275.0 | 167 |
 | 53 | C.O. Nomad | Spectre | A | Quantum Drive | 1.0 | 4 | 250.0 | 218 |
 | 54 | C.O. Nomad | Zephyr | B | Quantum Drive | 1.0 | 4 | 250.0 | 184 |
 | 55 | C.O. Nomad | Drift | C | Quantum Drive | 1.0 | 4 | 250.0 | 167 |
-| 56 | Drake Clipper | Spectre | A | Quantum Drive | 1.0 | 4 | 250.0 | 218 |
-| 57 | Drake Clipper | Zephyr | B | Quantum Drive | 1.0 | 4 | 250.0 | 184 |
-| 58 | Drake Clipper | Drift | C | Quantum Drive | 1.0 | 4 | 250.0 | 167 |
-| 59 | Drake Golem | Spectre | A | Quantum Drive | 1.0 | 4 | 250.0 | 218 |
-| 60 | Drake Golem | Zephyr | B | Quantum Drive | 1.0 | 4 | 250.0 | 184 |
-| 61 | Drake Golem | Drift | C | Quantum Drive | 1.0 | 4 | 250.0 | 167 |
-| 62 | Drake Herald | Spectre | A | Quantum Drive | 1.0 | 4 | 250.0 | 218 |
-| 63 | Drake Herald | Zephyr | B | Quantum Drive | 1.0 | 4 | 250.0 | 184 |
-| 64 | Drake Herald | Drift | C | Quantum Drive | 1.0 | 4 | 250.0 | 167 |
+| 56 | Clipper | Spectre | A | Quantum Drive | 1.0 | 4 | 250.0 | 218 |
+| 57 | Clipper | Zephyr | B | Quantum Drive | 1.0 | 4 | 250.0 | 184 |
+| 58 | Clipper | Drift | C | Quantum Drive | 1.0 | 4 | 250.0 | 167 |
+| 59 | Drake Herald | Spectre | A | Quantum Drive | 1.0 | 4 | 250.0 | 218 |
+| 60 | Drake Herald | Zephyr | B | Quantum Drive | 1.0 | 4 | 250.0 | 184 |
+| 61 | Drake Herald | Drift | C | Quantum Drive | 1.0 | 4 | 250.0 | 167 |
+| 62 | Golem | Spectre | A | Quantum Drive | 1.0 | 4 | 250.0 | 218 |
+| 63 | Golem | Zephyr | B | Quantum Drive | 1.0 | 4 | 250.0 | 184 |
+| 64 | Golem | Drift | C | Quantum Drive | 1.0 | 4 | 250.0 | 167 |
 | 65 | MISC Starlite | Spectre | A | Quantum Drive | 1.0 | 4 | 250.0 | 218 |
 | 66 | MISC Starlite | Zephyr | B | Quantum Drive | 1.0 | 4 | 250.0 | 184 |
 | 67 | MISC Starlite | Drift | C | Quantum Drive | 1.0 | 4 | 250.0 | 167 |
-| 68 | MISC Hull A | Eos | C | Quantum Drive | 1.2 | 5 | 240.0 | 199 |
-| 69 | MISC Hull A | Voyage | B | Quantum Drive | 1.2 | 5 | 240.0 | 208 |
-| 70 | MISC Hull A | Expedition | C | Quantum Drive | 1.2 | 5 | 240.0 | 189 |
-| 71 | MISC Hull A | Burst | B | Quantum Drive | 1.2 | 5 | 240.0 | 230 |
-| 72 | MISC Hull A | Rush | C | Quantum Drive | 1.2 | 5 | 240.0 | 209 |
-| 73 | MISC Hull A | Flood | D | Quantum Drive | 1.2 | 5 | 240.0 | 188 |
-| 74 | MISC Hull A | Atlas | A | Quantum Drive | 1.2 | 5 | 240.0 | 259 |
-| 75 | MISC Hull A | Siren | B | Quantum Drive | 1.2 | 5 | 240.0 | 178 |
-| 76 | MISC Hull A | VK-00 | A | Quantum Drive | 1.2 | 5 | 240.0 | 210 |
-| 77 | MISC Hull A | Hyperion | B | Quantum Drive | 1.2 | 5 | 240.0 | 219 |
-| 78 | MISC Hull A | Beacon | C | Quantum Drive | 1.2 | 5 | 240.0 | 161 |
-| 79 | MISC Hull A | FoxFire | B | Quantum Drive | 1.2 | 5 | 240.0 | 263 |
-| 80 | MISC Hull A | Colossus | B | Quantum Drive | 1.2 | 5 | 240.0 | 241 |
-| 81 | MISC Hull A | Vulcan | D | Quantum Drive | 1.2 | 5 | 240.0 | 197 |
-| 82 | MISC Hull A | LightFire | C | Quantum Drive | 1.2 | 5 | 240.0 | 239 |
-| 83 | MISC Hull A | Wayfare | D | Quantum Drive | 1.2 | 5 | 240.0 | 170 |
-| 84 | MISC Hull A | Goliath ★ | C | Quantum Drive | 1.2 | 5 | 240.0 | 219 |
+| 68 | Hull A | Eos | C | Quantum Drive | 1.2 | 5 | 240.0 | 199 |
+| 69 | Hull A | Voyage | B | Quantum Drive | 1.2 | 5 | 240.0 | 208 |
+| 70 | Hull A | Expedition | C | Quantum Drive | 1.2 | 5 | 240.0 | 189 |
+| 71 | Hull A | Burst | B | Quantum Drive | 1.2 | 5 | 240.0 | 230 |
+| 72 | Hull A | Rush | C | Quantum Drive | 1.2 | 5 | 240.0 | 209 |
+| 73 | Hull A | Flood | D | Quantum Drive | 1.2 | 5 | 240.0 | 188 |
+| 74 | Hull A | Atlas | A | Quantum Drive | 1.2 | 5 | 240.0 | 259 |
+| 75 | Hull A | Siren | B | Quantum Drive | 1.2 | 5 | 240.0 | 178 |
+| 76 | Hull A | VK-00 | A | Quantum Drive | 1.2 | 5 | 240.0 | 210 |
+| 77 | Hull A | Hyperion | B | Quantum Drive | 1.2 | 5 | 240.0 | 219 |
+| 78 | Hull A | Beacon | C | Quantum Drive | 1.2 | 5 | 240.0 | 161 |
+| 79 | Hull A | FoxFire | B | Quantum Drive | 1.2 | 5 | 240.0 | 263 |
+| 80 | Hull A | Colossus | B | Quantum Drive | 1.2 | 5 | 240.0 | 241 |
+| 81 | Hull A | Vulcan | D | Quantum Drive | 1.2 | 5 | 240.0 | 197 |
+| 82 | Hull A | LightFire | C | Quantum Drive | 1.2 | 5 | 240.0 | 239 |
+| 83 | Hull A | Wayfare | D | Quantum Drive | 1.2 | 5 | 240.0 | 170 |
+| 84 | Hull A | Goliath ★ | C | Quantum Drive | 1.2 | 5 | 240.0 | 219 |
 | 85 | Aegis Eclipse | Spectre | A | Quantum Drive | 0.9 | 4 | 225.0 | 218 |
 | 86 | Aegis Eclipse | Zephyr | B | Quantum Drive | 0.9 | 4 | 225.0 | 184 |
 | 87 | Aegis Eclipse | Drift ★ | C | Quantum Drive | 0.9 | 4 | 225.0 | 167 |
@@ -204,23 +204,23 @@ When neither source provides the raw QuantumFuel value, `quantum_fuel_requiremen
 | 191 | Banu Defender | LightFire | C | Quantum Drive | 1.1 | 5 | 220.0 | 239 |
 | 192 | Banu Defender | Wayfare | D | Quantum Drive | 1.1 | 5 | 220.0 | 170 |
 | 193 | Banu Defender | Goliath | C | Quantum Drive | 1.1 | 5 | 220.0 | 219 |
-| 194 | Drake Golem OX | Eos | C | Quantum Drive | 1.1 | 5 | 220.0 | 199 |
-| 195 | Drake Golem OX | Voyage | B | Quantum Drive | 1.1 | 5 | 220.0 | 208 |
-| 196 | Drake Golem OX | Expedition | C | Quantum Drive | 1.1 | 5 | 220.0 | 189 |
-| 197 | Drake Golem OX | Burst | B | Quantum Drive | 1.1 | 5 | 220.0 | 230 |
-| 198 | Drake Golem OX | Rush | C | Quantum Drive | 1.1 | 5 | 220.0 | 209 |
-| 199 | Drake Golem OX | Flood | D | Quantum Drive | 1.1 | 5 | 220.0 | 188 |
-| 200 | Drake Golem OX | Atlas | A | Quantum Drive | 1.1 | 5 | 220.0 | 259 |
-| 201 | Drake Golem OX | Siren | B | Quantum Drive | 1.1 | 5 | 220.0 | 178 |
-| 202 | Drake Golem OX | VK-00 | A | Quantum Drive | 1.1 | 5 | 220.0 | 210 |
-| 203 | Drake Golem OX | Hyperion | B | Quantum Drive | 1.1 | 5 | 220.0 | 219 |
-| 204 | Drake Golem OX | Beacon | C | Quantum Drive | 1.1 | 5 | 220.0 | 161 |
-| 205 | Drake Golem OX | FoxFire | B | Quantum Drive | 1.1 | 5 | 220.0 | 263 |
-| 206 | Drake Golem OX | Colossus | B | Quantum Drive | 1.1 | 5 | 220.0 | 241 |
-| 207 | Drake Golem OX | Vulcan | D | Quantum Drive | 1.1 | 5 | 220.0 | 197 |
-| 208 | Drake Golem OX | LightFire | C | Quantum Drive | 1.1 | 5 | 220.0 | 239 |
-| 209 | Drake Golem OX | Wayfare | D | Quantum Drive | 1.1 | 5 | 220.0 | 170 |
-| 210 | Drake Golem OX | Goliath ★ | C | Quantum Drive | 1.1 | 5 | 220.0 | 219 |
+| 194 | Golem OX | Eos | C | Quantum Drive | 1.1 | 5 | 220.0 | 199 |
+| 195 | Golem OX | Voyage | B | Quantum Drive | 1.1 | 5 | 220.0 | 208 |
+| 196 | Golem OX | Expedition | C | Quantum Drive | 1.1 | 5 | 220.0 | 189 |
+| 197 | Golem OX | Burst | B | Quantum Drive | 1.1 | 5 | 220.0 | 230 |
+| 198 | Golem OX | Rush | C | Quantum Drive | 1.1 | 5 | 220.0 | 209 |
+| 199 | Golem OX | Flood | D | Quantum Drive | 1.1 | 5 | 220.0 | 188 |
+| 200 | Golem OX | Atlas | A | Quantum Drive | 1.1 | 5 | 220.0 | 259 |
+| 201 | Golem OX | Siren | B | Quantum Drive | 1.1 | 5 | 220.0 | 178 |
+| 202 | Golem OX | VK-00 | A | Quantum Drive | 1.1 | 5 | 220.0 | 210 |
+| 203 | Golem OX | Hyperion | B | Quantum Drive | 1.1 | 5 | 220.0 | 219 |
+| 204 | Golem OX | Beacon | C | Quantum Drive | 1.1 | 5 | 220.0 | 161 |
+| 205 | Golem OX | FoxFire | B | Quantum Drive | 1.1 | 5 | 220.0 | 263 |
+| 206 | Golem OX | Colossus | B | Quantum Drive | 1.1 | 5 | 220.0 | 241 |
+| 207 | Golem OX | Vulcan | D | Quantum Drive | 1.1 | 5 | 220.0 | 197 |
+| 208 | Golem OX | LightFire | C | Quantum Drive | 1.1 | 5 | 220.0 | 239 |
+| 209 | Golem OX | Wayfare | D | Quantum Drive | 1.1 | 5 | 220.0 | 170 |
+| 210 | Golem OX | Goliath ★ | C | Quantum Drive | 1.1 | 5 | 220.0 | 219 |
 | 211 | C.O. Nomad | Eos | C | Quantum Drive | 1.0 | 5 | 200.0 | 199 |
 | 212 | C.O. Nomad | Voyage | B | Quantum Drive | 1.0 | 5 | 200.0 | 208 |
 | 213 | C.O. Nomad | Expedition ★ | C | Quantum Drive | 1.0 | 5 | 200.0 | 189 |
@@ -238,63 +238,63 @@ When neither source provides the raw QuantumFuel value, `quantum_fuel_requiremen
 | 225 | C.O. Nomad | LightFire | C | Quantum Drive | 1.0 | 5 | 200.0 | 239 |
 | 226 | C.O. Nomad | Wayfare | D | Quantum Drive | 1.0 | 5 | 200.0 | 170 |
 | 227 | C.O. Nomad | Goliath | C | Quantum Drive | 1.0 | 5 | 200.0 | 219 |
-| 228 | Drake Clipper | Eos | C | Quantum Drive | 1.0 | 5 | 200.0 | 199 |
-| 229 | Drake Clipper | Voyage | B | Quantum Drive | 1.0 | 5 | 200.0 | 208 |
-| 230 | Drake Clipper | Expedition | C | Quantum Drive | 1.0 | 5 | 200.0 | 189 |
-| 231 | Drake Clipper | Burst | B | Quantum Drive | 1.0 | 5 | 200.0 | 230 |
-| 232 | Drake Clipper | Rush | C | Quantum Drive | 1.0 | 5 | 200.0 | 209 |
-| 233 | Drake Clipper | Flood ★ | D | Quantum Drive | 1.0 | 5 | 200.0 | 188 |
-| 234 | Drake Clipper | Atlas | A | Quantum Drive | 1.0 | 5 | 200.0 | 259 |
-| 235 | Drake Clipper | Siren | B | Quantum Drive | 1.0 | 5 | 200.0 | 178 |
-| 236 | Drake Clipper | VK-00 | A | Quantum Drive | 1.0 | 5 | 200.0 | 210 |
-| 237 | Drake Clipper | Hyperion | B | Quantum Drive | 1.0 | 5 | 200.0 | 219 |
-| 238 | Drake Clipper | Beacon | C | Quantum Drive | 1.0 | 5 | 200.0 | 161 |
-| 239 | Drake Clipper | FoxFire | B | Quantum Drive | 1.0 | 5 | 200.0 | 263 |
-| 240 | Drake Clipper | Colossus | B | Quantum Drive | 1.0 | 5 | 200.0 | 241 |
-| 241 | Drake Clipper | Vulcan | D | Quantum Drive | 1.0 | 5 | 200.0 | 197 |
-| 242 | Drake Clipper | LightFire | C | Quantum Drive | 1.0 | 5 | 200.0 | 239 |
-| 243 | Drake Clipper | Wayfare | D | Quantum Drive | 1.0 | 5 | 200.0 | 170 |
-| 244 | Drake Clipper | Goliath | C | Quantum Drive | 1.0 | 5 | 200.0 | 219 |
-| 245 | Drake Cutter | Spectre | A | Quantum Drive | 0.8 | 4 | 200.0 | 218 |
-| 246 | Drake Cutter | Zephyr | B | Quantum Drive | 0.8 | 4 | 200.0 | 184 |
-| 247 | Drake Cutter | Drift | C | Quantum Drive | 0.8 | 4 | 200.0 | 167 |
-| 248 | Drake Cutter Rambler | Spectre | A | Quantum Drive | 0.8 | 4 | 200.0 | 218 |
-| 249 | Drake Cutter Rambler | Zephyr | B | Quantum Drive | 0.8 | 4 | 200.0 | 184 |
-| 250 | Drake Cutter Rambler | Drift | C | Quantum Drive | 0.8 | 4 | 200.0 | 167 |
-| 251 | Drake Golem | Eos | C | Quantum Drive | 1.0 | 5 | 200.0 | 199 |
-| 252 | Drake Golem | Voyage | B | Quantum Drive | 1.0 | 5 | 200.0 | 208 |
-| 253 | Drake Golem | Expedition | C | Quantum Drive | 1.0 | 5 | 200.0 | 189 |
-| 254 | Drake Golem | Burst | B | Quantum Drive | 1.0 | 5 | 200.0 | 230 |
-| 255 | Drake Golem | Rush | C | Quantum Drive | 1.0 | 5 | 200.0 | 209 |
-| 256 | Drake Golem | Flood | D | Quantum Drive | 1.0 | 5 | 200.0 | 188 |
-| 257 | Drake Golem | Atlas | A | Quantum Drive | 1.0 | 5 | 200.0 | 259 |
-| 258 | Drake Golem | Siren | B | Quantum Drive | 1.0 | 5 | 200.0 | 178 |
-| 259 | Drake Golem | VK-00 | A | Quantum Drive | 1.0 | 5 | 200.0 | 210 |
-| 260 | Drake Golem | Hyperion | B | Quantum Drive | 1.0 | 5 | 200.0 | 219 |
-| 261 | Drake Golem | Beacon | C | Quantum Drive | 1.0 | 5 | 200.0 | 161 |
-| 262 | Drake Golem | FoxFire | B | Quantum Drive | 1.0 | 5 | 200.0 | 263 |
-| 263 | Drake Golem | Colossus | B | Quantum Drive | 1.0 | 5 | 200.0 | 241 |
-| 264 | Drake Golem | Vulcan | D | Quantum Drive | 1.0 | 5 | 200.0 | 197 |
-| 265 | Drake Golem | LightFire | C | Quantum Drive | 1.0 | 5 | 200.0 | 239 |
-| 266 | Drake Golem | Wayfare | D | Quantum Drive | 1.0 | 5 | 200.0 | 170 |
-| 267 | Drake Golem | Goliath ★ | C | Quantum Drive | 1.0 | 5 | 200.0 | 219 |
-| 268 | Drake Herald | Eos | C | Quantum Drive | 1.0 | 5 | 200.0 | 199 |
-| 269 | Drake Herald | Voyage | B | Quantum Drive | 1.0 | 5 | 200.0 | 208 |
-| 270 | Drake Herald | Expedition ★ | C | Quantum Drive | 1.0 | 5 | 200.0 | 189 |
-| 271 | Drake Herald | Burst | B | Quantum Drive | 1.0 | 5 | 200.0 | 230 |
-| 272 | Drake Herald | Rush | C | Quantum Drive | 1.0 | 5 | 200.0 | 209 |
-| 273 | Drake Herald | Flood | D | Quantum Drive | 1.0 | 5 | 200.0 | 188 |
-| 274 | Drake Herald | Atlas | A | Quantum Drive | 1.0 | 5 | 200.0 | 259 |
-| 275 | Drake Herald | Siren | B | Quantum Drive | 1.0 | 5 | 200.0 | 178 |
-| 276 | Drake Herald | VK-00 | A | Quantum Drive | 1.0 | 5 | 200.0 | 210 |
-| 277 | Drake Herald | Hyperion | B | Quantum Drive | 1.0 | 5 | 200.0 | 219 |
-| 278 | Drake Herald | Beacon | C | Quantum Drive | 1.0 | 5 | 200.0 | 161 |
-| 279 | Drake Herald | FoxFire | B | Quantum Drive | 1.0 | 5 | 200.0 | 263 |
-| 280 | Drake Herald | Colossus | B | Quantum Drive | 1.0 | 5 | 200.0 | 241 |
-| 281 | Drake Herald | Vulcan | D | Quantum Drive | 1.0 | 5 | 200.0 | 197 |
-| 282 | Drake Herald | LightFire | C | Quantum Drive | 1.0 | 5 | 200.0 | 239 |
-| 283 | Drake Herald | Wayfare | D | Quantum Drive | 1.0 | 5 | 200.0 | 170 |
-| 284 | Drake Herald | Goliath | C | Quantum Drive | 1.0 | 5 | 200.0 | 219 |
+| 228 | Clipper | Eos | C | Quantum Drive | 1.0 | 5 | 200.0 | 199 |
+| 229 | Clipper | Voyage | B | Quantum Drive | 1.0 | 5 | 200.0 | 208 |
+| 230 | Clipper | Expedition | C | Quantum Drive | 1.0 | 5 | 200.0 | 189 |
+| 231 | Clipper | Burst | B | Quantum Drive | 1.0 | 5 | 200.0 | 230 |
+| 232 | Clipper | Rush | C | Quantum Drive | 1.0 | 5 | 200.0 | 209 |
+| 233 | Clipper | Flood ★ | D | Quantum Drive | 1.0 | 5 | 200.0 | 188 |
+| 234 | Clipper | Atlas | A | Quantum Drive | 1.0 | 5 | 200.0 | 259 |
+| 235 | Clipper | Siren | B | Quantum Drive | 1.0 | 5 | 200.0 | 178 |
+| 236 | Clipper | VK-00 | A | Quantum Drive | 1.0 | 5 | 200.0 | 210 |
+| 237 | Clipper | Hyperion | B | Quantum Drive | 1.0 | 5 | 200.0 | 219 |
+| 238 | Clipper | Beacon | C | Quantum Drive | 1.0 | 5 | 200.0 | 161 |
+| 239 | Clipper | FoxFire | B | Quantum Drive | 1.0 | 5 | 200.0 | 263 |
+| 240 | Clipper | Colossus | B | Quantum Drive | 1.0 | 5 | 200.0 | 241 |
+| 241 | Clipper | Vulcan | D | Quantum Drive | 1.0 | 5 | 200.0 | 197 |
+| 242 | Clipper | LightFire | C | Quantum Drive | 1.0 | 5 | 200.0 | 239 |
+| 243 | Clipper | Wayfare | D | Quantum Drive | 1.0 | 5 | 200.0 | 170 |
+| 244 | Clipper | Goliath | C | Quantum Drive | 1.0 | 5 | 200.0 | 219 |
+| 245 | Cutter | Spectre | A | Quantum Drive | 0.8 | 4 | 200.0 | 218 |
+| 246 | Cutter | Zephyr | B | Quantum Drive | 0.8 | 4 | 200.0 | 184 |
+| 247 | Cutter | Drift | C | Quantum Drive | 0.8 | 4 | 200.0 | 167 |
+| 248 | Cutter Rambler | Spectre | A | Quantum Drive | 0.8 | 4 | 200.0 | 218 |
+| 249 | Cutter Rambler | Zephyr | B | Quantum Drive | 0.8 | 4 | 200.0 | 184 |
+| 250 | Cutter Rambler | Drift | C | Quantum Drive | 0.8 | 4 | 200.0 | 167 |
+| 251 | Drake Herald | Eos | C | Quantum Drive | 1.0 | 5 | 200.0 | 199 |
+| 252 | Drake Herald | Voyage | B | Quantum Drive | 1.0 | 5 | 200.0 | 208 |
+| 253 | Drake Herald | Expedition ★ | C | Quantum Drive | 1.0 | 5 | 200.0 | 189 |
+| 254 | Drake Herald | Burst | B | Quantum Drive | 1.0 | 5 | 200.0 | 230 |
+| 255 | Drake Herald | Rush | C | Quantum Drive | 1.0 | 5 | 200.0 | 209 |
+| 256 | Drake Herald | Flood | D | Quantum Drive | 1.0 | 5 | 200.0 | 188 |
+| 257 | Drake Herald | Atlas | A | Quantum Drive | 1.0 | 5 | 200.0 | 259 |
+| 258 | Drake Herald | Siren | B | Quantum Drive | 1.0 | 5 | 200.0 | 178 |
+| 259 | Drake Herald | VK-00 | A | Quantum Drive | 1.0 | 5 | 200.0 | 210 |
+| 260 | Drake Herald | Hyperion | B | Quantum Drive | 1.0 | 5 | 200.0 | 219 |
+| 261 | Drake Herald | Beacon | C | Quantum Drive | 1.0 | 5 | 200.0 | 161 |
+| 262 | Drake Herald | FoxFire | B | Quantum Drive | 1.0 | 5 | 200.0 | 263 |
+| 263 | Drake Herald | Colossus | B | Quantum Drive | 1.0 | 5 | 200.0 | 241 |
+| 264 | Drake Herald | Vulcan | D | Quantum Drive | 1.0 | 5 | 200.0 | 197 |
+| 265 | Drake Herald | LightFire | C | Quantum Drive | 1.0 | 5 | 200.0 | 239 |
+| 266 | Drake Herald | Wayfare | D | Quantum Drive | 1.0 | 5 | 200.0 | 170 |
+| 267 | Drake Herald | Goliath | C | Quantum Drive | 1.0 | 5 | 200.0 | 219 |
+| 268 | Golem | Eos | C | Quantum Drive | 1.0 | 5 | 200.0 | 199 |
+| 269 | Golem | Voyage | B | Quantum Drive | 1.0 | 5 | 200.0 | 208 |
+| 270 | Golem | Expedition | C | Quantum Drive | 1.0 | 5 | 200.0 | 189 |
+| 271 | Golem | Burst | B | Quantum Drive | 1.0 | 5 | 200.0 | 230 |
+| 272 | Golem | Rush | C | Quantum Drive | 1.0 | 5 | 200.0 | 209 |
+| 273 | Golem | Flood | D | Quantum Drive | 1.0 | 5 | 200.0 | 188 |
+| 274 | Golem | Atlas | A | Quantum Drive | 1.0 | 5 | 200.0 | 259 |
+| 275 | Golem | Siren | B | Quantum Drive | 1.0 | 5 | 200.0 | 178 |
+| 276 | Golem | VK-00 | A | Quantum Drive | 1.0 | 5 | 200.0 | 210 |
+| 277 | Golem | Hyperion | B | Quantum Drive | 1.0 | 5 | 200.0 | 219 |
+| 278 | Golem | Beacon | C | Quantum Drive | 1.0 | 5 | 200.0 | 161 |
+| 279 | Golem | FoxFire | B | Quantum Drive | 1.0 | 5 | 200.0 | 263 |
+| 280 | Golem | Colossus | B | Quantum Drive | 1.0 | 5 | 200.0 | 241 |
+| 281 | Golem | Vulcan | D | Quantum Drive | 1.0 | 5 | 200.0 | 197 |
+| 282 | Golem | LightFire | C | Quantum Drive | 1.0 | 5 | 200.0 | 239 |
+| 283 | Golem | Wayfare | D | Quantum Drive | 1.0 | 5 | 200.0 | 170 |
+| 284 | Golem | Goliath ★ | C | Quantum Drive | 1.0 | 5 | 200.0 | 219 |
 | 285 | MISC Reliant Sen | Spectre | A | Quantum Drive | 0.8 | 4 | 200.0 | 218 |
 | 286 | MISC Reliant Sen | Zephyr | B | Quantum Drive | 0.8 | 4 | 200.0 | 184 |
 | 287 | MISC Reliant Sen | Drift | C | Quantum Drive | 0.8 | 4 | 200.0 | 167 |
@@ -315,9 +315,9 @@ When neither source provides the raw QuantumFuel value, `quantum_fuel_requiremen
 | 302 | MISC Starlite | LightFire | C | Quantum Drive | 1.0 | 5 | 200.0 | 239 |
 | 303 | MISC Starlite | Wayfare | D | Quantum Drive | 1.0 | 5 | 200.0 | 170 |
 | 304 | MISC Starlite | Goliath ★ | C | Quantum Drive | 1.0 | 5 | 200.0 | 219 |
-| 305 | RSI Salvation | Spectre | A | Quantum Drive | 0.8 | 4 | 200.0 | 218 |
-| 306 | RSI Salvation | Zephyr | B | Quantum Drive | 0.8 | 4 | 200.0 | 184 |
-| 307 | RSI Salvation | Drift | C | Quantum Drive | 0.8 | 4 | 200.0 | 167 |
+| 305 | Salvation | Spectre | A | Quantum Drive | 0.8 | 4 | 200.0 | 218 |
+| 306 | Salvation | Zephyr | B | Quantum Drive | 0.8 | 4 | 200.0 | 184 |
+| 307 | Salvation | Drift | C | Quantum Drive | 0.8 | 4 | 200.0 | 167 |
 | 308 | Aegis Eclipse | Eos | C | Quantum Drive | 0.9 | 5 | 180.0 | 199 |
 | 309 | Aegis Eclipse | Voyage | B | Quantum Drive | 0.9 | 5 | 180.0 | 208 |
 | 310 | Aegis Eclipse | Expedition | C | Quantum Drive | 0.9 | 5 | 180.0 | 189 |
@@ -764,40 +764,40 @@ When neither source provides the raw QuantumFuel value, `quantum_fuel_requiremen
 | 751 | Origin 325a | Spectre | A | Quantum Drive | 0.7 | 4 | 175.0 | 218 |
 | 752 | Origin 325a | Zephyr | B | Quantum Drive | 0.7 | 4 | 175.0 | 184 |
 | 753 | Origin 325a | Drift | C | Quantum Drive | 0.7 | 4 | 175.0 | 167 |
-| 754 | Drake Cutter | Eos | C | Quantum Drive | 0.8 | 5 | 160.0 | 199 |
-| 755 | Drake Cutter | Voyage | B | Quantum Drive | 0.8 | 5 | 160.0 | 208 |
-| 756 | Drake Cutter | Expedition | C | Quantum Drive | 0.8 | 5 | 160.0 | 189 |
-| 757 | Drake Cutter | Burst | B | Quantum Drive | 0.8 | 5 | 160.0 | 230 |
-| 758 | Drake Cutter | Rush | C | Quantum Drive | 0.8 | 5 | 160.0 | 209 |
-| 759 | Drake Cutter | Flood | D | Quantum Drive | 0.8 | 5 | 160.0 | 188 |
-| 760 | Drake Cutter | Atlas | A | Quantum Drive | 0.8 | 5 | 160.0 | 259 |
-| 761 | Drake Cutter | Siren | B | Quantum Drive | 0.8 | 5 | 160.0 | 178 |
-| 762 | Drake Cutter | VK-00 | A | Quantum Drive | 0.8 | 5 | 160.0 | 210 |
-| 763 | Drake Cutter | Hyperion | B | Quantum Drive | 0.8 | 5 | 160.0 | 219 |
-| 764 | Drake Cutter | Beacon | C | Quantum Drive | 0.8 | 5 | 160.0 | 161 |
-| 765 | Drake Cutter | FoxFire ★ | B | Quantum Drive | 0.8 | 5 | 160.0 | 263 |
-| 766 | Drake Cutter | Colossus | B | Quantum Drive | 0.8 | 5 | 160.0 | 241 |
-| 767 | Drake Cutter | Vulcan | D | Quantum Drive | 0.8 | 5 | 160.0 | 197 |
-| 768 | Drake Cutter | LightFire | C | Quantum Drive | 0.8 | 5 | 160.0 | 239 |
-| 769 | Drake Cutter | Wayfare | D | Quantum Drive | 0.8 | 5 | 160.0 | 170 |
-| 770 | Drake Cutter | Goliath | C | Quantum Drive | 0.8 | 5 | 160.0 | 219 |
-| 771 | Drake Cutter Rambler | Eos | C | Quantum Drive | 0.8 | 5 | 160.0 | 199 |
-| 772 | Drake Cutter Rambler | Voyage | B | Quantum Drive | 0.8 | 5 | 160.0 | 208 |
-| 773 | Drake Cutter Rambler | Expedition | C | Quantum Drive | 0.8 | 5 | 160.0 | 189 |
-| 774 | Drake Cutter Rambler | Burst | B | Quantum Drive | 0.8 | 5 | 160.0 | 230 |
-| 775 | Drake Cutter Rambler | Rush | C | Quantum Drive | 0.8 | 5 | 160.0 | 209 |
-| 776 | Drake Cutter Rambler | Flood | D | Quantum Drive | 0.8 | 5 | 160.0 | 188 |
-| 777 | Drake Cutter Rambler | Atlas | A | Quantum Drive | 0.8 | 5 | 160.0 | 259 |
-| 778 | Drake Cutter Rambler | Siren | B | Quantum Drive | 0.8 | 5 | 160.0 | 178 |
-| 779 | Drake Cutter Rambler | VK-00 | A | Quantum Drive | 0.8 | 5 | 160.0 | 210 |
-| 780 | Drake Cutter Rambler | Hyperion | B | Quantum Drive | 0.8 | 5 | 160.0 | 219 |
-| 781 | Drake Cutter Rambler | Beacon | C | Quantum Drive | 0.8 | 5 | 160.0 | 161 |
-| 782 | Drake Cutter Rambler | FoxFire ★ | B | Quantum Drive | 0.8 | 5 | 160.0 | 263 |
-| 783 | Drake Cutter Rambler | Colossus | B | Quantum Drive | 0.8 | 5 | 160.0 | 241 |
-| 784 | Drake Cutter Rambler | Vulcan | D | Quantum Drive | 0.8 | 5 | 160.0 | 197 |
-| 785 | Drake Cutter Rambler | LightFire | C | Quantum Drive | 0.8 | 5 | 160.0 | 239 |
-| 786 | Drake Cutter Rambler | Wayfare | D | Quantum Drive | 0.8 | 5 | 160.0 | 170 |
-| 787 | Drake Cutter Rambler | Goliath | C | Quantum Drive | 0.8 | 5 | 160.0 | 219 |
+| 754 | Cutter | Eos | C | Quantum Drive | 0.8 | 5 | 160.0 | 199 |
+| 755 | Cutter | Voyage | B | Quantum Drive | 0.8 | 5 | 160.0 | 208 |
+| 756 | Cutter | Expedition | C | Quantum Drive | 0.8 | 5 | 160.0 | 189 |
+| 757 | Cutter | Burst | B | Quantum Drive | 0.8 | 5 | 160.0 | 230 |
+| 758 | Cutter | Rush | C | Quantum Drive | 0.8 | 5 | 160.0 | 209 |
+| 759 | Cutter | Flood | D | Quantum Drive | 0.8 | 5 | 160.0 | 188 |
+| 760 | Cutter | Atlas | A | Quantum Drive | 0.8 | 5 | 160.0 | 259 |
+| 761 | Cutter | Siren | B | Quantum Drive | 0.8 | 5 | 160.0 | 178 |
+| 762 | Cutter | VK-00 | A | Quantum Drive | 0.8 | 5 | 160.0 | 210 |
+| 763 | Cutter | Hyperion | B | Quantum Drive | 0.8 | 5 | 160.0 | 219 |
+| 764 | Cutter | Beacon | C | Quantum Drive | 0.8 | 5 | 160.0 | 161 |
+| 765 | Cutter | FoxFire ★ | B | Quantum Drive | 0.8 | 5 | 160.0 | 263 |
+| 766 | Cutter | Colossus | B | Quantum Drive | 0.8 | 5 | 160.0 | 241 |
+| 767 | Cutter | Vulcan | D | Quantum Drive | 0.8 | 5 | 160.0 | 197 |
+| 768 | Cutter | LightFire | C | Quantum Drive | 0.8 | 5 | 160.0 | 239 |
+| 769 | Cutter | Wayfare | D | Quantum Drive | 0.8 | 5 | 160.0 | 170 |
+| 770 | Cutter | Goliath | C | Quantum Drive | 0.8 | 5 | 160.0 | 219 |
+| 771 | Cutter Rambler | Eos | C | Quantum Drive | 0.8 | 5 | 160.0 | 199 |
+| 772 | Cutter Rambler | Voyage | B | Quantum Drive | 0.8 | 5 | 160.0 | 208 |
+| 773 | Cutter Rambler | Expedition | C | Quantum Drive | 0.8 | 5 | 160.0 | 189 |
+| 774 | Cutter Rambler | Burst | B | Quantum Drive | 0.8 | 5 | 160.0 | 230 |
+| 775 | Cutter Rambler | Rush | C | Quantum Drive | 0.8 | 5 | 160.0 | 209 |
+| 776 | Cutter Rambler | Flood | D | Quantum Drive | 0.8 | 5 | 160.0 | 188 |
+| 777 | Cutter Rambler | Atlas | A | Quantum Drive | 0.8 | 5 | 160.0 | 259 |
+| 778 | Cutter Rambler | Siren | B | Quantum Drive | 0.8 | 5 | 160.0 | 178 |
+| 779 | Cutter Rambler | VK-00 | A | Quantum Drive | 0.8 | 5 | 160.0 | 210 |
+| 780 | Cutter Rambler | Hyperion | B | Quantum Drive | 0.8 | 5 | 160.0 | 219 |
+| 781 | Cutter Rambler | Beacon | C | Quantum Drive | 0.8 | 5 | 160.0 | 161 |
+| 782 | Cutter Rambler | FoxFire ★ | B | Quantum Drive | 0.8 | 5 | 160.0 | 263 |
+| 783 | Cutter Rambler | Colossus | B | Quantum Drive | 0.8 | 5 | 160.0 | 241 |
+| 784 | Cutter Rambler | Vulcan | D | Quantum Drive | 0.8 | 5 | 160.0 | 197 |
+| 785 | Cutter Rambler | LightFire | C | Quantum Drive | 0.8 | 5 | 160.0 | 239 |
+| 786 | Cutter Rambler | Wayfare | D | Quantum Drive | 0.8 | 5 | 160.0 | 170 |
+| 787 | Cutter Rambler | Goliath | C | Quantum Drive | 0.8 | 5 | 160.0 | 219 |
 | 788 | MISC Reliant Sen | Eos | C | Quantum Drive | 0.8 | 5 | 160.0 | 199 |
 | 789 | MISC Reliant Sen | Voyage | B | Quantum Drive | 0.8 | 5 | 160.0 | 208 |
 | 790 | MISC Reliant Sen | Expedition | C | Quantum Drive | 0.8 | 5 | 160.0 | 189 |
@@ -815,86 +815,86 @@ When neither source provides the raw QuantumFuel value, `quantum_fuel_requiremen
 | 802 | MISC Reliant Sen | LightFire | C | Quantum Drive | 0.8 | 5 | 160.0 | 239 |
 | 803 | MISC Reliant Sen | Wayfare | D | Quantum Drive | 0.8 | 5 | 160.0 | 170 |
 | 804 | MISC Reliant Sen | Goliath ★ | C | Quantum Drive | 0.8 | 5 | 160.0 | 219 |
-| 805 | RSI Salvation | Eos | C | Quantum Drive | 0.8 | 5 | 160.0 | 199 |
-| 806 | RSI Salvation | Voyage | B | Quantum Drive | 0.8 | 5 | 160.0 | 208 |
-| 807 | RSI Salvation | Expedition | C | Quantum Drive | 0.8 | 5 | 160.0 | 189 |
-| 808 | RSI Salvation | Burst | B | Quantum Drive | 0.8 | 5 | 160.0 | 230 |
-| 809 | RSI Salvation | Rush | C | Quantum Drive | 0.8 | 5 | 160.0 | 209 |
-| 810 | RSI Salvation | Flood | D | Quantum Drive | 0.8 | 5 | 160.0 | 188 |
-| 811 | RSI Salvation | Atlas | A | Quantum Drive | 0.8 | 5 | 160.0 | 259 |
-| 812 | RSI Salvation | Siren | B | Quantum Drive | 0.8 | 5 | 160.0 | 178 |
-| 813 | RSI Salvation | VK-00 | A | Quantum Drive | 0.8 | 5 | 160.0 | 210 |
-| 814 | RSI Salvation | Hyperion | B | Quantum Drive | 0.8 | 5 | 160.0 | 219 |
-| 815 | RSI Salvation | Beacon | C | Quantum Drive | 0.8 | 5 | 160.0 | 161 |
-| 816 | RSI Salvation | FoxFire | B | Quantum Drive | 0.8 | 5 | 160.0 | 263 |
-| 817 | RSI Salvation | Colossus ★ | B | Quantum Drive | 0.8 | 5 | 160.0 | 241 |
-| 818 | RSI Salvation | Vulcan | D | Quantum Drive | 0.8 | 5 | 160.0 | 197 |
-| 819 | RSI Salvation | LightFire | C | Quantum Drive | 0.8 | 5 | 160.0 | 239 |
-| 820 | RSI Salvation | Wayfare | D | Quantum Drive | 0.8 | 5 | 160.0 | 170 |
-| 821 | RSI Salvation | Goliath | C | Quantum Drive | 0.8 | 5 | 160.0 | 219 |
-| 822 | Aegis Avenger Stalker | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 823 | Aegis Avenger Stalker | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 824 | Aegis Avenger Stalker | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
-| 825 | Aegis Avenger Titan | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 826 | Aegis Avenger Titan | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 827 | Aegis Avenger Titan | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
-| 828 | Aegis Avenger Titan Renegade | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 829 | Aegis Avenger Titan Renegade | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 830 | Aegis Avenger Titan Renegade | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
-| 831 | Aegis Avenger Warlock | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 832 | Aegis Avenger Warlock | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 833 | Aegis Avenger Warlock | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
-| 834 | Aegis Gladius | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 835 | Aegis Gladius | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 836 | Aegis Gladius | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
-| 837 | Aegis Gladius Valiant | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 838 | Aegis Gladius Valiant | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 839 | Aegis Gladius Valiant | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
-| 840 | Anvil Arrow | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 841 | Anvil Arrow | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 842 | Anvil Arrow | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
-| 843 | Anvil Hawk | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 844 | Anvil Hawk | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 845 | Anvil Hawk | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
-| 846 | Aopoa Khartu-al | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 847 | Aopoa Khartu-al | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 848 | Aopoa Khartu-al | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
-| 849 | C.O. Mustang Alpha | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 850 | C.O. Mustang Alpha | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 851 | C.O. Mustang Alpha | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
-| 852 | C.O. Mustang Delta | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 853 | C.O. Mustang Delta | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 854 | C.O. Mustang Delta | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
-| 855 | C.O. Mustang Gamma | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 856 | C.O. Mustang Gamma | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 857 | C.O. Mustang Gamma | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
-| 858 | Esperia Blade | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 859 | Esperia Blade | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 860 | Esperia Blade | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
-| 861 | Esperia Talon | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 862 | Esperia Talon | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 863 | Esperia Talon | Drift ★ | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
-| 864 | Esperia Talon Shrike | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 865 | Esperia Talon Shrike | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 866 | Esperia Talon Shrike | Drift ★ | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
-| 867 | Grey's Basher | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 868 | Grey's Basher | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 869 | Grey's Basher | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
-| 870 | Mirai Razor | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 871 | Mirai Razor | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 872 | Mirai Razor | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
-| 873 | Mirai Razor EX | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 874 | Mirai Razor EX | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 875 | Mirai Razor EX | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
-| 876 | Mirai Razor LX | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 877 | Mirai Razor LX | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 878 | Mirai Razor LX | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
-| 879 | Origin 350r | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 880 | Origin 350r | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 881 | Origin 350r | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
-| 882 | Origin 85X Limited | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
-| 883 | Origin 85X Limited | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
-| 884 | Origin 85X Limited | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 805 | Salvation | Eos | C | Quantum Drive | 0.8 | 5 | 160.0 | 199 |
+| 806 | Salvation | Voyage | B | Quantum Drive | 0.8 | 5 | 160.0 | 208 |
+| 807 | Salvation | Expedition | C | Quantum Drive | 0.8 | 5 | 160.0 | 189 |
+| 808 | Salvation | Burst | B | Quantum Drive | 0.8 | 5 | 160.0 | 230 |
+| 809 | Salvation | Rush | C | Quantum Drive | 0.8 | 5 | 160.0 | 209 |
+| 810 | Salvation | Flood | D | Quantum Drive | 0.8 | 5 | 160.0 | 188 |
+| 811 | Salvation | Atlas | A | Quantum Drive | 0.8 | 5 | 160.0 | 259 |
+| 812 | Salvation | Siren | B | Quantum Drive | 0.8 | 5 | 160.0 | 178 |
+| 813 | Salvation | VK-00 | A | Quantum Drive | 0.8 | 5 | 160.0 | 210 |
+| 814 | Salvation | Hyperion | B | Quantum Drive | 0.8 | 5 | 160.0 | 219 |
+| 815 | Salvation | Beacon | C | Quantum Drive | 0.8 | 5 | 160.0 | 161 |
+| 816 | Salvation | FoxFire | B | Quantum Drive | 0.8 | 5 | 160.0 | 263 |
+| 817 | Salvation | Colossus ★ | B | Quantum Drive | 0.8 | 5 | 160.0 | 241 |
+| 818 | Salvation | Vulcan | D | Quantum Drive | 0.8 | 5 | 160.0 | 197 |
+| 819 | Salvation | LightFire | C | Quantum Drive | 0.8 | 5 | 160.0 | 239 |
+| 820 | Salvation | Wayfare | D | Quantum Drive | 0.8 | 5 | 160.0 | 170 |
+| 821 | Salvation | Goliath | C | Quantum Drive | 0.8 | 5 | 160.0 | 219 |
+| 822 | 85X | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 823 | 85X | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 824 | 85X | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 825 | Aegis Avenger Stalker | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 826 | Aegis Avenger Stalker | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 827 | Aegis Avenger Stalker | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 828 | Aegis Avenger Titan | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 829 | Aegis Avenger Titan | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 830 | Aegis Avenger Titan | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 831 | Aegis Avenger Titan Renegade | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 832 | Aegis Avenger Titan Renegade | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 833 | Aegis Avenger Titan Renegade | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 834 | Aegis Avenger Warlock | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 835 | Aegis Avenger Warlock | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 836 | Aegis Avenger Warlock | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 837 | Aegis Gladius | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 838 | Aegis Gladius | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 839 | Aegis Gladius | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 840 | Aegis Gladius Valiant | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 841 | Aegis Gladius Valiant | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 842 | Aegis Gladius Valiant | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 843 | Anvil Arrow | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 844 | Anvil Arrow | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 845 | Anvil Arrow | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 846 | Anvil Hawk | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 847 | Anvil Hawk | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 848 | Anvil Hawk | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 849 | Aopoa Khartu-al | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 850 | Aopoa Khartu-al | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 851 | Aopoa Khartu-al | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 852 | C.O. Mustang Alpha | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 853 | C.O. Mustang Alpha | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 854 | C.O. Mustang Alpha | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 855 | C.O. Mustang Delta | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 856 | C.O. Mustang Delta | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 857 | C.O. Mustang Delta | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 858 | C.O. Mustang Gamma | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 859 | C.O. Mustang Gamma | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 860 | C.O. Mustang Gamma | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 861 | Esperia Blade | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 862 | Esperia Blade | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 863 | Esperia Blade | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 864 | Esperia Talon | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 865 | Esperia Talon | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 866 | Esperia Talon | Drift ★ | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 867 | Esperia Talon Shrike | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 868 | Esperia Talon Shrike | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 869 | Esperia Talon Shrike | Drift ★ | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 870 | Grey's Basher | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 871 | Grey's Basher | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 872 | Grey's Basher | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 873 | Mirai Razor | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 874 | Mirai Razor | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 875 | Mirai Razor | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 876 | Mirai Razor EX | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 877 | Mirai Razor EX | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 878 | Mirai Razor EX | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 879 | Mirai Razor LX | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 880 | Mirai Razor LX | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 881 | Mirai Razor LX | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
+| 882 | Origin 350r | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
+| 883 | Origin 350r | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
+| 884 | Origin 350r | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
 | 885 | Origin M50 Interceptor | Spectre | A | Quantum Drive | 0.6 | 4 | 150.0 | 218 |
 | 886 | Origin M50 Interceptor | Zephyr | B | Quantum Drive | 0.6 | 4 | 150.0 | 184 |
 | 887 | Origin M50 Interceptor | Drift | C | Quantum Drive | 0.6 | 4 | 150.0 | 167 |
@@ -1017,363 +1017,363 @@ When neither source provides the raw QuantumFuel value, `quantum_fuel_requiremen
 | 1004 | Origin 325a | LightFire | C | Quantum Drive | 0.7 | 5 | 140.0 | 239 |
 | 1005 | Origin 325a | Wayfare | D | Quantum Drive | 0.7 | 5 | 140.0 | 170 |
 | 1006 | Origin 325a | Goliath | C | Quantum Drive | 0.7 | 5 | 140.0 | 219 |
-| 1007 | Aegis Avenger Stalker | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1008 | Aegis Avenger Stalker | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1009 | Aegis Avenger Stalker | Expedition ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1010 | Aegis Avenger Stalker | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1011 | Aegis Avenger Stalker | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1012 | Aegis Avenger Stalker | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1013 | Aegis Avenger Stalker | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1014 | Aegis Avenger Stalker | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1015 | Aegis Avenger Stalker | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1016 | Aegis Avenger Stalker | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1017 | Aegis Avenger Stalker | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1018 | Aegis Avenger Stalker | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1019 | Aegis Avenger Stalker | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1020 | Aegis Avenger Stalker | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1021 | Aegis Avenger Stalker | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1022 | Aegis Avenger Stalker | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1023 | Aegis Avenger Stalker | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1024 | Aegis Avenger Titan | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1025 | Aegis Avenger Titan | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1026 | Aegis Avenger Titan | Expedition ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1027 | Aegis Avenger Titan | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1028 | Aegis Avenger Titan | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1029 | Aegis Avenger Titan | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1030 | Aegis Avenger Titan | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1031 | Aegis Avenger Titan | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1032 | Aegis Avenger Titan | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1033 | Aegis Avenger Titan | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1034 | Aegis Avenger Titan | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1035 | Aegis Avenger Titan | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1036 | Aegis Avenger Titan | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1037 | Aegis Avenger Titan | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1038 | Aegis Avenger Titan | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1039 | Aegis Avenger Titan | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1040 | Aegis Avenger Titan | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1041 | Aegis Avenger Titan Renegade | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1042 | Aegis Avenger Titan Renegade | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1043 | Aegis Avenger Titan Renegade | Expedition ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1044 | Aegis Avenger Titan Renegade | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1045 | Aegis Avenger Titan Renegade | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1046 | Aegis Avenger Titan Renegade | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1047 | Aegis Avenger Titan Renegade | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1048 | Aegis Avenger Titan Renegade | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1049 | Aegis Avenger Titan Renegade | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1050 | Aegis Avenger Titan Renegade | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1051 | Aegis Avenger Titan Renegade | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1052 | Aegis Avenger Titan Renegade | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1053 | Aegis Avenger Titan Renegade | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1054 | Aegis Avenger Titan Renegade | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1055 | Aegis Avenger Titan Renegade | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1056 | Aegis Avenger Titan Renegade | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1057 | Aegis Avenger Titan Renegade | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1058 | Aegis Avenger Warlock | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1059 | Aegis Avenger Warlock | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1060 | Aegis Avenger Warlock | Expedition ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1061 | Aegis Avenger Warlock | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1062 | Aegis Avenger Warlock | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1063 | Aegis Avenger Warlock | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1064 | Aegis Avenger Warlock | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1065 | Aegis Avenger Warlock | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1066 | Aegis Avenger Warlock | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1067 | Aegis Avenger Warlock | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1068 | Aegis Avenger Warlock | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1069 | Aegis Avenger Warlock | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1070 | Aegis Avenger Warlock | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1071 | Aegis Avenger Warlock | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1072 | Aegis Avenger Warlock | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1073 | Aegis Avenger Warlock | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1074 | Aegis Avenger Warlock | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1075 | Aegis Gladius | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1076 | Aegis Gladius | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1077 | Aegis Gladius | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1078 | Aegis Gladius | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1079 | Aegis Gladius | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1080 | Aegis Gladius | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1081 | Aegis Gladius | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1082 | Aegis Gladius | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1083 | Aegis Gladius | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1084 | Aegis Gladius | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1085 | Aegis Gladius | Beacon ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1086 | Aegis Gladius | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1087 | Aegis Gladius | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1088 | Aegis Gladius | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1089 | Aegis Gladius | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1090 | Aegis Gladius | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1091 | Aegis Gladius | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1092 | Aegis Gladius Valiant | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1093 | Aegis Gladius Valiant | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1094 | Aegis Gladius Valiant | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1095 | Aegis Gladius Valiant | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1096 | Aegis Gladius Valiant | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1097 | Aegis Gladius Valiant | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1098 | Aegis Gladius Valiant | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1099 | Aegis Gladius Valiant | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1100 | Aegis Gladius Valiant | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1101 | Aegis Gladius Valiant | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1102 | Aegis Gladius Valiant | Beacon ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1103 | Aegis Gladius Valiant | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1104 | Aegis Gladius Valiant | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1105 | Aegis Gladius Valiant | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1106 | Aegis Gladius Valiant | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1107 | Aegis Gladius Valiant | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1108 | Aegis Gladius Valiant | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1109 | Anvil Arrow | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1110 | Anvil Arrow | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1111 | Anvil Arrow | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1112 | Anvil Arrow | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1113 | Anvil Arrow | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1114 | Anvil Arrow | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1115 | Anvil Arrow | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1116 | Anvil Arrow | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1117 | Anvil Arrow | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1118 | Anvil Arrow | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1119 | Anvil Arrow | Beacon ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1120 | Anvil Arrow | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1121 | Anvil Arrow | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1122 | Anvil Arrow | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1123 | Anvil Arrow | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1124 | Anvil Arrow | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1125 | Anvil Arrow | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1126 | Anvil Hawk | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1127 | Anvil Hawk | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1128 | Anvil Hawk | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1129 | Anvil Hawk | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1130 | Anvil Hawk | Rush ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1131 | Anvil Hawk | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1132 | Anvil Hawk | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1133 | Anvil Hawk | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1134 | Anvil Hawk | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1135 | Anvil Hawk | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1136 | Anvil Hawk | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1137 | Anvil Hawk | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1138 | Anvil Hawk | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1139 | Anvil Hawk | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1140 | Anvil Hawk | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1141 | Anvil Hawk | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1142 | Anvil Hawk | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1143 | Aopoa Khartu-al | Eos ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1144 | Aopoa Khartu-al | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1145 | Aopoa Khartu-al | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1146 | Aopoa Khartu-al | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1147 | Aopoa Khartu-al | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1148 | Aopoa Khartu-al | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1149 | Aopoa Khartu-al | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1150 | Aopoa Khartu-al | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1151 | Aopoa Khartu-al | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1152 | Aopoa Khartu-al | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1153 | Aopoa Khartu-al | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1154 | Aopoa Khartu-al | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1155 | Aopoa Khartu-al | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1156 | Aopoa Khartu-al | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1157 | Aopoa Khartu-al | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1158 | Aopoa Khartu-al | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1159 | Aopoa Khartu-al | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1160 | C.O. Mustang Alpha | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1161 | C.O. Mustang Alpha | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1162 | C.O. Mustang Alpha | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1163 | C.O. Mustang Alpha | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1164 | C.O. Mustang Alpha | Rush ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1165 | C.O. Mustang Alpha | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1166 | C.O. Mustang Alpha | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1167 | C.O. Mustang Alpha | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1168 | C.O. Mustang Alpha | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1169 | C.O. Mustang Alpha | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1170 | C.O. Mustang Alpha | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1171 | C.O. Mustang Alpha | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1172 | C.O. Mustang Alpha | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1173 | C.O. Mustang Alpha | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1174 | C.O. Mustang Alpha | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1175 | C.O. Mustang Alpha | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1176 | C.O. Mustang Alpha | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1177 | C.O. Mustang Delta | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1178 | C.O. Mustang Delta | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1179 | C.O. Mustang Delta | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1180 | C.O. Mustang Delta | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1181 | C.O. Mustang Delta | Rush ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1182 | C.O. Mustang Delta | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1183 | C.O. Mustang Delta | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1184 | C.O. Mustang Delta | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1185 | C.O. Mustang Delta | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1186 | C.O. Mustang Delta | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1187 | C.O. Mustang Delta | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1188 | C.O. Mustang Delta | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1189 | C.O. Mustang Delta | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1190 | C.O. Mustang Delta | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1191 | C.O. Mustang Delta | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1192 | C.O. Mustang Delta | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1193 | C.O. Mustang Delta | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1194 | C.O. Mustang Gamma | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1195 | C.O. Mustang Gamma | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1196 | C.O. Mustang Gamma | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1197 | C.O. Mustang Gamma | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1198 | C.O. Mustang Gamma | Rush ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1199 | C.O. Mustang Gamma | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1200 | C.O. Mustang Gamma | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1201 | C.O. Mustang Gamma | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1202 | C.O. Mustang Gamma | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1203 | C.O. Mustang Gamma | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1204 | C.O. Mustang Gamma | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1205 | C.O. Mustang Gamma | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1206 | C.O. Mustang Gamma | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1207 | C.O. Mustang Gamma | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1208 | C.O. Mustang Gamma | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1209 | C.O. Mustang Gamma | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1210 | C.O. Mustang Gamma | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1211 | Esperia Blade | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1212 | Esperia Blade | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1213 | Esperia Blade | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1214 | Esperia Blade | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1215 | Esperia Blade | Rush ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1216 | Esperia Blade | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1217 | Esperia Blade | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1218 | Esperia Blade | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1219 | Esperia Blade | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1220 | Esperia Blade | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1221 | Esperia Blade | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1222 | Esperia Blade | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1223 | Esperia Blade | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1224 | Esperia Blade | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1225 | Esperia Blade | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1226 | Esperia Blade | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1227 | Esperia Blade | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1228 | Esperia Talon | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1229 | Esperia Talon | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1230 | Esperia Talon | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1231 | Esperia Talon | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1232 | Esperia Talon | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1233 | Esperia Talon | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1234 | Esperia Talon | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1235 | Esperia Talon | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1236 | Esperia Talon | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1237 | Esperia Talon | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1238 | Esperia Talon | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1239 | Esperia Talon | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1240 | Esperia Talon | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1241 | Esperia Talon | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1242 | Esperia Talon | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1243 | Esperia Talon | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1244 | Esperia Talon | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1245 | Esperia Talon Shrike | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1246 | Esperia Talon Shrike | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1247 | Esperia Talon Shrike | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1248 | Esperia Talon Shrike | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1249 | Esperia Talon Shrike | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1250 | Esperia Talon Shrike | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1251 | Esperia Talon Shrike | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1252 | Esperia Talon Shrike | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1253 | Esperia Talon Shrike | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1254 | Esperia Talon Shrike | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1255 | Esperia Talon Shrike | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1256 | Esperia Talon Shrike | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1257 | Esperia Talon Shrike | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1258 | Esperia Talon Shrike | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1259 | Esperia Talon Shrike | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1260 | Esperia Talon Shrike | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1261 | Esperia Talon Shrike | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1262 | Grey's Basher | Eos ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1263 | Grey's Basher | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1264 | Grey's Basher | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1265 | Grey's Basher | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1266 | Grey's Basher | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1267 | Grey's Basher | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1268 | Grey's Basher | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1269 | Grey's Basher | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1270 | Grey's Basher | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1271 | Grey's Basher | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1272 | Grey's Basher | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1273 | Grey's Basher | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1274 | Grey's Basher | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1275 | Grey's Basher | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1276 | Grey's Basher | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1277 | Grey's Basher | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1278 | Grey's Basher | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1279 | Mirai Razor | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1280 | Mirai Razor | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1281 | Mirai Razor | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1282 | Mirai Razor | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1283 | Mirai Razor | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1284 | Mirai Razor | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1285 | Mirai Razor | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1286 | Mirai Razor | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1287 | Mirai Razor | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1288 | Mirai Razor | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1289 | Mirai Razor | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1290 | Mirai Razor | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1291 | Mirai Razor | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1292 | Mirai Razor | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1293 | Mirai Razor | LightFire ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1294 | Mirai Razor | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1295 | Mirai Razor | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1296 | Mirai Razor EX | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1297 | Mirai Razor EX | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1298 | Mirai Razor EX | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1299 | Mirai Razor EX | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1300 | Mirai Razor EX | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1301 | Mirai Razor EX | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1302 | Mirai Razor EX | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1303 | Mirai Razor EX | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1304 | Mirai Razor EX | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1305 | Mirai Razor EX | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1306 | Mirai Razor EX | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1307 | Mirai Razor EX | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1308 | Mirai Razor EX | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1309 | Mirai Razor EX | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1310 | Mirai Razor EX | LightFire ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1311 | Mirai Razor EX | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1312 | Mirai Razor EX | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1313 | Mirai Razor LX | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1314 | Mirai Razor LX | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1315 | Mirai Razor LX | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1316 | Mirai Razor LX | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1317 | Mirai Razor LX | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1318 | Mirai Razor LX | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1319 | Mirai Razor LX | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1320 | Mirai Razor LX | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1321 | Mirai Razor LX | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1322 | Mirai Razor LX | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1323 | Mirai Razor LX | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1324 | Mirai Razor LX | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1325 | Mirai Razor LX | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1326 | Mirai Razor LX | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1327 | Mirai Razor LX | LightFire ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1328 | Mirai Razor LX | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1329 | Mirai Razor LX | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1330 | Origin 350r | Eos ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1331 | Origin 350r | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1332 | Origin 350r | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1333 | Origin 350r | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1334 | Origin 350r | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1335 | Origin 350r | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1336 | Origin 350r | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1337 | Origin 350r | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1338 | Origin 350r | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1339 | Origin 350r | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1340 | Origin 350r | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1341 | Origin 350r | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1342 | Origin 350r | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1343 | Origin 350r | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1344 | Origin 350r | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1345 | Origin 350r | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1346 | Origin 350r | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1347 | Origin 85X Limited | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
-| 1348 | Origin 85X Limited | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
-| 1349 | Origin 85X Limited | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
-| 1350 | Origin 85X Limited | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
-| 1351 | Origin 85X Limited | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
-| 1352 | Origin 85X Limited | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
-| 1353 | Origin 85X Limited | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
-| 1354 | Origin 85X Limited | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
-| 1355 | Origin 85X Limited | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
-| 1356 | Origin 85X Limited | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
-| 1357 | Origin 85X Limited | Beacon ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
-| 1358 | Origin 85X Limited | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
-| 1359 | Origin 85X Limited | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
-| 1360 | Origin 85X Limited | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
-| 1361 | Origin 85X Limited | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
-| 1362 | Origin 85X Limited | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
-| 1363 | Origin 85X Limited | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1007 | 85X | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1008 | 85X | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1009 | 85X | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1010 | 85X | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1011 | 85X | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1012 | 85X | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1013 | 85X | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1014 | 85X | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1015 | 85X | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1016 | 85X | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1017 | 85X | Beacon ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1018 | 85X | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1019 | 85X | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1020 | 85X | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1021 | 85X | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1022 | 85X | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1023 | 85X | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1024 | Aegis Avenger Stalker | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1025 | Aegis Avenger Stalker | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1026 | Aegis Avenger Stalker | Expedition ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1027 | Aegis Avenger Stalker | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1028 | Aegis Avenger Stalker | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1029 | Aegis Avenger Stalker | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1030 | Aegis Avenger Stalker | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1031 | Aegis Avenger Stalker | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1032 | Aegis Avenger Stalker | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1033 | Aegis Avenger Stalker | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1034 | Aegis Avenger Stalker | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1035 | Aegis Avenger Stalker | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1036 | Aegis Avenger Stalker | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1037 | Aegis Avenger Stalker | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1038 | Aegis Avenger Stalker | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1039 | Aegis Avenger Stalker | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1040 | Aegis Avenger Stalker | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1041 | Aegis Avenger Titan | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1042 | Aegis Avenger Titan | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1043 | Aegis Avenger Titan | Expedition ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1044 | Aegis Avenger Titan | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1045 | Aegis Avenger Titan | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1046 | Aegis Avenger Titan | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1047 | Aegis Avenger Titan | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1048 | Aegis Avenger Titan | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1049 | Aegis Avenger Titan | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1050 | Aegis Avenger Titan | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1051 | Aegis Avenger Titan | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1052 | Aegis Avenger Titan | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1053 | Aegis Avenger Titan | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1054 | Aegis Avenger Titan | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1055 | Aegis Avenger Titan | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1056 | Aegis Avenger Titan | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1057 | Aegis Avenger Titan | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1058 | Aegis Avenger Titan Renegade | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1059 | Aegis Avenger Titan Renegade | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1060 | Aegis Avenger Titan Renegade | Expedition ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1061 | Aegis Avenger Titan Renegade | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1062 | Aegis Avenger Titan Renegade | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1063 | Aegis Avenger Titan Renegade | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1064 | Aegis Avenger Titan Renegade | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1065 | Aegis Avenger Titan Renegade | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1066 | Aegis Avenger Titan Renegade | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1067 | Aegis Avenger Titan Renegade | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1068 | Aegis Avenger Titan Renegade | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1069 | Aegis Avenger Titan Renegade | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1070 | Aegis Avenger Titan Renegade | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1071 | Aegis Avenger Titan Renegade | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1072 | Aegis Avenger Titan Renegade | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1073 | Aegis Avenger Titan Renegade | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1074 | Aegis Avenger Titan Renegade | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1075 | Aegis Avenger Warlock | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1076 | Aegis Avenger Warlock | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1077 | Aegis Avenger Warlock | Expedition ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1078 | Aegis Avenger Warlock | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1079 | Aegis Avenger Warlock | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1080 | Aegis Avenger Warlock | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1081 | Aegis Avenger Warlock | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1082 | Aegis Avenger Warlock | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1083 | Aegis Avenger Warlock | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1084 | Aegis Avenger Warlock | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1085 | Aegis Avenger Warlock | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1086 | Aegis Avenger Warlock | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1087 | Aegis Avenger Warlock | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1088 | Aegis Avenger Warlock | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1089 | Aegis Avenger Warlock | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1090 | Aegis Avenger Warlock | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1091 | Aegis Avenger Warlock | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1092 | Aegis Gladius | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1093 | Aegis Gladius | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1094 | Aegis Gladius | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1095 | Aegis Gladius | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1096 | Aegis Gladius | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1097 | Aegis Gladius | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1098 | Aegis Gladius | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1099 | Aegis Gladius | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1100 | Aegis Gladius | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1101 | Aegis Gladius | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1102 | Aegis Gladius | Beacon ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1103 | Aegis Gladius | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1104 | Aegis Gladius | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1105 | Aegis Gladius | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1106 | Aegis Gladius | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1107 | Aegis Gladius | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1108 | Aegis Gladius | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1109 | Aegis Gladius Valiant | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1110 | Aegis Gladius Valiant | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1111 | Aegis Gladius Valiant | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1112 | Aegis Gladius Valiant | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1113 | Aegis Gladius Valiant | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1114 | Aegis Gladius Valiant | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1115 | Aegis Gladius Valiant | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1116 | Aegis Gladius Valiant | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1117 | Aegis Gladius Valiant | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1118 | Aegis Gladius Valiant | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1119 | Aegis Gladius Valiant | Beacon ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1120 | Aegis Gladius Valiant | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1121 | Aegis Gladius Valiant | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1122 | Aegis Gladius Valiant | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1123 | Aegis Gladius Valiant | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1124 | Aegis Gladius Valiant | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1125 | Aegis Gladius Valiant | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1126 | Anvil Arrow | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1127 | Anvil Arrow | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1128 | Anvil Arrow | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1129 | Anvil Arrow | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1130 | Anvil Arrow | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1131 | Anvil Arrow | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1132 | Anvil Arrow | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1133 | Anvil Arrow | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1134 | Anvil Arrow | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1135 | Anvil Arrow | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1136 | Anvil Arrow | Beacon ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1137 | Anvil Arrow | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1138 | Anvil Arrow | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1139 | Anvil Arrow | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1140 | Anvil Arrow | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1141 | Anvil Arrow | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1142 | Anvil Arrow | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1143 | Anvil Hawk | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1144 | Anvil Hawk | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1145 | Anvil Hawk | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1146 | Anvil Hawk | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1147 | Anvil Hawk | Rush ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1148 | Anvil Hawk | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1149 | Anvil Hawk | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1150 | Anvil Hawk | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1151 | Anvil Hawk | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1152 | Anvil Hawk | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1153 | Anvil Hawk | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1154 | Anvil Hawk | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1155 | Anvil Hawk | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1156 | Anvil Hawk | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1157 | Anvil Hawk | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1158 | Anvil Hawk | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1159 | Anvil Hawk | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1160 | Aopoa Khartu-al | Eos ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1161 | Aopoa Khartu-al | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1162 | Aopoa Khartu-al | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1163 | Aopoa Khartu-al | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1164 | Aopoa Khartu-al | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1165 | Aopoa Khartu-al | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1166 | Aopoa Khartu-al | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1167 | Aopoa Khartu-al | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1168 | Aopoa Khartu-al | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1169 | Aopoa Khartu-al | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1170 | Aopoa Khartu-al | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1171 | Aopoa Khartu-al | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1172 | Aopoa Khartu-al | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1173 | Aopoa Khartu-al | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1174 | Aopoa Khartu-al | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1175 | Aopoa Khartu-al | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1176 | Aopoa Khartu-al | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1177 | C.O. Mustang Alpha | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1178 | C.O. Mustang Alpha | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1179 | C.O. Mustang Alpha | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1180 | C.O. Mustang Alpha | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1181 | C.O. Mustang Alpha | Rush ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1182 | C.O. Mustang Alpha | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1183 | C.O. Mustang Alpha | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1184 | C.O. Mustang Alpha | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1185 | C.O. Mustang Alpha | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1186 | C.O. Mustang Alpha | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1187 | C.O. Mustang Alpha | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1188 | C.O. Mustang Alpha | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1189 | C.O. Mustang Alpha | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1190 | C.O. Mustang Alpha | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1191 | C.O. Mustang Alpha | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1192 | C.O. Mustang Alpha | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1193 | C.O. Mustang Alpha | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1194 | C.O. Mustang Delta | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1195 | C.O. Mustang Delta | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1196 | C.O. Mustang Delta | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1197 | C.O. Mustang Delta | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1198 | C.O. Mustang Delta | Rush ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1199 | C.O. Mustang Delta | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1200 | C.O. Mustang Delta | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1201 | C.O. Mustang Delta | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1202 | C.O. Mustang Delta | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1203 | C.O. Mustang Delta | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1204 | C.O. Mustang Delta | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1205 | C.O. Mustang Delta | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1206 | C.O. Mustang Delta | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1207 | C.O. Mustang Delta | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1208 | C.O. Mustang Delta | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1209 | C.O. Mustang Delta | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1210 | C.O. Mustang Delta | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1211 | C.O. Mustang Gamma | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1212 | C.O. Mustang Gamma | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1213 | C.O. Mustang Gamma | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1214 | C.O. Mustang Gamma | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1215 | C.O. Mustang Gamma | Rush ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1216 | C.O. Mustang Gamma | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1217 | C.O. Mustang Gamma | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1218 | C.O. Mustang Gamma | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1219 | C.O. Mustang Gamma | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1220 | C.O. Mustang Gamma | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1221 | C.O. Mustang Gamma | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1222 | C.O. Mustang Gamma | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1223 | C.O. Mustang Gamma | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1224 | C.O. Mustang Gamma | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1225 | C.O. Mustang Gamma | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1226 | C.O. Mustang Gamma | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1227 | C.O. Mustang Gamma | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1228 | Esperia Blade | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1229 | Esperia Blade | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1230 | Esperia Blade | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1231 | Esperia Blade | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1232 | Esperia Blade | Rush ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1233 | Esperia Blade | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1234 | Esperia Blade | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1235 | Esperia Blade | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1236 | Esperia Blade | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1237 | Esperia Blade | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1238 | Esperia Blade | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1239 | Esperia Blade | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1240 | Esperia Blade | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1241 | Esperia Blade | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1242 | Esperia Blade | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1243 | Esperia Blade | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1244 | Esperia Blade | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1245 | Esperia Talon | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1246 | Esperia Talon | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1247 | Esperia Talon | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1248 | Esperia Talon | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1249 | Esperia Talon | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1250 | Esperia Talon | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1251 | Esperia Talon | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1252 | Esperia Talon | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1253 | Esperia Talon | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1254 | Esperia Talon | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1255 | Esperia Talon | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1256 | Esperia Talon | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1257 | Esperia Talon | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1258 | Esperia Talon | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1259 | Esperia Talon | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1260 | Esperia Talon | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1261 | Esperia Talon | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1262 | Esperia Talon Shrike | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1263 | Esperia Talon Shrike | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1264 | Esperia Talon Shrike | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1265 | Esperia Talon Shrike | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1266 | Esperia Talon Shrike | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1267 | Esperia Talon Shrike | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1268 | Esperia Talon Shrike | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1269 | Esperia Talon Shrike | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1270 | Esperia Talon Shrike | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1271 | Esperia Talon Shrike | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1272 | Esperia Talon Shrike | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1273 | Esperia Talon Shrike | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1274 | Esperia Talon Shrike | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1275 | Esperia Talon Shrike | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1276 | Esperia Talon Shrike | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1277 | Esperia Talon Shrike | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1278 | Esperia Talon Shrike | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1279 | Grey's Basher | Eos ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1280 | Grey's Basher | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1281 | Grey's Basher | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1282 | Grey's Basher | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1283 | Grey's Basher | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1284 | Grey's Basher | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1285 | Grey's Basher | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1286 | Grey's Basher | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1287 | Grey's Basher | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1288 | Grey's Basher | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1289 | Grey's Basher | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1290 | Grey's Basher | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1291 | Grey's Basher | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1292 | Grey's Basher | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1293 | Grey's Basher | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1294 | Grey's Basher | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1295 | Grey's Basher | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1296 | Mirai Razor | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1297 | Mirai Razor | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1298 | Mirai Razor | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1299 | Mirai Razor | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1300 | Mirai Razor | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1301 | Mirai Razor | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1302 | Mirai Razor | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1303 | Mirai Razor | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1304 | Mirai Razor | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1305 | Mirai Razor | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1306 | Mirai Razor | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1307 | Mirai Razor | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1308 | Mirai Razor | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1309 | Mirai Razor | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1310 | Mirai Razor | LightFire ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1311 | Mirai Razor | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1312 | Mirai Razor | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1313 | Mirai Razor EX | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1314 | Mirai Razor EX | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1315 | Mirai Razor EX | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1316 | Mirai Razor EX | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1317 | Mirai Razor EX | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1318 | Mirai Razor EX | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1319 | Mirai Razor EX | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1320 | Mirai Razor EX | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1321 | Mirai Razor EX | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1322 | Mirai Razor EX | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1323 | Mirai Razor EX | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1324 | Mirai Razor EX | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1325 | Mirai Razor EX | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1326 | Mirai Razor EX | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1327 | Mirai Razor EX | LightFire ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1328 | Mirai Razor EX | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1329 | Mirai Razor EX | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1330 | Mirai Razor LX | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1331 | Mirai Razor LX | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1332 | Mirai Razor LX | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1333 | Mirai Razor LX | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1334 | Mirai Razor LX | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1335 | Mirai Razor LX | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1336 | Mirai Razor LX | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1337 | Mirai Razor LX | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1338 | Mirai Razor LX | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1339 | Mirai Razor LX | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1340 | Mirai Razor LX | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1341 | Mirai Razor LX | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1342 | Mirai Razor LX | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1343 | Mirai Razor LX | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1344 | Mirai Razor LX | LightFire ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1345 | Mirai Razor LX | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1346 | Mirai Razor LX | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1347 | Origin 350r | Eos ★ | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
+| 1348 | Origin 350r | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
+| 1349 | Origin 350r | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
+| 1350 | Origin 350r | Burst | B | Quantum Drive | 0.6 | 5 | 120.0 | 230 |
+| 1351 | Origin 350r | Rush | C | Quantum Drive | 0.6 | 5 | 120.0 | 209 |
+| 1352 | Origin 350r | Flood | D | Quantum Drive | 0.6 | 5 | 120.0 | 188 |
+| 1353 | Origin 350r | Atlas | A | Quantum Drive | 0.6 | 5 | 120.0 | 259 |
+| 1354 | Origin 350r | Siren | B | Quantum Drive | 0.6 | 5 | 120.0 | 178 |
+| 1355 | Origin 350r | VK-00 | A | Quantum Drive | 0.6 | 5 | 120.0 | 210 |
+| 1356 | Origin 350r | Hyperion | B | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
+| 1357 | Origin 350r | Beacon | C | Quantum Drive | 0.6 | 5 | 120.0 | 161 |
+| 1358 | Origin 350r | FoxFire | B | Quantum Drive | 0.6 | 5 | 120.0 | 263 |
+| 1359 | Origin 350r | Colossus | B | Quantum Drive | 0.6 | 5 | 120.0 | 241 |
+| 1360 | Origin 350r | Vulcan | D | Quantum Drive | 0.6 | 5 | 120.0 | 197 |
+| 1361 | Origin 350r | LightFire | C | Quantum Drive | 0.6 | 5 | 120.0 | 239 |
+| 1362 | Origin 350r | Wayfare | D | Quantum Drive | 0.6 | 5 | 120.0 | 170 |
+| 1363 | Origin 350r | Goliath | C | Quantum Drive | 0.6 | 5 | 120.0 | 219 |
 | 1364 | Origin M50 Interceptor | Eos | C | Quantum Drive | 0.6 | 5 | 120.0 | 199 |
 | 1365 | Origin M50 Interceptor | Voyage | B | Quantum Drive | 0.6 | 5 | 120.0 | 208 |
 | 1366 | Origin M50 Interceptor | Expedition | C | Quantum Drive | 0.6 | 5 | 120.0 | 189 |
@@ -1417,15 +1417,15 @@ When neither source provides the raw QuantumFuel value, `quantum_fuel_requiremen
 | 19 | Origin 600i Touring | Huracan | B | Quantum Drive | 9.9 | 20 | 495.0 | 304 |
 | 20 | Origin 600i Touring | Yaluk | D | Quantum Drive | 9.9 | 20 | 495.0 | 248 |
 | 21 | Origin 600i Touring | Bolon | C | Quantum Drive | 9.9 | 20 | 495.0 | 276 |
-| 22 | Gatac Railen | Nova | C | Quantum Drive | 8.8 | 18 | 488.9 | 211 |
-| 23 | Gatac Railen | Spicule | A | Quantum Drive | 8.8 | 18 | 488.9 | 274 |
-| 24 | Gatac Railen | Bolt | B | Quantum Drive | 8.8 | 18 | 488.9 | 232 |
-| 25 | MISC Starlancer MAX | Nova | C | Quantum Drive | 8.6 | 18 | 477.8 | 211 |
-| 26 | MISC Starlancer MAX | Spicule | A | Quantum Drive | 8.6 | 18 | 477.8 | 274 |
-| 27 | MISC Starlancer MAX | Bolt | B | Quantum Drive | 8.6 | 18 | 477.8 | 232 |
-| 28 | MISC Starlancer TAC | Nova | C | Quantum Drive | 8.6 | 18 | 477.8 | 211 |
-| 29 | MISC Starlancer TAC | Spicule | A | Quantum Drive | 8.6 | 18 | 477.8 | 274 |
-| 30 | MISC Starlancer TAC | Bolt | B | Quantum Drive | 8.6 | 18 | 477.8 | 232 |
+| 22 | Railen | Nova | C | Quantum Drive | 8.8 | 18 | 488.9 | 211 |
+| 23 | Railen | Spicule | A | Quantum Drive | 8.8 | 18 | 488.9 | 274 |
+| 24 | Railen | Bolt | B | Quantum Drive | 8.8 | 18 | 488.9 | 232 |
+| 25 | Starlancer MAX | Nova | C | Quantum Drive | 8.6 | 18 | 477.8 | 211 |
+| 26 | Starlancer MAX | Spicule | A | Quantum Drive | 8.6 | 18 | 477.8 | 274 |
+| 27 | Starlancer MAX | Bolt | B | Quantum Drive | 8.6 | 18 | 477.8 | 232 |
+| 28 | Starlancer TAC | Nova | C | Quantum Drive | 8.6 | 18 | 477.8 | 211 |
+| 29 | Starlancer TAC | Spicule | A | Quantum Drive | 8.6 | 18 | 477.8 | 274 |
+| 30 | Starlancer TAC | Bolt | B | Quantum Drive | 8.6 | 18 | 477.8 | 232 |
 | 31 | Origin 600i | Yeager | B | Quantum Drive | 9.9 | 21 | 471.4 | 224 |
 | 32 | Origin 600i | Crossfield | C | Quantum Drive | 9.9 | 21 | 471.4 | 203 |
 | 33 | Origin 600i | XL-1 | A | Quantum Drive | 9.9 | 21 | 471.4 | 264 |
@@ -1444,15 +1444,15 @@ When neither source provides the raw QuantumFuel value, `quantum_fuel_requiremen
 | 46 | MISC Hull B | Nova | C | Quantum Drive | 8.4 | 18 | 466.7 | 211 |
 | 47 | MISC Hull B | Spicule | A | Quantum Drive | 8.4 | 18 | 466.7 | 274 |
 | 48 | MISC Hull B | Bolt | B | Quantum Drive | 8.4 | 18 | 466.7 | 232 |
-| 49 | Crusader Mercury Star Runner | Nova | C | Quantum Drive | 8.1 | 18 | 450.0 | 211 |
-| 50 | Crusader Mercury Star Runner | Spicule | A | Quantum Drive | 8.1 | 18 | 450.0 | 274 |
-| 51 | Crusader Mercury Star Runner | Bolt | B | Quantum Drive | 8.1 | 18 | 450.0 | 232 |
-| 52 | Drake Corsair | Nova | C | Quantum Drive | 8.1 | 18 | 450.0 | 211 |
-| 53 | Drake Corsair | Spicule | A | Quantum Drive | 8.1 | 18 | 450.0 | 274 |
-| 54 | Drake Corsair | Bolt | B | Quantum Drive | 8.1 | 18 | 450.0 | 232 |
-| 55 | Origin 400i | Nova | C | Quantum Drive | 8.1 | 18 | 450.0 | 211 |
-| 56 | Origin 400i | Spicule | A | Quantum Drive | 8.1 | 18 | 450.0 | 274 |
-| 57 | Origin 400i | Bolt | B | Quantum Drive | 8.1 | 18 | 450.0 | 232 |
+| 49 | 400i | Nova | C | Quantum Drive | 8.1 | 18 | 450.0 | 211 |
+| 50 | 400i | Spicule | A | Quantum Drive | 8.1 | 18 | 450.0 | 274 |
+| 51 | 400i | Bolt | B | Quantum Drive | 8.1 | 18 | 450.0 | 232 |
+| 52 | Crusader Mercury Star Runner | Nova | C | Quantum Drive | 8.1 | 18 | 450.0 | 211 |
+| 53 | Crusader Mercury Star Runner | Spicule | A | Quantum Drive | 8.1 | 18 | 450.0 | 274 |
+| 54 | Crusader Mercury Star Runner | Bolt | B | Quantum Drive | 8.1 | 18 | 450.0 | 232 |
+| 55 | Drake Corsair | Nova | C | Quantum Drive | 8.1 | 18 | 450.0 | 211 |
+| 56 | Drake Corsair | Spicule | A | Quantum Drive | 8.1 | 18 | 450.0 | 274 |
+| 57 | Drake Corsair | Bolt | B | Quantum Drive | 8.1 | 18 | 450.0 | 232 |
 | 58 | Origin 600i | Odyssey ★ | C | Quantum Drive | 9.9 | 22 | 450.0 | 238 |
 | 59 | Origin 600i | Khaos | C | Quantum Drive | 9.9 | 22 | 450.0 | 251 |
 | 60 | Origin 600i | Hemera | A | Quantum Drive | 9.9 | 22 | 450.0 | 326 |
@@ -1484,24 +1484,24 @@ When neither source provides the raw QuantumFuel value, `quantum_fuel_requiremen
 | 86 | RSI Hermes | Yeager | B | Quantum Drive | 9.4 | 21 | 447.6 | 224 |
 | 87 | RSI Hermes | Crossfield | C | Quantum Drive | 9.4 | 21 | 447.6 | 203 |
 | 88 | RSI Hermes | XL-1 | A | Quantum Drive | 9.4 | 21 | 447.6 | 264 |
-| 89 | Gatac Railen | Huracan | B | Quantum Drive | 8.8 | 20 | 440.0 | 304 |
-| 90 | Gatac Railen | Yaluk | D | Quantum Drive | 8.8 | 20 | 440.0 | 248 |
-| 91 | Gatac Railen | Bolon ★ | C | Quantum Drive | 8.8 | 20 | 440.0 | 276 |
-| 92 | MISC Starlancer MAX | Huracan | B | Quantum Drive | 8.6 | 20 | 430.0 | 304 |
-| 93 | MISC Starlancer MAX | Yaluk | D | Quantum Drive | 8.6 | 20 | 430.0 | 248 |
-| 94 | MISC Starlancer MAX | Bolon | C | Quantum Drive | 8.6 | 20 | 430.0 | 276 |
-| 95 | MISC Starlancer TAC | Huracan | B | Quantum Drive | 8.6 | 20 | 430.0 | 304 |
-| 96 | MISC Starlancer TAC | Yaluk | D | Quantum Drive | 8.6 | 20 | 430.0 | 248 |
-| 97 | MISC Starlancer TAC | Bolon | C | Quantum Drive | 8.6 | 20 | 430.0 | 276 |
-| 98 | Anvil Asgard | Nova | C | Quantum Drive | 7.7 | 18 | 427.8 | 211 |
-| 99 | Anvil Asgard | Spicule | A | Quantum Drive | 7.7 | 18 | 427.8 | 274 |
-| 100 | Anvil Asgard | Bolt | B | Quantum Drive | 7.7 | 18 | 427.8 | 232 |
-| 101 | Anvil Valkyrie | Nova | C | Quantum Drive | 7.7 | 18 | 427.8 | 211 |
-| 102 | Anvil Valkyrie | Spicule | A | Quantum Drive | 7.7 | 18 | 427.8 | 274 |
-| 103 | Anvil Valkyrie | Bolt | B | Quantum Drive | 7.7 | 18 | 427.8 | 232 |
-| 104 | RSI Constellation Mk IV Taurus | Nova | C | Quantum Drive | 7.7 | 18 | 427.8 | 211 |
-| 105 | RSI Constellation Mk IV Taurus | Spicule | A | Quantum Drive | 7.7 | 18 | 427.8 | 274 |
-| 106 | RSI Constellation Mk IV Taurus | Bolt | B | Quantum Drive | 7.7 | 18 | 427.8 | 232 |
+| 89 | Railen | Huracan | B | Quantum Drive | 8.8 | 20 | 440.0 | 304 |
+| 90 | Railen | Yaluk | D | Quantum Drive | 8.8 | 20 | 440.0 | 248 |
+| 91 | Railen | Bolon ★ | C | Quantum Drive | 8.8 | 20 | 440.0 | 276 |
+| 92 | Starlancer MAX | Huracan | B | Quantum Drive | 8.6 | 20 | 430.0 | 304 |
+| 93 | Starlancer MAX | Yaluk | D | Quantum Drive | 8.6 | 20 | 430.0 | 248 |
+| 94 | Starlancer MAX | Bolon | C | Quantum Drive | 8.6 | 20 | 430.0 | 276 |
+| 95 | Starlancer TAC | Huracan | B | Quantum Drive | 8.6 | 20 | 430.0 | 304 |
+| 96 | Starlancer TAC | Yaluk | D | Quantum Drive | 8.6 | 20 | 430.0 | 248 |
+| 97 | Starlancer TAC | Bolon | C | Quantum Drive | 8.6 | 20 | 430.0 | 276 |
+| 98 | Asgard | Nova | C | Quantum Drive | 7.7 | 18 | 427.8 | 211 |
+| 99 | Asgard | Spicule | A | Quantum Drive | 7.7 | 18 | 427.8 | 274 |
+| 100 | Asgard | Bolt | B | Quantum Drive | 7.7 | 18 | 427.8 | 232 |
+| 101 | RSI Constellation Mk IV Taurus | Nova | C | Quantum Drive | 7.7 | 18 | 427.8 | 211 |
+| 102 | RSI Constellation Mk IV Taurus | Spicule | A | Quantum Drive | 7.7 | 18 | 427.8 | 274 |
+| 103 | RSI Constellation Mk IV Taurus | Bolt | B | Quantum Drive | 7.7 | 18 | 427.8 | 232 |
+| 104 | Valkyrie | Nova | C | Quantum Drive | 7.7 | 18 | 427.8 | 211 |
+| 105 | Valkyrie | Spicule | A | Quantum Drive | 7.7 | 18 | 427.8 | 274 |
+| 106 | Valkyrie | Bolt | B | Quantum Drive | 7.7 | 18 | 427.8 | 232 |
 | 107 | RSI Apollo Medivac | Odyssey ★ | C | Quantum Drive | 9.4 | 22 | 427.3 | 238 |
 | 108 | RSI Apollo Medivac | Khaos | C | Quantum Drive | 9.4 | 22 | 427.3 | 251 |
 | 109 | RSI Apollo Medivac | Hemera | A | Quantum Drive | 9.4 | 22 | 427.3 | 326 |
@@ -1538,93 +1538,93 @@ When neither source provides the raw QuantumFuel value, `quantum_fuel_requiremen
 | 140 | MISC Hull B | Huracan | B | Quantum Drive | 8.4 | 20 | 420.0 | 304 |
 | 141 | MISC Hull B | Yaluk | D | Quantum Drive | 8.4 | 20 | 420.0 | 248 |
 | 142 | MISC Hull B | Bolon | C | Quantum Drive | 8.4 | 20 | 420.0 | 276 |
-| 143 | Gatac Railen | Yeager | B | Quantum Drive | 8.8 | 21 | 419.0 | 224 |
-| 144 | Gatac Railen | Crossfield | C | Quantum Drive | 8.8 | 21 | 419.0 | 203 |
-| 145 | Gatac Railen | XL-1 | A | Quantum Drive | 8.8 | 21 | 419.0 | 264 |
+| 143 | Railen | Yeager | B | Quantum Drive | 8.8 | 21 | 419.0 | 224 |
+| 144 | Railen | Crossfield | C | Quantum Drive | 8.8 | 21 | 419.0 | 203 |
+| 145 | Railen | XL-1 | A | Quantum Drive | 8.8 | 21 | 419.0 | 264 |
 | 146 | Esperia Prowler Utility | Nova ★ | C | Quantum Drive | 7.5 | 18 | 416.7 | 211 |
 | 147 | Esperia Prowler Utility | Spicule | A | Quantum Drive | 7.5 | 18 | 416.7 | 274 |
 | 148 | Esperia Prowler Utility | Bolt | B | Quantum Drive | 7.5 | 18 | 416.7 | 232 |
-| 149 | MISC Starlancer MAX | Yeager | B | Quantum Drive | 8.6 | 21 | 409.5 | 224 |
-| 150 | MISC Starlancer MAX | Crossfield | C | Quantum Drive | 8.6 | 21 | 409.5 | 203 |
-| 151 | MISC Starlancer MAX | XL-1 | A | Quantum Drive | 8.6 | 21 | 409.5 | 264 |
-| 152 | MISC Starlancer TAC | Yeager | B | Quantum Drive | 8.6 | 21 | 409.5 | 224 |
-| 153 | MISC Starlancer TAC | Crossfield | C | Quantum Drive | 8.6 | 21 | 409.5 | 203 |
-| 154 | MISC Starlancer TAC | XL-1 | A | Quantum Drive | 8.6 | 21 | 409.5 | 264 |
-| 155 | Crusader Mercury Star Runner | Huracan | B | Quantum Drive | 8.1 | 20 | 405.0 | 304 |
-| 156 | Crusader Mercury Star Runner | Yaluk | D | Quantum Drive | 8.1 | 20 | 405.0 | 248 |
-| 157 | Crusader Mercury Star Runner | Bolon ★ | C | Quantum Drive | 8.1 | 20 | 405.0 | 276 |
-| 158 | Drake Corsair | Huracan | B | Quantum Drive | 8.1 | 20 | 405.0 | 304 |
-| 159 | Drake Corsair | Yaluk | D | Quantum Drive | 8.1 | 20 | 405.0 | 248 |
-| 160 | Drake Corsair | Bolon | C | Quantum Drive | 8.1 | 20 | 405.0 | 276 |
-| 161 | Origin 400i | Huracan | B | Quantum Drive | 8.1 | 20 | 405.0 | 304 |
-| 162 | Origin 400i | Yaluk | D | Quantum Drive | 8.1 | 20 | 405.0 | 248 |
-| 163 | Origin 400i | Bolon | C | Quantum Drive | 8.1 | 20 | 405.0 | 276 |
-| 164 | Argo RAFT | Nova | C | Quantum Drive | 7.2 | 18 | 400.0 | 211 |
-| 165 | Argo RAFT | Spicule | A | Quantum Drive | 7.2 | 18 | 400.0 | 274 |
-| 166 | Argo RAFT | Bolt | B | Quantum Drive | 7.2 | 18 | 400.0 | 232 |
-| 167 | Drake Cutlass Steel | Nova | C | Quantum Drive | 7.2 | 18 | 400.0 | 211 |
-| 168 | Drake Cutlass Steel | Spicule | A | Quantum Drive | 7.2 | 18 | 400.0 | 274 |
-| 169 | Drake Cutlass Steel | Bolt | B | Quantum Drive | 7.2 | 18 | 400.0 | 232 |
-| 170 | Gatac Railen | Odyssey | C | Quantum Drive | 8.8 | 22 | 400.0 | 238 |
-| 171 | Gatac Railen | Khaos | C | Quantum Drive | 8.8 | 22 | 400.0 | 251 |
-| 172 | Gatac Railen | Hemera | A | Quantum Drive | 8.8 | 22 | 400.0 | 326 |
-| 173 | Gatac Railen | Sojourn | B | Quantum Drive | 8.8 | 22 | 400.0 | 262 |
-| 174 | Gatac Railen | Flash | B | Quantum Drive | 8.8 | 22 | 400.0 | 290 |
-| 175 | Gatac Railen | SparkFire | C | Quantum Drive | 8.8 | 22 | 400.0 | 301 |
-| 176 | Gatac Railen | Torrent | C | Quantum Drive | 8.8 | 22 | 400.0 | 263 |
-| 177 | Gatac Railen | Cascade | D | Quantum Drive | 8.8 | 22 | 400.0 | 237 |
-| 178 | Gatac Railen | Quest | D | Quantum Drive | 8.8 | 22 | 400.0 | 214 |
-| 179 | Gatac Railen | SunFire | B | Quantum Drive | 8.8 | 22 | 400.0 | 331 |
-| 180 | Gatac Railen | Aither | B | Quantum Drive | 8.8 | 22 | 400.0 | 276 |
-| 181 | MISC Hull B | Yeager | B | Quantum Drive | 8.4 | 21 | 400.0 | 224 |
-| 182 | MISC Hull B | Crossfield | C | Quantum Drive | 8.4 | 21 | 400.0 | 203 |
-| 183 | MISC Hull B | XL-1 | A | Quantum Drive | 8.4 | 21 | 400.0 | 264 |
-| 184 | MISC Starlancer MAX | Odyssey | C | Quantum Drive | 8.6 | 22 | 390.9 | 238 |
-| 185 | MISC Starlancer MAX | Khaos | C | Quantum Drive | 8.6 | 22 | 390.9 | 251 |
-| 186 | MISC Starlancer MAX | Hemera | A | Quantum Drive | 8.6 | 22 | 390.9 | 326 |
-| 187 | MISC Starlancer MAX | Sojourn | B | Quantum Drive | 8.6 | 22 | 390.9 | 262 |
-| 188 | MISC Starlancer MAX | Flash | B | Quantum Drive | 8.6 | 22 | 390.9 | 290 |
-| 189 | MISC Starlancer MAX | SparkFire ★ | C | Quantum Drive | 8.6 | 22 | 390.9 | 301 |
-| 190 | MISC Starlancer MAX | Torrent | C | Quantum Drive | 8.6 | 22 | 390.9 | 263 |
-| 191 | MISC Starlancer MAX | Cascade | D | Quantum Drive | 8.6 | 22 | 390.9 | 237 |
-| 192 | MISC Starlancer MAX | Quest | D | Quantum Drive | 8.6 | 22 | 390.9 | 214 |
-| 193 | MISC Starlancer MAX | SunFire | B | Quantum Drive | 8.6 | 22 | 390.9 | 331 |
-| 194 | MISC Starlancer MAX | Aither | B | Quantum Drive | 8.6 | 22 | 390.9 | 276 |
-| 195 | MISC Starlancer TAC | Odyssey | C | Quantum Drive | 8.6 | 22 | 390.9 | 238 |
-| 196 | MISC Starlancer TAC | Khaos | C | Quantum Drive | 8.6 | 22 | 390.9 | 251 |
-| 197 | MISC Starlancer TAC | Hemera | A | Quantum Drive | 8.6 | 22 | 390.9 | 326 |
-| 198 | MISC Starlancer TAC | Sojourn | B | Quantum Drive | 8.6 | 22 | 390.9 | 262 |
-| 199 | MISC Starlancer TAC | Flash | B | Quantum Drive | 8.6 | 22 | 390.9 | 290 |
-| 200 | MISC Starlancer TAC | SparkFire ★ | C | Quantum Drive | 8.6 | 22 | 390.9 | 301 |
-| 201 | MISC Starlancer TAC | Torrent | C | Quantum Drive | 8.6 | 22 | 390.9 | 263 |
-| 202 | MISC Starlancer TAC | Cascade | D | Quantum Drive | 8.6 | 22 | 390.9 | 237 |
-| 203 | MISC Starlancer TAC | Quest | D | Quantum Drive | 8.6 | 22 | 390.9 | 214 |
-| 204 | MISC Starlancer TAC | SunFire | B | Quantum Drive | 8.6 | 22 | 390.9 | 331 |
-| 205 | MISC Starlancer TAC | Aither | B | Quantum Drive | 8.6 | 22 | 390.9 | 276 |
+| 149 | Starlancer MAX | Yeager | B | Quantum Drive | 8.6 | 21 | 409.5 | 224 |
+| 150 | Starlancer MAX | Crossfield | C | Quantum Drive | 8.6 | 21 | 409.5 | 203 |
+| 151 | Starlancer MAX | XL-1 | A | Quantum Drive | 8.6 | 21 | 409.5 | 264 |
+| 152 | Starlancer TAC | Yeager | B | Quantum Drive | 8.6 | 21 | 409.5 | 224 |
+| 153 | Starlancer TAC | Crossfield | C | Quantum Drive | 8.6 | 21 | 409.5 | 203 |
+| 154 | Starlancer TAC | XL-1 | A | Quantum Drive | 8.6 | 21 | 409.5 | 264 |
+| 155 | 400i | Huracan | B | Quantum Drive | 8.1 | 20 | 405.0 | 304 |
+| 156 | 400i | Yaluk | D | Quantum Drive | 8.1 | 20 | 405.0 | 248 |
+| 157 | 400i | Bolon | C | Quantum Drive | 8.1 | 20 | 405.0 | 276 |
+| 158 | Crusader Mercury Star Runner | Huracan | B | Quantum Drive | 8.1 | 20 | 405.0 | 304 |
+| 159 | Crusader Mercury Star Runner | Yaluk | D | Quantum Drive | 8.1 | 20 | 405.0 | 248 |
+| 160 | Crusader Mercury Star Runner | Bolon ★ | C | Quantum Drive | 8.1 | 20 | 405.0 | 276 |
+| 161 | Drake Corsair | Huracan | B | Quantum Drive | 8.1 | 20 | 405.0 | 304 |
+| 162 | Drake Corsair | Yaluk | D | Quantum Drive | 8.1 | 20 | 405.0 | 248 |
+| 163 | Drake Corsair | Bolon | C | Quantum Drive | 8.1 | 20 | 405.0 | 276 |
+| 164 | Drake Cutlass Steel | Nova | C | Quantum Drive | 7.2 | 18 | 400.0 | 211 |
+| 165 | Drake Cutlass Steel | Spicule | A | Quantum Drive | 7.2 | 18 | 400.0 | 274 |
+| 166 | Drake Cutlass Steel | Bolt | B | Quantum Drive | 7.2 | 18 | 400.0 | 232 |
+| 167 | MISC Hull B | Yeager | B | Quantum Drive | 8.4 | 21 | 400.0 | 224 |
+| 168 | MISC Hull B | Crossfield | C | Quantum Drive | 8.4 | 21 | 400.0 | 203 |
+| 169 | MISC Hull B | XL-1 | A | Quantum Drive | 8.4 | 21 | 400.0 | 264 |
+| 170 | RAFT | Nova | C | Quantum Drive | 7.2 | 18 | 400.0 | 211 |
+| 171 | RAFT | Spicule | A | Quantum Drive | 7.2 | 18 | 400.0 | 274 |
+| 172 | RAFT | Bolt | B | Quantum Drive | 7.2 | 18 | 400.0 | 232 |
+| 173 | Railen | Odyssey | C | Quantum Drive | 8.8 | 22 | 400.0 | 238 |
+| 174 | Railen | Khaos | C | Quantum Drive | 8.8 | 22 | 400.0 | 251 |
+| 175 | Railen | Hemera | A | Quantum Drive | 8.8 | 22 | 400.0 | 326 |
+| 176 | Railen | Sojourn | B | Quantum Drive | 8.8 | 22 | 400.0 | 262 |
+| 177 | Railen | Flash | B | Quantum Drive | 8.8 | 22 | 400.0 | 290 |
+| 178 | Railen | SparkFire | C | Quantum Drive | 8.8 | 22 | 400.0 | 301 |
+| 179 | Railen | Torrent | C | Quantum Drive | 8.8 | 22 | 400.0 | 263 |
+| 180 | Railen | Cascade | D | Quantum Drive | 8.8 | 22 | 400.0 | 237 |
+| 181 | Railen | Quest | D | Quantum Drive | 8.8 | 22 | 400.0 | 214 |
+| 182 | Railen | SunFire | B | Quantum Drive | 8.8 | 22 | 400.0 | 331 |
+| 183 | Railen | Aither | B | Quantum Drive | 8.8 | 22 | 400.0 | 276 |
+| 184 | Starlancer MAX | Odyssey | C | Quantum Drive | 8.6 | 22 | 390.9 | 238 |
+| 185 | Starlancer MAX | Khaos | C | Quantum Drive | 8.6 | 22 | 390.9 | 251 |
+| 186 | Starlancer MAX | Hemera | A | Quantum Drive | 8.6 | 22 | 390.9 | 326 |
+| 187 | Starlancer MAX | Sojourn | B | Quantum Drive | 8.6 | 22 | 390.9 | 262 |
+| 188 | Starlancer MAX | Flash | B | Quantum Drive | 8.6 | 22 | 390.9 | 290 |
+| 189 | Starlancer MAX | SparkFire ★ | C | Quantum Drive | 8.6 | 22 | 390.9 | 301 |
+| 190 | Starlancer MAX | Torrent | C | Quantum Drive | 8.6 | 22 | 390.9 | 263 |
+| 191 | Starlancer MAX | Cascade | D | Quantum Drive | 8.6 | 22 | 390.9 | 237 |
+| 192 | Starlancer MAX | Quest | D | Quantum Drive | 8.6 | 22 | 390.9 | 214 |
+| 193 | Starlancer MAX | SunFire | B | Quantum Drive | 8.6 | 22 | 390.9 | 331 |
+| 194 | Starlancer MAX | Aither | B | Quantum Drive | 8.6 | 22 | 390.9 | 276 |
+| 195 | Starlancer TAC | Odyssey | C | Quantum Drive | 8.6 | 22 | 390.9 | 238 |
+| 196 | Starlancer TAC | Khaos | C | Quantum Drive | 8.6 | 22 | 390.9 | 251 |
+| 197 | Starlancer TAC | Hemera | A | Quantum Drive | 8.6 | 22 | 390.9 | 326 |
+| 198 | Starlancer TAC | Sojourn | B | Quantum Drive | 8.6 | 22 | 390.9 | 262 |
+| 199 | Starlancer TAC | Flash | B | Quantum Drive | 8.6 | 22 | 390.9 | 290 |
+| 200 | Starlancer TAC | SparkFire ★ | C | Quantum Drive | 8.6 | 22 | 390.9 | 301 |
+| 201 | Starlancer TAC | Torrent | C | Quantum Drive | 8.6 | 22 | 390.9 | 263 |
+| 202 | Starlancer TAC | Cascade | D | Quantum Drive | 8.6 | 22 | 390.9 | 237 |
+| 203 | Starlancer TAC | Quest | D | Quantum Drive | 8.6 | 22 | 390.9 | 214 |
+| 204 | Starlancer TAC | SunFire | B | Quantum Drive | 8.6 | 22 | 390.9 | 331 |
+| 205 | Starlancer TAC | Aither | B | Quantum Drive | 8.6 | 22 | 390.9 | 276 |
 | 206 | Aegis Retaliator | Nova | C | Quantum Drive | 7.0 | 18 | 388.9 | 211 |
 | 207 | Aegis Retaliator | Spicule | A | Quantum Drive | 7.0 | 18 | 388.9 | 274 |
 | 208 | Aegis Retaliator | Bolt | B | Quantum Drive | 7.0 | 18 | 388.9 | 232 |
 | 209 | RSI Constellation Mk IV Phoenix | Nova | C | Quantum Drive | 7.0 | 18 | 388.9 | 211 |
 | 210 | RSI Constellation Mk IV Phoenix | Spicule | A | Quantum Drive | 7.0 | 18 | 388.9 | 274 |
 | 211 | RSI Constellation Mk IV Phoenix | Bolt | B | Quantum Drive | 7.0 | 18 | 388.9 | 232 |
-| 212 | Crusader Mercury Star Runner | Yeager | B | Quantum Drive | 8.1 | 21 | 385.7 | 224 |
-| 213 | Crusader Mercury Star Runner | Crossfield | C | Quantum Drive | 8.1 | 21 | 385.7 | 203 |
-| 214 | Crusader Mercury Star Runner | XL-1 | A | Quantum Drive | 8.1 | 21 | 385.7 | 264 |
-| 215 | Drake Corsair | Yeager | B | Quantum Drive | 8.1 | 21 | 385.7 | 224 |
-| 216 | Drake Corsair | Crossfield | C | Quantum Drive | 8.1 | 21 | 385.7 | 203 |
-| 217 | Drake Corsair | XL-1 | A | Quantum Drive | 8.1 | 21 | 385.7 | 264 |
-| 218 | Origin 400i | Yeager | B | Quantum Drive | 8.1 | 21 | 385.7 | 224 |
-| 219 | Origin 400i | Crossfield | C | Quantum Drive | 8.1 | 21 | 385.7 | 203 |
-| 220 | Origin 400i | XL-1 | A | Quantum Drive | 8.1 | 21 | 385.7 | 264 |
-| 221 | Anvil Asgard | Huracan | B | Quantum Drive | 7.7 | 20 | 385.0 | 304 |
-| 222 | Anvil Asgard | Yaluk | D | Quantum Drive | 7.7 | 20 | 385.0 | 248 |
-| 223 | Anvil Asgard | Bolon | C | Quantum Drive | 7.7 | 20 | 385.0 | 276 |
-| 224 | Anvil Valkyrie | Huracan | B | Quantum Drive | 7.7 | 20 | 385.0 | 304 |
-| 225 | Anvil Valkyrie | Yaluk | D | Quantum Drive | 7.7 | 20 | 385.0 | 248 |
-| 226 | Anvil Valkyrie | Bolon | C | Quantum Drive | 7.7 | 20 | 385.0 | 276 |
-| 227 | RSI Constellation Mk IV Taurus | Huracan | B | Quantum Drive | 7.7 | 20 | 385.0 | 304 |
-| 228 | RSI Constellation Mk IV Taurus | Yaluk | D | Quantum Drive | 7.7 | 20 | 385.0 | 248 |
-| 229 | RSI Constellation Mk IV Taurus | Bolon ★ | C | Quantum Drive | 7.7 | 20 | 385.0 | 276 |
+| 212 | 400i | Yeager | B | Quantum Drive | 8.1 | 21 | 385.7 | 224 |
+| 213 | 400i | Crossfield | C | Quantum Drive | 8.1 | 21 | 385.7 | 203 |
+| 214 | 400i | XL-1 | A | Quantum Drive | 8.1 | 21 | 385.7 | 264 |
+| 215 | Crusader Mercury Star Runner | Yeager | B | Quantum Drive | 8.1 | 21 | 385.7 | 224 |
+| 216 | Crusader Mercury Star Runner | Crossfield | C | Quantum Drive | 8.1 | 21 | 385.7 | 203 |
+| 217 | Crusader Mercury Star Runner | XL-1 | A | Quantum Drive | 8.1 | 21 | 385.7 | 264 |
+| 218 | Drake Corsair | Yeager | B | Quantum Drive | 8.1 | 21 | 385.7 | 224 |
+| 219 | Drake Corsair | Crossfield | C | Quantum Drive | 8.1 | 21 | 385.7 | 203 |
+| 220 | Drake Corsair | XL-1 | A | Quantum Drive | 8.1 | 21 | 385.7 | 264 |
+| 221 | Asgard | Huracan | B | Quantum Drive | 7.7 | 20 | 385.0 | 304 |
+| 222 | Asgard | Yaluk | D | Quantum Drive | 7.7 | 20 | 385.0 | 248 |
+| 223 | Asgard | Bolon | C | Quantum Drive | 7.7 | 20 | 385.0 | 276 |
+| 224 | RSI Constellation Mk IV Taurus | Huracan | B | Quantum Drive | 7.7 | 20 | 385.0 | 304 |
+| 225 | RSI Constellation Mk IV Taurus | Yaluk | D | Quantum Drive | 7.7 | 20 | 385.0 | 248 |
+| 226 | RSI Constellation Mk IV Taurus | Bolon ★ | C | Quantum Drive | 7.7 | 20 | 385.0 | 276 |
+| 227 | Valkyrie | Huracan | B | Quantum Drive | 7.7 | 20 | 385.0 | 304 |
+| 228 | Valkyrie | Yaluk | D | Quantum Drive | 7.7 | 20 | 385.0 | 248 |
+| 229 | Valkyrie | Bolon | C | Quantum Drive | 7.7 | 20 | 385.0 | 276 |
 | 230 | MISC Hull B | Odyssey | C | Quantum Drive | 8.4 | 22 | 381.8 | 238 |
 | 231 | MISC Hull B | Khaos | C | Quantum Drive | 8.4 | 22 | 381.8 | 251 |
 | 232 | MISC Hull B | Hemera | A | Quantum Drive | 8.4 | 22 | 381.8 | 326 |
@@ -1645,54 +1645,54 @@ When neither source provides the raw QuantumFuel value, `quantum_fuel_requiremen
 | 247 | RSI Zeus Mk II ES | Nova | C | Quantum Drive | 6.7 | 18 | 372.2 | 211 |
 | 248 | RSI Zeus Mk II ES | Spicule | A | Quantum Drive | 6.7 | 18 | 372.2 | 274 |
 | 249 | RSI Zeus Mk II ES | Bolt | B | Quantum Drive | 6.7 | 18 | 372.2 | 232 |
-| 250 | Crusader Mercury Star Runner | Odyssey | C | Quantum Drive | 8.1 | 22 | 368.2 | 238 |
-| 251 | Crusader Mercury Star Runner | Khaos | C | Quantum Drive | 8.1 | 22 | 368.2 | 251 |
-| 252 | Crusader Mercury Star Runner | Hemera | A | Quantum Drive | 8.1 | 22 | 368.2 | 326 |
-| 253 | Crusader Mercury Star Runner | Sojourn | B | Quantum Drive | 8.1 | 22 | 368.2 | 262 |
-| 254 | Crusader Mercury Star Runner | Flash | B | Quantum Drive | 8.1 | 22 | 368.2 | 290 |
-| 255 | Crusader Mercury Star Runner | SparkFire | C | Quantum Drive | 8.1 | 22 | 368.2 | 301 |
-| 256 | Crusader Mercury Star Runner | Torrent | C | Quantum Drive | 8.1 | 22 | 368.2 | 263 |
-| 257 | Crusader Mercury Star Runner | Cascade | D | Quantum Drive | 8.1 | 22 | 368.2 | 237 |
-| 258 | Crusader Mercury Star Runner | Quest | D | Quantum Drive | 8.1 | 22 | 368.2 | 214 |
-| 259 | Crusader Mercury Star Runner | SunFire | B | Quantum Drive | 8.1 | 22 | 368.2 | 331 |
-| 260 | Crusader Mercury Star Runner | Aither | B | Quantum Drive | 8.1 | 22 | 368.2 | 276 |
-| 261 | Drake Corsair | Odyssey | C | Quantum Drive | 8.1 | 22 | 368.2 | 238 |
-| 262 | Drake Corsair | Khaos | C | Quantum Drive | 8.1 | 22 | 368.2 | 251 |
-| 263 | Drake Corsair | Hemera | A | Quantum Drive | 8.1 | 22 | 368.2 | 326 |
-| 264 | Drake Corsair | Sojourn | B | Quantum Drive | 8.1 | 22 | 368.2 | 262 |
-| 265 | Drake Corsair | Flash | B | Quantum Drive | 8.1 | 22 | 368.2 | 290 |
-| 266 | Drake Corsair | SparkFire | C | Quantum Drive | 8.1 | 22 | 368.2 | 301 |
-| 267 | Drake Corsair | Torrent ★ | C | Quantum Drive | 8.1 | 22 | 368.2 | 263 |
-| 268 | Drake Corsair | Cascade | D | Quantum Drive | 8.1 | 22 | 368.2 | 237 |
-| 269 | Drake Corsair | Quest | D | Quantum Drive | 8.1 | 22 | 368.2 | 214 |
-| 270 | Drake Corsair | SunFire | B | Quantum Drive | 8.1 | 22 | 368.2 | 331 |
-| 271 | Drake Corsair | Aither | B | Quantum Drive | 8.1 | 22 | 368.2 | 276 |
-| 272 | Origin 400i | Odyssey | C | Quantum Drive | 8.1 | 22 | 368.2 | 238 |
-| 273 | Origin 400i | Khaos | C | Quantum Drive | 8.1 | 22 | 368.2 | 251 |
-| 274 | Origin 400i | Hemera | A | Quantum Drive | 8.1 | 22 | 368.2 | 326 |
-| 275 | Origin 400i | Sojourn | B | Quantum Drive | 8.1 | 22 | 368.2 | 262 |
-| 276 | Origin 400i | Flash | B | Quantum Drive | 8.1 | 22 | 368.2 | 290 |
-| 277 | Origin 400i | SparkFire | C | Quantum Drive | 8.1 | 22 | 368.2 | 301 |
-| 278 | Origin 400i | Torrent ★ | C | Quantum Drive | 8.1 | 22 | 368.2 | 263 |
-| 279 | Origin 400i | Cascade | D | Quantum Drive | 8.1 | 22 | 368.2 | 237 |
-| 280 | Origin 400i | Quest | D | Quantum Drive | 8.1 | 22 | 368.2 | 214 |
-| 281 | Origin 400i | SunFire | B | Quantum Drive | 8.1 | 22 | 368.2 | 331 |
-| 282 | Origin 400i | Aither | B | Quantum Drive | 8.1 | 22 | 368.2 | 276 |
-| 283 | Anvil Asgard | Yeager | B | Quantum Drive | 7.7 | 21 | 366.7 | 224 |
-| 284 | Anvil Asgard | Crossfield | C | Quantum Drive | 7.7 | 21 | 366.7 | 203 |
-| 285 | Anvil Asgard | XL-1 | A | Quantum Drive | 7.7 | 21 | 366.7 | 264 |
-| 286 | Anvil Valkyrie | Yeager | B | Quantum Drive | 7.7 | 21 | 366.7 | 224 |
-| 287 | Anvil Valkyrie | Crossfield | C | Quantum Drive | 7.7 | 21 | 366.7 | 203 |
-| 288 | Anvil Valkyrie | XL-1 | A | Quantum Drive | 7.7 | 21 | 366.7 | 264 |
-| 289 | RSI Constellation Mk IV Taurus | Yeager | B | Quantum Drive | 7.7 | 21 | 366.7 | 224 |
-| 290 | RSI Constellation Mk IV Taurus | Crossfield | C | Quantum Drive | 7.7 | 21 | 366.7 | 203 |
-| 291 | RSI Constellation Mk IV Taurus | XL-1 | A | Quantum Drive | 7.7 | 21 | 366.7 | 264 |
-| 292 | Argo RAFT | Huracan | B | Quantum Drive | 7.2 | 20 | 360.0 | 304 |
-| 293 | Argo RAFT | Yaluk | D | Quantum Drive | 7.2 | 20 | 360.0 | 248 |
-| 294 | Argo RAFT | Bolon ★ | C | Quantum Drive | 7.2 | 20 | 360.0 | 276 |
-| 295 | Drake Cutlass Steel | Huracan | B | Quantum Drive | 7.2 | 20 | 360.0 | 304 |
-| 296 | Drake Cutlass Steel | Yaluk | D | Quantum Drive | 7.2 | 20 | 360.0 | 248 |
-| 297 | Drake Cutlass Steel | Bolon | C | Quantum Drive | 7.2 | 20 | 360.0 | 276 |
+| 250 | 400i | Odyssey | C | Quantum Drive | 8.1 | 22 | 368.2 | 238 |
+| 251 | 400i | Khaos | C | Quantum Drive | 8.1 | 22 | 368.2 | 251 |
+| 252 | 400i | Hemera | A | Quantum Drive | 8.1 | 22 | 368.2 | 326 |
+| 253 | 400i | Sojourn | B | Quantum Drive | 8.1 | 22 | 368.2 | 262 |
+| 254 | 400i | Flash | B | Quantum Drive | 8.1 | 22 | 368.2 | 290 |
+| 255 | 400i | SparkFire | C | Quantum Drive | 8.1 | 22 | 368.2 | 301 |
+| 256 | 400i | Torrent ★ | C | Quantum Drive | 8.1 | 22 | 368.2 | 263 |
+| 257 | 400i | Cascade | D | Quantum Drive | 8.1 | 22 | 368.2 | 237 |
+| 258 | 400i | Quest | D | Quantum Drive | 8.1 | 22 | 368.2 | 214 |
+| 259 | 400i | SunFire | B | Quantum Drive | 8.1 | 22 | 368.2 | 331 |
+| 260 | 400i | Aither | B | Quantum Drive | 8.1 | 22 | 368.2 | 276 |
+| 261 | Crusader Mercury Star Runner | Odyssey | C | Quantum Drive | 8.1 | 22 | 368.2 | 238 |
+| 262 | Crusader Mercury Star Runner | Khaos | C | Quantum Drive | 8.1 | 22 | 368.2 | 251 |
+| 263 | Crusader Mercury Star Runner | Hemera | A | Quantum Drive | 8.1 | 22 | 368.2 | 326 |
+| 264 | Crusader Mercury Star Runner | Sojourn | B | Quantum Drive | 8.1 | 22 | 368.2 | 262 |
+| 265 | Crusader Mercury Star Runner | Flash | B | Quantum Drive | 8.1 | 22 | 368.2 | 290 |
+| 266 | Crusader Mercury Star Runner | SparkFire | C | Quantum Drive | 8.1 | 22 | 368.2 | 301 |
+| 267 | Crusader Mercury Star Runner | Torrent | C | Quantum Drive | 8.1 | 22 | 368.2 | 263 |
+| 268 | Crusader Mercury Star Runner | Cascade | D | Quantum Drive | 8.1 | 22 | 368.2 | 237 |
+| 269 | Crusader Mercury Star Runner | Quest | D | Quantum Drive | 8.1 | 22 | 368.2 | 214 |
+| 270 | Crusader Mercury Star Runner | SunFire | B | Quantum Drive | 8.1 | 22 | 368.2 | 331 |
+| 271 | Crusader Mercury Star Runner | Aither | B | Quantum Drive | 8.1 | 22 | 368.2 | 276 |
+| 272 | Drake Corsair | Odyssey | C | Quantum Drive | 8.1 | 22 | 368.2 | 238 |
+| 273 | Drake Corsair | Khaos | C | Quantum Drive | 8.1 | 22 | 368.2 | 251 |
+| 274 | Drake Corsair | Hemera | A | Quantum Drive | 8.1 | 22 | 368.2 | 326 |
+| 275 | Drake Corsair | Sojourn | B | Quantum Drive | 8.1 | 22 | 368.2 | 262 |
+| 276 | Drake Corsair | Flash | B | Quantum Drive | 8.1 | 22 | 368.2 | 290 |
+| 277 | Drake Corsair | SparkFire | C | Quantum Drive | 8.1 | 22 | 368.2 | 301 |
+| 278 | Drake Corsair | Torrent ★ | C | Quantum Drive | 8.1 | 22 | 368.2 | 263 |
+| 279 | Drake Corsair | Cascade | D | Quantum Drive | 8.1 | 22 | 368.2 | 237 |
+| 280 | Drake Corsair | Quest | D | Quantum Drive | 8.1 | 22 | 368.2 | 214 |
+| 281 | Drake Corsair | SunFire | B | Quantum Drive | 8.1 | 22 | 368.2 | 331 |
+| 282 | Drake Corsair | Aither | B | Quantum Drive | 8.1 | 22 | 368.2 | 276 |
+| 283 | Asgard | Yeager | B | Quantum Drive | 7.7 | 21 | 366.7 | 224 |
+| 284 | Asgard | Crossfield | C | Quantum Drive | 7.7 | 21 | 366.7 | 203 |
+| 285 | Asgard | XL-1 | A | Quantum Drive | 7.7 | 21 | 366.7 | 264 |
+| 286 | RSI Constellation Mk IV Taurus | Yeager | B | Quantum Drive | 7.7 | 21 | 366.7 | 224 |
+| 287 | RSI Constellation Mk IV Taurus | Crossfield | C | Quantum Drive | 7.7 | 21 | 366.7 | 203 |
+| 288 | RSI Constellation Mk IV Taurus | XL-1 | A | Quantum Drive | 7.7 | 21 | 366.7 | 264 |
+| 289 | Valkyrie | Yeager | B | Quantum Drive | 7.7 | 21 | 366.7 | 224 |
+| 290 | Valkyrie | Crossfield | C | Quantum Drive | 7.7 | 21 | 366.7 | 203 |
+| 291 | Valkyrie | XL-1 | A | Quantum Drive | 7.7 | 21 | 366.7 | 264 |
+| 292 | Drake Cutlass Steel | Huracan | B | Quantum Drive | 7.2 | 20 | 360.0 | 304 |
+| 293 | Drake Cutlass Steel | Yaluk | D | Quantum Drive | 7.2 | 20 | 360.0 | 248 |
+| 294 | Drake Cutlass Steel | Bolon | C | Quantum Drive | 7.2 | 20 | 360.0 | 276 |
+| 295 | RAFT | Huracan | B | Quantum Drive | 7.2 | 20 | 360.0 | 304 |
+| 296 | RAFT | Yaluk | D | Quantum Drive | 7.2 | 20 | 360.0 | 248 |
+| 297 | RAFT | Bolon ★ | C | Quantum Drive | 7.2 | 20 | 360.0 | 276 |
 | 298 | Esperia Prowler Utility | Yeager | B | Quantum Drive | 7.5 | 21 | 357.1 | 224 |
 | 299 | Esperia Prowler Utility | Crossfield | C | Quantum Drive | 7.5 | 21 | 357.1 | 203 |
 | 300 | Esperia Prowler Utility | XL-1 | A | Quantum Drive | 7.5 | 21 | 357.1 | 264 |
@@ -1714,48 +1714,48 @@ When neither source provides the raw QuantumFuel value, `quantum_fuel_requiremen
 | 316 | Aegis Retaliator | Huracan | B | Quantum Drive | 7.0 | 20 | 350.0 | 304 |
 | 317 | Aegis Retaliator | Yaluk | D | Quantum Drive | 7.0 | 20 | 350.0 | 248 |
 | 318 | Aegis Retaliator | Bolon | C | Quantum Drive | 7.0 | 20 | 350.0 | 276 |
-| 319 | Anvil Asgard | Odyssey ★ | C | Quantum Drive | 7.7 | 22 | 350.0 | 238 |
-| 320 | Anvil Asgard | Khaos | C | Quantum Drive | 7.7 | 22 | 350.0 | 251 |
-| 321 | Anvil Asgard | Hemera | A | Quantum Drive | 7.7 | 22 | 350.0 | 326 |
-| 322 | Anvil Asgard | Sojourn | B | Quantum Drive | 7.7 | 22 | 350.0 | 262 |
-| 323 | Anvil Asgard | Flash | B | Quantum Drive | 7.7 | 22 | 350.0 | 290 |
-| 324 | Anvil Asgard | SparkFire | C | Quantum Drive | 7.7 | 22 | 350.0 | 301 |
-| 325 | Anvil Asgard | Torrent | C | Quantum Drive | 7.7 | 22 | 350.0 | 263 |
-| 326 | Anvil Asgard | Cascade | D | Quantum Drive | 7.7 | 22 | 350.0 | 237 |
-| 327 | Anvil Asgard | Quest | D | Quantum Drive | 7.7 | 22 | 350.0 | 214 |
-| 328 | Anvil Asgard | SunFire | B | Quantum Drive | 7.7 | 22 | 350.0 | 331 |
-| 329 | Anvil Asgard | Aither | B | Quantum Drive | 7.7 | 22 | 350.0 | 276 |
-| 330 | Anvil Valkyrie | Odyssey ★ | C | Quantum Drive | 7.7 | 22 | 350.0 | 238 |
-| 331 | Anvil Valkyrie | Khaos | C | Quantum Drive | 7.7 | 22 | 350.0 | 251 |
-| 332 | Anvil Valkyrie | Hemera | A | Quantum Drive | 7.7 | 22 | 350.0 | 326 |
-| 333 | Anvil Valkyrie | Sojourn | B | Quantum Drive | 7.7 | 22 | 350.0 | 262 |
-| 334 | Anvil Valkyrie | Flash | B | Quantum Drive | 7.7 | 22 | 350.0 | 290 |
-| 335 | Anvil Valkyrie | SparkFire | C | Quantum Drive | 7.7 | 22 | 350.0 | 301 |
-| 336 | Anvil Valkyrie | Torrent | C | Quantum Drive | 7.7 | 22 | 350.0 | 263 |
-| 337 | Anvil Valkyrie | Cascade | D | Quantum Drive | 7.7 | 22 | 350.0 | 237 |
-| 338 | Anvil Valkyrie | Quest | D | Quantum Drive | 7.7 | 22 | 350.0 | 214 |
-| 339 | Anvil Valkyrie | SunFire | B | Quantum Drive | 7.7 | 22 | 350.0 | 331 |
-| 340 | Anvil Valkyrie | Aither | B | Quantum Drive | 7.7 | 22 | 350.0 | 276 |
-| 341 | RSI Constellation Mk IV Phoenix | Huracan | B | Quantum Drive | 7.0 | 20 | 350.0 | 304 |
-| 342 | RSI Constellation Mk IV Phoenix | Yaluk | D | Quantum Drive | 7.0 | 20 | 350.0 | 248 |
-| 343 | RSI Constellation Mk IV Phoenix | Bolon ★ | C | Quantum Drive | 7.0 | 20 | 350.0 | 276 |
-| 344 | RSI Constellation Mk IV Taurus | Odyssey | C | Quantum Drive | 7.7 | 22 | 350.0 | 238 |
-| 345 | RSI Constellation Mk IV Taurus | Khaos | C | Quantum Drive | 7.7 | 22 | 350.0 | 251 |
-| 346 | RSI Constellation Mk IV Taurus | Hemera | A | Quantum Drive | 7.7 | 22 | 350.0 | 326 |
-| 347 | RSI Constellation Mk IV Taurus | Sojourn | B | Quantum Drive | 7.7 | 22 | 350.0 | 262 |
-| 348 | RSI Constellation Mk IV Taurus | Flash | B | Quantum Drive | 7.7 | 22 | 350.0 | 290 |
-| 349 | RSI Constellation Mk IV Taurus | SparkFire | C | Quantum Drive | 7.7 | 22 | 350.0 | 301 |
-| 350 | RSI Constellation Mk IV Taurus | Torrent | C | Quantum Drive | 7.7 | 22 | 350.0 | 263 |
-| 351 | RSI Constellation Mk IV Taurus | Cascade | D | Quantum Drive | 7.7 | 22 | 350.0 | 237 |
-| 352 | RSI Constellation Mk IV Taurus | Quest | D | Quantum Drive | 7.7 | 22 | 350.0 | 214 |
-| 353 | RSI Constellation Mk IV Taurus | SunFire | B | Quantum Drive | 7.7 | 22 | 350.0 | 331 |
-| 354 | RSI Constellation Mk IV Taurus | Aither | B | Quantum Drive | 7.7 | 22 | 350.0 | 276 |
-| 355 | Argo RAFT | Yeager | B | Quantum Drive | 7.2 | 21 | 342.9 | 224 |
-| 356 | Argo RAFT | Crossfield | C | Quantum Drive | 7.2 | 21 | 342.9 | 203 |
-| 357 | Argo RAFT | XL-1 | A | Quantum Drive | 7.2 | 21 | 342.9 | 264 |
-| 358 | Drake Cutlass Steel | Yeager | B | Quantum Drive | 7.2 | 21 | 342.9 | 224 |
-| 359 | Drake Cutlass Steel | Crossfield ★ | C | Quantum Drive | 7.2 | 21 | 342.9 | 203 |
-| 360 | Drake Cutlass Steel | XL-1 | A | Quantum Drive | 7.2 | 21 | 342.9 | 264 |
+| 319 | Asgard | Odyssey ★ | C | Quantum Drive | 7.7 | 22 | 350.0 | 238 |
+| 320 | Asgard | Khaos | C | Quantum Drive | 7.7 | 22 | 350.0 | 251 |
+| 321 | Asgard | Hemera | A | Quantum Drive | 7.7 | 22 | 350.0 | 326 |
+| 322 | Asgard | Sojourn | B | Quantum Drive | 7.7 | 22 | 350.0 | 262 |
+| 323 | Asgard | Flash | B | Quantum Drive | 7.7 | 22 | 350.0 | 290 |
+| 324 | Asgard | SparkFire | C | Quantum Drive | 7.7 | 22 | 350.0 | 301 |
+| 325 | Asgard | Torrent | C | Quantum Drive | 7.7 | 22 | 350.0 | 263 |
+| 326 | Asgard | Cascade | D | Quantum Drive | 7.7 | 22 | 350.0 | 237 |
+| 327 | Asgard | Quest | D | Quantum Drive | 7.7 | 22 | 350.0 | 214 |
+| 328 | Asgard | SunFire | B | Quantum Drive | 7.7 | 22 | 350.0 | 331 |
+| 329 | Asgard | Aither | B | Quantum Drive | 7.7 | 22 | 350.0 | 276 |
+| 330 | RSI Constellation Mk IV Phoenix | Huracan | B | Quantum Drive | 7.0 | 20 | 350.0 | 304 |
+| 331 | RSI Constellation Mk IV Phoenix | Yaluk | D | Quantum Drive | 7.0 | 20 | 350.0 | 248 |
+| 332 | RSI Constellation Mk IV Phoenix | Bolon ★ | C | Quantum Drive | 7.0 | 20 | 350.0 | 276 |
+| 333 | RSI Constellation Mk IV Taurus | Odyssey | C | Quantum Drive | 7.7 | 22 | 350.0 | 238 |
+| 334 | RSI Constellation Mk IV Taurus | Khaos | C | Quantum Drive | 7.7 | 22 | 350.0 | 251 |
+| 335 | RSI Constellation Mk IV Taurus | Hemera | A | Quantum Drive | 7.7 | 22 | 350.0 | 326 |
+| 336 | RSI Constellation Mk IV Taurus | Sojourn | B | Quantum Drive | 7.7 | 22 | 350.0 | 262 |
+| 337 | RSI Constellation Mk IV Taurus | Flash | B | Quantum Drive | 7.7 | 22 | 350.0 | 290 |
+| 338 | RSI Constellation Mk IV Taurus | SparkFire | C | Quantum Drive | 7.7 | 22 | 350.0 | 301 |
+| 339 | RSI Constellation Mk IV Taurus | Torrent | C | Quantum Drive | 7.7 | 22 | 350.0 | 263 |
+| 340 | RSI Constellation Mk IV Taurus | Cascade | D | Quantum Drive | 7.7 | 22 | 350.0 | 237 |
+| 341 | RSI Constellation Mk IV Taurus | Quest | D | Quantum Drive | 7.7 | 22 | 350.0 | 214 |
+| 342 | RSI Constellation Mk IV Taurus | SunFire | B | Quantum Drive | 7.7 | 22 | 350.0 | 331 |
+| 343 | RSI Constellation Mk IV Taurus | Aither | B | Quantum Drive | 7.7 | 22 | 350.0 | 276 |
+| 344 | Valkyrie | Odyssey ★ | C | Quantum Drive | 7.7 | 22 | 350.0 | 238 |
+| 345 | Valkyrie | Khaos | C | Quantum Drive | 7.7 | 22 | 350.0 | 251 |
+| 346 | Valkyrie | Hemera | A | Quantum Drive | 7.7 | 22 | 350.0 | 326 |
+| 347 | Valkyrie | Sojourn | B | Quantum Drive | 7.7 | 22 | 350.0 | 262 |
+| 348 | Valkyrie | Flash | B | Quantum Drive | 7.7 | 22 | 350.0 | 290 |
+| 349 | Valkyrie | SparkFire | C | Quantum Drive | 7.7 | 22 | 350.0 | 301 |
+| 350 | Valkyrie | Torrent | C | Quantum Drive | 7.7 | 22 | 350.0 | 263 |
+| 351 | Valkyrie | Cascade | D | Quantum Drive | 7.7 | 22 | 350.0 | 237 |
+| 352 | Valkyrie | Quest | D | Quantum Drive | 7.7 | 22 | 350.0 | 214 |
+| 353 | Valkyrie | SunFire | B | Quantum Drive | 7.7 | 22 | 350.0 | 331 |
+| 354 | Valkyrie | Aither | B | Quantum Drive | 7.7 | 22 | 350.0 | 276 |
+| 355 | Drake Cutlass Steel | Yeager | B | Quantum Drive | 7.2 | 21 | 342.9 | 224 |
+| 356 | Drake Cutlass Steel | Crossfield ★ | C | Quantum Drive | 7.2 | 21 | 342.9 | 203 |
+| 357 | Drake Cutlass Steel | XL-1 | A | Quantum Drive | 7.2 | 21 | 342.9 | 264 |
+| 358 | RAFT | Yeager | B | Quantum Drive | 7.2 | 21 | 342.9 | 224 |
+| 359 | RAFT | Crossfield | C | Quantum Drive | 7.2 | 21 | 342.9 | 203 |
+| 360 | RAFT | XL-1 | A | Quantum Drive | 7.2 | 21 | 342.9 | 264 |
 | 361 | Esperia Prowler Utility | Odyssey | C | Quantum Drive | 7.5 | 22 | 340.9 | 238 |
 | 362 | Esperia Prowler Utility | Khaos | C | Quantum Drive | 7.5 | 22 | 340.9 | 251 |
 | 363 | Esperia Prowler Utility | Hemera | A | Quantum Drive | 7.5 | 22 | 340.9 | 326 |
@@ -1797,28 +1797,28 @@ When neither source provides the raw QuantumFuel value, `quantum_fuel_requiremen
 | 399 | MISC Freelancer MIS | Nova | C | Quantum Drive | 5.9 | 18 | 327.8 | 211 |
 | 400 | MISC Freelancer MIS | Spicule | A | Quantum Drive | 5.9 | 18 | 327.8 | 274 |
 | 401 | MISC Freelancer MIS | Bolt | B | Quantum Drive | 5.9 | 18 | 327.8 | 232 |
-| 402 | Argo RAFT | Odyssey | C | Quantum Drive | 7.2 | 22 | 327.3 | 238 |
-| 403 | Argo RAFT | Khaos | C | Quantum Drive | 7.2 | 22 | 327.3 | 251 |
-| 404 | Argo RAFT | Hemera | A | Quantum Drive | 7.2 | 22 | 327.3 | 326 |
-| 405 | Argo RAFT | Sojourn | B | Quantum Drive | 7.2 | 22 | 327.3 | 262 |
-| 406 | Argo RAFT | Flash | B | Quantum Drive | 7.2 | 22 | 327.3 | 290 |
-| 407 | Argo RAFT | SparkFire | C | Quantum Drive | 7.2 | 22 | 327.3 | 301 |
-| 408 | Argo RAFT | Torrent | C | Quantum Drive | 7.2 | 22 | 327.3 | 263 |
-| 409 | Argo RAFT | Cascade | D | Quantum Drive | 7.2 | 22 | 327.3 | 237 |
-| 410 | Argo RAFT | Quest | D | Quantum Drive | 7.2 | 22 | 327.3 | 214 |
-| 411 | Argo RAFT | SunFire | B | Quantum Drive | 7.2 | 22 | 327.3 | 331 |
-| 412 | Argo RAFT | Aither | B | Quantum Drive | 7.2 | 22 | 327.3 | 276 |
-| 413 | Drake Cutlass Steel | Odyssey | C | Quantum Drive | 7.2 | 22 | 327.3 | 238 |
-| 414 | Drake Cutlass Steel | Khaos | C | Quantum Drive | 7.2 | 22 | 327.3 | 251 |
-| 415 | Drake Cutlass Steel | Hemera | A | Quantum Drive | 7.2 | 22 | 327.3 | 326 |
-| 416 | Drake Cutlass Steel | Sojourn | B | Quantum Drive | 7.2 | 22 | 327.3 | 262 |
-| 417 | Drake Cutlass Steel | Flash | B | Quantum Drive | 7.2 | 22 | 327.3 | 290 |
-| 418 | Drake Cutlass Steel | SparkFire | C | Quantum Drive | 7.2 | 22 | 327.3 | 301 |
-| 419 | Drake Cutlass Steel | Torrent | C | Quantum Drive | 7.2 | 22 | 327.3 | 263 |
-| 420 | Drake Cutlass Steel | Cascade | D | Quantum Drive | 7.2 | 22 | 327.3 | 237 |
-| 421 | Drake Cutlass Steel | Quest | D | Quantum Drive | 7.2 | 22 | 327.3 | 214 |
-| 422 | Drake Cutlass Steel | SunFire | B | Quantum Drive | 7.2 | 22 | 327.3 | 331 |
-| 423 | Drake Cutlass Steel | Aither | B | Quantum Drive | 7.2 | 22 | 327.3 | 276 |
+| 402 | Drake Cutlass Steel | Odyssey | C | Quantum Drive | 7.2 | 22 | 327.3 | 238 |
+| 403 | Drake Cutlass Steel | Khaos | C | Quantum Drive | 7.2 | 22 | 327.3 | 251 |
+| 404 | Drake Cutlass Steel | Hemera | A | Quantum Drive | 7.2 | 22 | 327.3 | 326 |
+| 405 | Drake Cutlass Steel | Sojourn | B | Quantum Drive | 7.2 | 22 | 327.3 | 262 |
+| 406 | Drake Cutlass Steel | Flash | B | Quantum Drive | 7.2 | 22 | 327.3 | 290 |
+| 407 | Drake Cutlass Steel | SparkFire | C | Quantum Drive | 7.2 | 22 | 327.3 | 301 |
+| 408 | Drake Cutlass Steel | Torrent | C | Quantum Drive | 7.2 | 22 | 327.3 | 263 |
+| 409 | Drake Cutlass Steel | Cascade | D | Quantum Drive | 7.2 | 22 | 327.3 | 237 |
+| 410 | Drake Cutlass Steel | Quest | D | Quantum Drive | 7.2 | 22 | 327.3 | 214 |
+| 411 | Drake Cutlass Steel | SunFire | B | Quantum Drive | 7.2 | 22 | 327.3 | 331 |
+| 412 | Drake Cutlass Steel | Aither | B | Quantum Drive | 7.2 | 22 | 327.3 | 276 |
+| 413 | RAFT | Odyssey | C | Quantum Drive | 7.2 | 22 | 327.3 | 238 |
+| 414 | RAFT | Khaos | C | Quantum Drive | 7.2 | 22 | 327.3 | 251 |
+| 415 | RAFT | Hemera | A | Quantum Drive | 7.2 | 22 | 327.3 | 326 |
+| 416 | RAFT | Sojourn | B | Quantum Drive | 7.2 | 22 | 327.3 | 262 |
+| 417 | RAFT | Flash | B | Quantum Drive | 7.2 | 22 | 327.3 | 290 |
+| 418 | RAFT | SparkFire | C | Quantum Drive | 7.2 | 22 | 327.3 | 301 |
+| 419 | RAFT | Torrent | C | Quantum Drive | 7.2 | 22 | 327.3 | 263 |
+| 420 | RAFT | Cascade | D | Quantum Drive | 7.2 | 22 | 327.3 | 237 |
+| 421 | RAFT | Quest | D | Quantum Drive | 7.2 | 22 | 327.3 | 214 |
+| 422 | RAFT | SunFire | B | Quantum Drive | 7.2 | 22 | 327.3 | 331 |
+| 423 | RAFT | Aither | B | Quantum Drive | 7.2 | 22 | 327.3 | 276 |
 | 424 | Argo MOLE | Huracan ★ | B | Quantum Drive | 6.4 | 20 | 320.0 | 304 |
 | 425 | Argo MOLE | Yaluk | D | Quantum Drive | 6.4 | 20 | 320.0 | 248 |
 | 426 | Argo MOLE | Bolon | C | Quantum Drive | 6.4 | 20 | 320.0 | 276 |
@@ -2284,26 +2284,26 @@ When neither source provides the raw QuantumFuel value, `quantum_fuel_requiremen
 | 1 | Aegis Reclaimer | Agni | B | Quantum Drive | 21.8 | 36 | 605.6 | 586 |
 | 2 | Aegis Reclaimer | Vesta | D | Quantum Drive | 21.8 | 36 | 605.6 | 479 |
 | 3 | Aegis Reclaimer | Kama ★ | C | Quantum Drive | 21.8 | 36 | 605.6 | 532 |
-| 4 | Anvil Carrack | Agni | B | Quantum Drive | 20.9 | 36 | 580.6 | 586 |
-| 5 | Anvil Carrack | Vesta | D | Quantum Drive | 20.9 | 36 | 580.6 | 479 |
-| 6 | Anvil Carrack | Kama ★ | C | Quantum Drive | 20.9 | 36 | 580.6 | 532 |
-| 7 | Crusader A2 Hercules Starlifter | Agni | B | Quantum Drive | 20.9 | 36 | 580.6 | 586 |
-| 8 | Crusader A2 Hercules Starlifter | Vesta | D | Quantum Drive | 20.9 | 36 | 580.6 | 479 |
-| 9 | Crusader A2 Hercules Starlifter | Kama | C | Quantum Drive | 20.9 | 36 | 580.6 | 532 |
-| 10 | Crusader C2 Hercules Starlifter | Agni | B | Quantum Drive | 20.9 | 36 | 580.6 | 586 |
-| 11 | Crusader C2 Hercules Starlifter | Vesta | D | Quantum Drive | 20.9 | 36 | 580.6 | 479 |
-| 12 | Crusader C2 Hercules Starlifter | Kama ★ | C | Quantum Drive | 20.9 | 36 | 580.6 | 532 |
-| 13 | Crusader M2 Hercules Starlifter | Agni | B | Quantum Drive | 20.9 | 36 | 580.6 | 586 |
-| 14 | Crusader M2 Hercules Starlifter | Vesta | D | Quantum Drive | 20.9 | 36 | 580.6 | 479 |
-| 15 | Crusader M2 Hercules Starlifter | Kama | C | Quantum Drive | 20.9 | 36 | 580.6 | 532 |
-| 16 | Drake Ironclad | Agni | B | Quantum Drive | 20.9 | 36 | 580.6 | 586 |
-| 17 | Drake Ironclad | Vesta | D | Quantum Drive | 20.9 | 36 | 580.6 | 479 |
-| 18 | Drake Ironclad | Kama ★ | C | Quantum Drive | 20.9 | 36 | 580.6 | 532 |
-| 19 | Drake Ironclad Assault | Agni | B | Quantum Drive | 20.9 | 36 | 580.6 | 586 |
-| 20 | Drake Ironclad Assault | Vesta | D | Quantum Drive | 20.9 | 36 | 580.6 | 479 |
-| 21 | Drake Ironclad Assault | Kama ★ | C | Quantum Drive | 20.9 | 36 | 580.6 | 532 |
+| 4 | Carrack | Agni | B | Quantum Drive | 20.9 | 36 | 580.6 | 586 |
+| 5 | Carrack | Vesta | D | Quantum Drive | 20.9 | 36 | 580.6 | 479 |
+| 6 | Carrack | Kama ★ | C | Quantum Drive | 20.9 | 36 | 580.6 | 532 |
+| 7 | Drake Ironclad | Agni | B | Quantum Drive | 20.9 | 36 | 580.6 | 586 |
+| 8 | Drake Ironclad | Vesta | D | Quantum Drive | 20.9 | 36 | 580.6 | 479 |
+| 9 | Drake Ironclad | Kama ★ | C | Quantum Drive | 20.9 | 36 | 580.6 | 532 |
+| 10 | Drake Ironclad Assault | Agni | B | Quantum Drive | 20.9 | 36 | 580.6 | 586 |
+| 11 | Drake Ironclad Assault | Vesta | D | Quantum Drive | 20.9 | 36 | 580.6 | 479 |
+| 12 | Drake Ironclad Assault | Kama ★ | C | Quantum Drive | 20.9 | 36 | 580.6 | 532 |
+| 13 | Starlifter A2 | Agni | B | Quantum Drive | 20.9 | 36 | 580.6 | 586 |
+| 14 | Starlifter A2 | Vesta | D | Quantum Drive | 20.9 | 36 | 580.6 | 479 |
+| 15 | Starlifter A2 | Kama | C | Quantum Drive | 20.9 | 36 | 580.6 | 532 |
+| 16 | Starlifter C2 | Agni | B | Quantum Drive | 20.9 | 36 | 580.6 | 586 |
+| 17 | Starlifter C2 | Vesta | D | Quantum Drive | 20.9 | 36 | 580.6 | 479 |
+| 18 | Starlifter C2 | Kama ★ | C | Quantum Drive | 20.9 | 36 | 580.6 | 532 |
+| 19 | Starlifter M2 | Agni | B | Quantum Drive | 20.9 | 36 | 580.6 | 586 |
+| 20 | Starlifter M2 | Vesta | D | Quantum Drive | 20.9 | 36 | 580.6 | 479 |
+| 21 | Starlifter M2 | Kama | C | Quantum Drive | 20.9 | 36 | 580.6 | 532 |
 | 22 | Aegis Reclaimer | Pontes | C | Quantum Drive | 21.8 | 38 | 573.7 | 392 |
-| 23 | Aegis Reclaimer | TS-2 | A | Quantum Drive | 21.8 | 38 | 573.7 | 510 |
+| 23 | Aegis Reclaimer | TS2 | A | Quantum Drive | 21.8 | 38 | 573.7 | 510 |
 | 24 | Aegis Reclaimer | Balandin | B | Quantum Drive | 21.8 | 38 | 573.7 | 431 |
 | 25 | Aegis Reclaimer | Drifter | D | Quantum Drive | 21.8 | 39 | 559.0 | 414 |
 | 26 | Aegis Reclaimer | Ranger | B | Quantum Drive | 21.8 | 39 | 559.0 | 506 |
@@ -2314,95 +2314,95 @@ When neither source provides the raw QuantumFuel value, `quantum_fuel_requiremen
 | 31 | Aegis Reclaimer | Metis | C | Quantum Drive | 21.8 | 39 | 559.0 | 484 |
 | 32 | Aegis Reclaimer | Wanderer | C | Quantum Drive | 21.8 | 39 | 559.0 | 460 |
 | 33 | Aegis Reclaimer | Impulse | B | Quantum Drive | 21.8 | 39 | 559.0 | 559 |
-| 34 | Anvil Carrack | Pontes | C | Quantum Drive | 20.9 | 38 | 550.0 | 392 |
-| 35 | Anvil Carrack | TS-2 | A | Quantum Drive | 20.9 | 38 | 550.0 | 510 |
-| 36 | Anvil Carrack | Balandin | B | Quantum Drive | 20.9 | 38 | 550.0 | 431 |
-| 37 | Crusader A2 Hercules Starlifter | Pontes ★ | C | Quantum Drive | 20.9 | 38 | 550.0 | 392 |
-| 38 | Crusader A2 Hercules Starlifter | TS-2 | A | Quantum Drive | 20.9 | 38 | 550.0 | 510 |
-| 39 | Crusader A2 Hercules Starlifter | Balandin | B | Quantum Drive | 20.9 | 38 | 550.0 | 431 |
-| 40 | Crusader C2 Hercules Starlifter | Pontes | C | Quantum Drive | 20.9 | 38 | 550.0 | 392 |
-| 41 | Crusader C2 Hercules Starlifter | TS-2 | A | Quantum Drive | 20.9 | 38 | 550.0 | 510 |
-| 42 | Crusader C2 Hercules Starlifter | Balandin | B | Quantum Drive | 20.9 | 38 | 550.0 | 431 |
-| 43 | Crusader M2 Hercules Starlifter | Pontes ★ | C | Quantum Drive | 20.9 | 38 | 550.0 | 392 |
-| 44 | Crusader M2 Hercules Starlifter | TS-2 | A | Quantum Drive | 20.9 | 38 | 550.0 | 510 |
-| 45 | Crusader M2 Hercules Starlifter | Balandin | B | Quantum Drive | 20.9 | 38 | 550.0 | 431 |
-| 46 | Drake Ironclad | Pontes | C | Quantum Drive | 20.9 | 38 | 550.0 | 392 |
-| 47 | Drake Ironclad | TS-2 | A | Quantum Drive | 20.9 | 38 | 550.0 | 510 |
-| 48 | Drake Ironclad | Balandin | B | Quantum Drive | 20.9 | 38 | 550.0 | 431 |
-| 49 | Drake Ironclad Assault | Pontes | C | Quantum Drive | 20.9 | 38 | 550.0 | 392 |
-| 50 | Drake Ironclad Assault | TS-2 | A | Quantum Drive | 20.9 | 38 | 550.0 | 510 |
-| 51 | Drake Ironclad Assault | Balandin | B | Quantum Drive | 20.9 | 38 | 550.0 | 431 |
-| 52 | RSI Perseus | Agni | B | Quantum Drive | 19.8 | 36 | 550.0 | 586 |
-| 53 | RSI Perseus | Vesta | D | Quantum Drive | 19.8 | 36 | 550.0 | 479 |
-| 54 | RSI Perseus | Kama | C | Quantum Drive | 19.8 | 36 | 550.0 | 532 |
-| 55 | Anvil Carrack | Drifter | D | Quantum Drive | 20.9 | 39 | 535.9 | 414 |
-| 56 | Anvil Carrack | Ranger | B | Quantum Drive | 20.9 | 39 | 535.9 | 506 |
-| 57 | Anvil Carrack | Erebos | A | Quantum Drive | 20.9 | 39 | 535.9 | 629 |
-| 58 | Anvil Carrack | Fissure | C | Quantum Drive | 20.9 | 39 | 535.9 | 508 |
-| 59 | Anvil Carrack | Tyche | B | Quantum Drive | 20.9 | 39 | 535.9 | 532 |
-| 60 | Anvil Carrack | Echo | D | Quantum Drive | 20.9 | 39 | 535.9 | 457 |
-| 61 | Anvil Carrack | Metis | C | Quantum Drive | 20.9 | 39 | 535.9 | 484 |
-| 62 | Anvil Carrack | Wanderer | C | Quantum Drive | 20.9 | 39 | 535.9 | 460 |
-| 63 | Anvil Carrack | Impulse | B | Quantum Drive | 20.9 | 39 | 535.9 | 559 |
-| 64 | Crusader A2 Hercules Starlifter | Drifter | D | Quantum Drive | 20.9 | 39 | 535.9 | 414 |
-| 65 | Crusader A2 Hercules Starlifter | Ranger | B | Quantum Drive | 20.9 | 39 | 535.9 | 506 |
-| 66 | Crusader A2 Hercules Starlifter | Erebos | A | Quantum Drive | 20.9 | 39 | 535.9 | 629 |
-| 67 | Crusader A2 Hercules Starlifter | Fissure | C | Quantum Drive | 20.9 | 39 | 535.9 | 508 |
-| 68 | Crusader A2 Hercules Starlifter | Tyche | B | Quantum Drive | 20.9 | 39 | 535.9 | 532 |
-| 69 | Crusader A2 Hercules Starlifter | Echo | D | Quantum Drive | 20.9 | 39 | 535.9 | 457 |
-| 70 | Crusader A2 Hercules Starlifter | Metis | C | Quantum Drive | 20.9 | 39 | 535.9 | 484 |
-| 71 | Crusader A2 Hercules Starlifter | Wanderer | C | Quantum Drive | 20.9 | 39 | 535.9 | 460 |
-| 72 | Crusader A2 Hercules Starlifter | Impulse | B | Quantum Drive | 20.9 | 39 | 535.9 | 559 |
-| 73 | Crusader C2 Hercules Starlifter | Drifter | D | Quantum Drive | 20.9 | 39 | 535.9 | 414 |
-| 74 | Crusader C2 Hercules Starlifter | Ranger | B | Quantum Drive | 20.9 | 39 | 535.9 | 506 |
-| 75 | Crusader C2 Hercules Starlifter | Erebos | A | Quantum Drive | 20.9 | 39 | 535.9 | 629 |
-| 76 | Crusader C2 Hercules Starlifter | Fissure | C | Quantum Drive | 20.9 | 39 | 535.9 | 508 |
-| 77 | Crusader C2 Hercules Starlifter | Tyche | B | Quantum Drive | 20.9 | 39 | 535.9 | 532 |
-| 78 | Crusader C2 Hercules Starlifter | Echo | D | Quantum Drive | 20.9 | 39 | 535.9 | 457 |
-| 79 | Crusader C2 Hercules Starlifter | Metis | C | Quantum Drive | 20.9 | 39 | 535.9 | 484 |
-| 80 | Crusader C2 Hercules Starlifter | Wanderer | C | Quantum Drive | 20.9 | 39 | 535.9 | 460 |
-| 81 | Crusader C2 Hercules Starlifter | Impulse | B | Quantum Drive | 20.9 | 39 | 535.9 | 559 |
-| 82 | Crusader M2 Hercules Starlifter | Drifter | D | Quantum Drive | 20.9 | 39 | 535.9 | 414 |
-| 83 | Crusader M2 Hercules Starlifter | Ranger | B | Quantum Drive | 20.9 | 39 | 535.9 | 506 |
-| 84 | Crusader M2 Hercules Starlifter | Erebos | A | Quantum Drive | 20.9 | 39 | 535.9 | 629 |
-| 85 | Crusader M2 Hercules Starlifter | Fissure | C | Quantum Drive | 20.9 | 39 | 535.9 | 508 |
-| 86 | Crusader M2 Hercules Starlifter | Tyche | B | Quantum Drive | 20.9 | 39 | 535.9 | 532 |
-| 87 | Crusader M2 Hercules Starlifter | Echo | D | Quantum Drive | 20.9 | 39 | 535.9 | 457 |
-| 88 | Crusader M2 Hercules Starlifter | Metis | C | Quantum Drive | 20.9 | 39 | 535.9 | 484 |
-| 89 | Crusader M2 Hercules Starlifter | Wanderer | C | Quantum Drive | 20.9 | 39 | 535.9 | 460 |
-| 90 | Crusader M2 Hercules Starlifter | Impulse | B | Quantum Drive | 20.9 | 39 | 535.9 | 559 |
-| 91 | Drake Ironclad | Drifter | D | Quantum Drive | 20.9 | 39 | 535.9 | 414 |
-| 92 | Drake Ironclad | Ranger | B | Quantum Drive | 20.9 | 39 | 535.9 | 506 |
-| 93 | Drake Ironclad | Erebos | A | Quantum Drive | 20.9 | 39 | 535.9 | 629 |
-| 94 | Drake Ironclad | Fissure | C | Quantum Drive | 20.9 | 39 | 535.9 | 508 |
-| 95 | Drake Ironclad | Tyche | B | Quantum Drive | 20.9 | 39 | 535.9 | 532 |
-| 96 | Drake Ironclad | Echo | D | Quantum Drive | 20.9 | 39 | 535.9 | 457 |
-| 97 | Drake Ironclad | Metis | C | Quantum Drive | 20.9 | 39 | 535.9 | 484 |
-| 98 | Drake Ironclad | Wanderer | C | Quantum Drive | 20.9 | 39 | 535.9 | 460 |
-| 99 | Drake Ironclad | Impulse | B | Quantum Drive | 20.9 | 39 | 535.9 | 559 |
-| 100 | Drake Ironclad Assault | Drifter | D | Quantum Drive | 20.9 | 39 | 535.9 | 414 |
-| 101 | Drake Ironclad Assault | Ranger | B | Quantum Drive | 20.9 | 39 | 535.9 | 506 |
-| 102 | Drake Ironclad Assault | Erebos | A | Quantum Drive | 20.9 | 39 | 535.9 | 629 |
-| 103 | Drake Ironclad Assault | Fissure | C | Quantum Drive | 20.9 | 39 | 535.9 | 508 |
-| 104 | Drake Ironclad Assault | Tyche | B | Quantum Drive | 20.9 | 39 | 535.9 | 532 |
-| 105 | Drake Ironclad Assault | Echo | D | Quantum Drive | 20.9 | 39 | 535.9 | 457 |
-| 106 | Drake Ironclad Assault | Metis | C | Quantum Drive | 20.9 | 39 | 535.9 | 484 |
-| 107 | Drake Ironclad Assault | Wanderer | C | Quantum Drive | 20.9 | 39 | 535.9 | 460 |
-| 108 | Drake Ironclad Assault | Impulse | B | Quantum Drive | 20.9 | 39 | 535.9 | 559 |
-| 109 | Aegis Tiburon | Agni | B | Quantum Drive | 19.0 | 36 | 527.8 | 586 |
-| 110 | Aegis Tiburon | Vesta | D | Quantum Drive | 19.0 | 36 | 527.8 | 479 |
-| 111 | Aegis Tiburon | Kama | C | Quantum Drive | 19.0 | 36 | 527.8 | 532 |
-| 112 | MISC Starfarer | Agni | B | Quantum Drive | 19.0 | 36 | 527.8 | 586 |
-| 113 | MISC Starfarer | Vesta | D | Quantum Drive | 19.0 | 36 | 527.8 | 479 |
-| 114 | MISC Starfarer | Kama ★ | C | Quantum Drive | 19.0 | 36 | 527.8 | 532 |
-| 115 | MISC Starfarer Gemini | Agni | B | Quantum Drive | 19.0 | 36 | 527.8 | 586 |
-| 116 | MISC Starfarer Gemini | Vesta | D | Quantum Drive | 19.0 | 36 | 527.8 | 479 |
-| 117 | MISC Starfarer Gemini | Kama | C | Quantum Drive | 19.0 | 36 | 527.8 | 532 |
+| 34 | Carrack | Pontes | C | Quantum Drive | 20.9 | 38 | 550.0 | 392 |
+| 35 | Carrack | TS2 | A | Quantum Drive | 20.9 | 38 | 550.0 | 510 |
+| 36 | Carrack | Balandin | B | Quantum Drive | 20.9 | 38 | 550.0 | 431 |
+| 37 | Drake Ironclad | Pontes | C | Quantum Drive | 20.9 | 38 | 550.0 | 392 |
+| 38 | Drake Ironclad | TS2 | A | Quantum Drive | 20.9 | 38 | 550.0 | 510 |
+| 39 | Drake Ironclad | Balandin | B | Quantum Drive | 20.9 | 38 | 550.0 | 431 |
+| 40 | Drake Ironclad Assault | Pontes | C | Quantum Drive | 20.9 | 38 | 550.0 | 392 |
+| 41 | Drake Ironclad Assault | TS2 | A | Quantum Drive | 20.9 | 38 | 550.0 | 510 |
+| 42 | Drake Ironclad Assault | Balandin | B | Quantum Drive | 20.9 | 38 | 550.0 | 431 |
+| 43 | RSI Perseus | Agni | B | Quantum Drive | 19.8 | 36 | 550.0 | 586 |
+| 44 | RSI Perseus | Vesta | D | Quantum Drive | 19.8 | 36 | 550.0 | 479 |
+| 45 | RSI Perseus | Kama | C | Quantum Drive | 19.8 | 36 | 550.0 | 532 |
+| 46 | Starlifter A2 | Pontes ★ | C | Quantum Drive | 20.9 | 38 | 550.0 | 392 |
+| 47 | Starlifter A2 | TS2 | A | Quantum Drive | 20.9 | 38 | 550.0 | 510 |
+| 48 | Starlifter A2 | Balandin | B | Quantum Drive | 20.9 | 38 | 550.0 | 431 |
+| 49 | Starlifter C2 | Pontes | C | Quantum Drive | 20.9 | 38 | 550.0 | 392 |
+| 50 | Starlifter C2 | TS2 | A | Quantum Drive | 20.9 | 38 | 550.0 | 510 |
+| 51 | Starlifter C2 | Balandin | B | Quantum Drive | 20.9 | 38 | 550.0 | 431 |
+| 52 | Starlifter M2 | Pontes ★ | C | Quantum Drive | 20.9 | 38 | 550.0 | 392 |
+| 53 | Starlifter M2 | TS2 | A | Quantum Drive | 20.9 | 38 | 550.0 | 510 |
+| 54 | Starlifter M2 | Balandin | B | Quantum Drive | 20.9 | 38 | 550.0 | 431 |
+| 55 | Carrack | Drifter | D | Quantum Drive | 20.9 | 39 | 535.9 | 414 |
+| 56 | Carrack | Ranger | B | Quantum Drive | 20.9 | 39 | 535.9 | 506 |
+| 57 | Carrack | Erebos | A | Quantum Drive | 20.9 | 39 | 535.9 | 629 |
+| 58 | Carrack | Fissure | C | Quantum Drive | 20.9 | 39 | 535.9 | 508 |
+| 59 | Carrack | Tyche | B | Quantum Drive | 20.9 | 39 | 535.9 | 532 |
+| 60 | Carrack | Echo | D | Quantum Drive | 20.9 | 39 | 535.9 | 457 |
+| 61 | Carrack | Metis | C | Quantum Drive | 20.9 | 39 | 535.9 | 484 |
+| 62 | Carrack | Wanderer | C | Quantum Drive | 20.9 | 39 | 535.9 | 460 |
+| 63 | Carrack | Impulse | B | Quantum Drive | 20.9 | 39 | 535.9 | 559 |
+| 64 | Drake Ironclad | Drifter | D | Quantum Drive | 20.9 | 39 | 535.9 | 414 |
+| 65 | Drake Ironclad | Ranger | B | Quantum Drive | 20.9 | 39 | 535.9 | 506 |
+| 66 | Drake Ironclad | Erebos | A | Quantum Drive | 20.9 | 39 | 535.9 | 629 |
+| 67 | Drake Ironclad | Fissure | C | Quantum Drive | 20.9 | 39 | 535.9 | 508 |
+| 68 | Drake Ironclad | Tyche | B | Quantum Drive | 20.9 | 39 | 535.9 | 532 |
+| 69 | Drake Ironclad | Echo | D | Quantum Drive | 20.9 | 39 | 535.9 | 457 |
+| 70 | Drake Ironclad | Metis | C | Quantum Drive | 20.9 | 39 | 535.9 | 484 |
+| 71 | Drake Ironclad | Wanderer | C | Quantum Drive | 20.9 | 39 | 535.9 | 460 |
+| 72 | Drake Ironclad | Impulse | B | Quantum Drive | 20.9 | 39 | 535.9 | 559 |
+| 73 | Drake Ironclad Assault | Drifter | D | Quantum Drive | 20.9 | 39 | 535.9 | 414 |
+| 74 | Drake Ironclad Assault | Ranger | B | Quantum Drive | 20.9 | 39 | 535.9 | 506 |
+| 75 | Drake Ironclad Assault | Erebos | A | Quantum Drive | 20.9 | 39 | 535.9 | 629 |
+| 76 | Drake Ironclad Assault | Fissure | C | Quantum Drive | 20.9 | 39 | 535.9 | 508 |
+| 77 | Drake Ironclad Assault | Tyche | B | Quantum Drive | 20.9 | 39 | 535.9 | 532 |
+| 78 | Drake Ironclad Assault | Echo | D | Quantum Drive | 20.9 | 39 | 535.9 | 457 |
+| 79 | Drake Ironclad Assault | Metis | C | Quantum Drive | 20.9 | 39 | 535.9 | 484 |
+| 80 | Drake Ironclad Assault | Wanderer | C | Quantum Drive | 20.9 | 39 | 535.9 | 460 |
+| 81 | Drake Ironclad Assault | Impulse | B | Quantum Drive | 20.9 | 39 | 535.9 | 559 |
+| 82 | Starlifter A2 | Drifter | D | Quantum Drive | 20.9 | 39 | 535.9 | 414 |
+| 83 | Starlifter A2 | Ranger | B | Quantum Drive | 20.9 | 39 | 535.9 | 506 |
+| 84 | Starlifter A2 | Erebos | A | Quantum Drive | 20.9 | 39 | 535.9 | 629 |
+| 85 | Starlifter A2 | Fissure | C | Quantum Drive | 20.9 | 39 | 535.9 | 508 |
+| 86 | Starlifter A2 | Tyche | B | Quantum Drive | 20.9 | 39 | 535.9 | 532 |
+| 87 | Starlifter A2 | Echo | D | Quantum Drive | 20.9 | 39 | 535.9 | 457 |
+| 88 | Starlifter A2 | Metis | C | Quantum Drive | 20.9 | 39 | 535.9 | 484 |
+| 89 | Starlifter A2 | Wanderer | C | Quantum Drive | 20.9 | 39 | 535.9 | 460 |
+| 90 | Starlifter A2 | Impulse | B | Quantum Drive | 20.9 | 39 | 535.9 | 559 |
+| 91 | Starlifter C2 | Drifter | D | Quantum Drive | 20.9 | 39 | 535.9 | 414 |
+| 92 | Starlifter C2 | Ranger | B | Quantum Drive | 20.9 | 39 | 535.9 | 506 |
+| 93 | Starlifter C2 | Erebos | A | Quantum Drive | 20.9 | 39 | 535.9 | 629 |
+| 94 | Starlifter C2 | Fissure | C | Quantum Drive | 20.9 | 39 | 535.9 | 508 |
+| 95 | Starlifter C2 | Tyche | B | Quantum Drive | 20.9 | 39 | 535.9 | 532 |
+| 96 | Starlifter C2 | Echo | D | Quantum Drive | 20.9 | 39 | 535.9 | 457 |
+| 97 | Starlifter C2 | Metis | C | Quantum Drive | 20.9 | 39 | 535.9 | 484 |
+| 98 | Starlifter C2 | Wanderer | C | Quantum Drive | 20.9 | 39 | 535.9 | 460 |
+| 99 | Starlifter C2 | Impulse | B | Quantum Drive | 20.9 | 39 | 535.9 | 559 |
+| 100 | Starlifter M2 | Drifter | D | Quantum Drive | 20.9 | 39 | 535.9 | 414 |
+| 101 | Starlifter M2 | Ranger | B | Quantum Drive | 20.9 | 39 | 535.9 | 506 |
+| 102 | Starlifter M2 | Erebos | A | Quantum Drive | 20.9 | 39 | 535.9 | 629 |
+| 103 | Starlifter M2 | Fissure | C | Quantum Drive | 20.9 | 39 | 535.9 | 508 |
+| 104 | Starlifter M2 | Tyche | B | Quantum Drive | 20.9 | 39 | 535.9 | 532 |
+| 105 | Starlifter M2 | Echo | D | Quantum Drive | 20.9 | 39 | 535.9 | 457 |
+| 106 | Starlifter M2 | Metis | C | Quantum Drive | 20.9 | 39 | 535.9 | 484 |
+| 107 | Starlifter M2 | Wanderer | C | Quantum Drive | 20.9 | 39 | 535.9 | 460 |
+| 108 | Starlifter M2 | Impulse | B | Quantum Drive | 20.9 | 39 | 535.9 | 559 |
+| 109 | MISC Starfarer | Agni | B | Quantum Drive | 19.0 | 36 | 527.8 | 586 |
+| 110 | MISC Starfarer | Vesta | D | Quantum Drive | 19.0 | 36 | 527.8 | 479 |
+| 111 | MISC Starfarer | Kama ★ | C | Quantum Drive | 19.0 | 36 | 527.8 | 532 |
+| 112 | MISC Starfarer Gemini | Agni | B | Quantum Drive | 19.0 | 36 | 527.8 | 586 |
+| 113 | MISC Starfarer Gemini | Vesta | D | Quantum Drive | 19.0 | 36 | 527.8 | 479 |
+| 114 | MISC Starfarer Gemini | Kama | C | Quantum Drive | 19.0 | 36 | 527.8 | 532 |
+| 115 | Tiburon | Agni | B | Quantum Drive | 19.0 | 36 | 527.8 | 586 |
+| 116 | Tiburon | Vesta | D | Quantum Drive | 19.0 | 36 | 527.8 | 479 |
+| 117 | Tiburon | Kama | C | Quantum Drive | 19.0 | 36 | 527.8 | 532 |
 | 118 | Drake Caterpillar | Agni | B | Quantum Drive | 18.8 | 36 | 522.2 | 586 |
 | 119 | Drake Caterpillar | Vesta | D | Quantum Drive | 18.8 | 36 | 522.2 | 479 |
 | 120 | Drake Caterpillar | Kama | C | Quantum Drive | 18.8 | 36 | 522.2 | 532 |
 | 121 | RSI Perseus | Pontes ★ | C | Quantum Drive | 19.8 | 38 | 521.1 | 392 |
-| 122 | RSI Perseus | TS-2 | A | Quantum Drive | 19.8 | 38 | 521.1 | 510 |
+| 122 | RSI Perseus | TS2 | A | Quantum Drive | 19.8 | 38 | 521.1 | 510 |
 | 123 | RSI Perseus | Balandin | B | Quantum Drive | 19.8 | 38 | 521.1 | 431 |
 | 124 | RSI Perseus | Drifter | D | Quantum Drive | 19.8 | 39 | 507.7 | 414 |
 | 125 | RSI Perseus | Ranger | B | Quantum Drive | 19.8 | 39 | 507.7 | 506 |
@@ -2413,45 +2413,45 @@ When neither source provides the raw QuantumFuel value, `quantum_fuel_requiremen
 | 130 | RSI Perseus | Metis | C | Quantum Drive | 19.8 | 39 | 507.7 | 484 |
 | 131 | RSI Perseus | Wanderer | C | Quantum Drive | 19.8 | 39 | 507.7 | 460 |
 | 132 | RSI Perseus | Impulse | B | Quantum Drive | 19.8 | 39 | 507.7 | 559 |
-| 133 | Aegis Tiburon | Pontes ★ | C | Quantum Drive | 19.0 | 38 | 500.0 | 392 |
-| 134 | Aegis Tiburon | TS-2 | A | Quantum Drive | 19.0 | 38 | 500.0 | 510 |
-| 135 | Aegis Tiburon | Balandin | B | Quantum Drive | 19.0 | 38 | 500.0 | 431 |
-| 136 | MISC Starfarer | Pontes | C | Quantum Drive | 19.0 | 38 | 500.0 | 392 |
-| 137 | MISC Starfarer | TS-2 | A | Quantum Drive | 19.0 | 38 | 500.0 | 510 |
-| 138 | MISC Starfarer | Balandin | B | Quantum Drive | 19.0 | 38 | 500.0 | 431 |
-| 139 | MISC Starfarer Gemini | Pontes ★ | C | Quantum Drive | 19.0 | 38 | 500.0 | 392 |
-| 140 | MISC Starfarer Gemini | TS-2 | A | Quantum Drive | 19.0 | 38 | 500.0 | 510 |
-| 141 | MISC Starfarer Gemini | Balandin | B | Quantum Drive | 19.0 | 38 | 500.0 | 431 |
+| 133 | MISC Starfarer | Pontes | C | Quantum Drive | 19.0 | 38 | 500.0 | 392 |
+| 134 | MISC Starfarer | TS2 | A | Quantum Drive | 19.0 | 38 | 500.0 | 510 |
+| 135 | MISC Starfarer | Balandin | B | Quantum Drive | 19.0 | 38 | 500.0 | 431 |
+| 136 | MISC Starfarer Gemini | Pontes ★ | C | Quantum Drive | 19.0 | 38 | 500.0 | 392 |
+| 137 | MISC Starfarer Gemini | TS2 | A | Quantum Drive | 19.0 | 38 | 500.0 | 510 |
+| 138 | MISC Starfarer Gemini | Balandin | B | Quantum Drive | 19.0 | 38 | 500.0 | 431 |
+| 139 | Tiburon | Pontes ★ | C | Quantum Drive | 19.0 | 38 | 500.0 | 392 |
+| 140 | Tiburon | TS2 | A | Quantum Drive | 19.0 | 38 | 500.0 | 510 |
+| 141 | Tiburon | Balandin | B | Quantum Drive | 19.0 | 38 | 500.0 | 431 |
 | 142 | Drake Caterpillar | Pontes ★ | C | Quantum Drive | 18.8 | 38 | 494.7 | 392 |
-| 143 | Drake Caterpillar | TS-2 | A | Quantum Drive | 18.8 | 38 | 494.7 | 510 |
+| 143 | Drake Caterpillar | TS2 | A | Quantum Drive | 18.8 | 38 | 494.7 | 510 |
 | 144 | Drake Caterpillar | Balandin | B | Quantum Drive | 18.8 | 38 | 494.7 | 431 |
-| 145 | Aegis Tiburon | Drifter | D | Quantum Drive | 19.0 | 39 | 487.2 | 414 |
-| 146 | Aegis Tiburon | Ranger | B | Quantum Drive | 19.0 | 39 | 487.2 | 506 |
-| 147 | Aegis Tiburon | Erebos | A | Quantum Drive | 19.0 | 39 | 487.2 | 629 |
-| 148 | Aegis Tiburon | Fissure | C | Quantum Drive | 19.0 | 39 | 487.2 | 508 |
-| 149 | Aegis Tiburon | Tyche | B | Quantum Drive | 19.0 | 39 | 487.2 | 532 |
-| 150 | Aegis Tiburon | Echo | D | Quantum Drive | 19.0 | 39 | 487.2 | 457 |
-| 151 | Aegis Tiburon | Metis | C | Quantum Drive | 19.0 | 39 | 487.2 | 484 |
-| 152 | Aegis Tiburon | Wanderer | C | Quantum Drive | 19.0 | 39 | 487.2 | 460 |
-| 153 | Aegis Tiburon | Impulse | B | Quantum Drive | 19.0 | 39 | 487.2 | 559 |
-| 154 | MISC Starfarer | Drifter | D | Quantum Drive | 19.0 | 39 | 487.2 | 414 |
-| 155 | MISC Starfarer | Ranger | B | Quantum Drive | 19.0 | 39 | 487.2 | 506 |
-| 156 | MISC Starfarer | Erebos | A | Quantum Drive | 19.0 | 39 | 487.2 | 629 |
-| 157 | MISC Starfarer | Fissure | C | Quantum Drive | 19.0 | 39 | 487.2 | 508 |
-| 158 | MISC Starfarer | Tyche | B | Quantum Drive | 19.0 | 39 | 487.2 | 532 |
-| 159 | MISC Starfarer | Echo | D | Quantum Drive | 19.0 | 39 | 487.2 | 457 |
-| 160 | MISC Starfarer | Metis | C | Quantum Drive | 19.0 | 39 | 487.2 | 484 |
-| 161 | MISC Starfarer | Wanderer | C | Quantum Drive | 19.0 | 39 | 487.2 | 460 |
-| 162 | MISC Starfarer | Impulse | B | Quantum Drive | 19.0 | 39 | 487.2 | 559 |
-| 163 | MISC Starfarer Gemini | Drifter | D | Quantum Drive | 19.0 | 39 | 487.2 | 414 |
-| 164 | MISC Starfarer Gemini | Ranger | B | Quantum Drive | 19.0 | 39 | 487.2 | 506 |
-| 165 | MISC Starfarer Gemini | Erebos | A | Quantum Drive | 19.0 | 39 | 487.2 | 629 |
-| 166 | MISC Starfarer Gemini | Fissure | C | Quantum Drive | 19.0 | 39 | 487.2 | 508 |
-| 167 | MISC Starfarer Gemini | Tyche | B | Quantum Drive | 19.0 | 39 | 487.2 | 532 |
-| 168 | MISC Starfarer Gemini | Echo | D | Quantum Drive | 19.0 | 39 | 487.2 | 457 |
-| 169 | MISC Starfarer Gemini | Metis | C | Quantum Drive | 19.0 | 39 | 487.2 | 484 |
-| 170 | MISC Starfarer Gemini | Wanderer | C | Quantum Drive | 19.0 | 39 | 487.2 | 460 |
-| 171 | MISC Starfarer Gemini | Impulse | B | Quantum Drive | 19.0 | 39 | 487.2 | 559 |
+| 145 | MISC Starfarer | Drifter | D | Quantum Drive | 19.0 | 39 | 487.2 | 414 |
+| 146 | MISC Starfarer | Ranger | B | Quantum Drive | 19.0 | 39 | 487.2 | 506 |
+| 147 | MISC Starfarer | Erebos | A | Quantum Drive | 19.0 | 39 | 487.2 | 629 |
+| 148 | MISC Starfarer | Fissure | C | Quantum Drive | 19.0 | 39 | 487.2 | 508 |
+| 149 | MISC Starfarer | Tyche | B | Quantum Drive | 19.0 | 39 | 487.2 | 532 |
+| 150 | MISC Starfarer | Echo | D | Quantum Drive | 19.0 | 39 | 487.2 | 457 |
+| 151 | MISC Starfarer | Metis | C | Quantum Drive | 19.0 | 39 | 487.2 | 484 |
+| 152 | MISC Starfarer | Wanderer | C | Quantum Drive | 19.0 | 39 | 487.2 | 460 |
+| 153 | MISC Starfarer | Impulse | B | Quantum Drive | 19.0 | 39 | 487.2 | 559 |
+| 154 | MISC Starfarer Gemini | Drifter | D | Quantum Drive | 19.0 | 39 | 487.2 | 414 |
+| 155 | MISC Starfarer Gemini | Ranger | B | Quantum Drive | 19.0 | 39 | 487.2 | 506 |
+| 156 | MISC Starfarer Gemini | Erebos | A | Quantum Drive | 19.0 | 39 | 487.2 | 629 |
+| 157 | MISC Starfarer Gemini | Fissure | C | Quantum Drive | 19.0 | 39 | 487.2 | 508 |
+| 158 | MISC Starfarer Gemini | Tyche | B | Quantum Drive | 19.0 | 39 | 487.2 | 532 |
+| 159 | MISC Starfarer Gemini | Echo | D | Quantum Drive | 19.0 | 39 | 487.2 | 457 |
+| 160 | MISC Starfarer Gemini | Metis | C | Quantum Drive | 19.0 | 39 | 487.2 | 484 |
+| 161 | MISC Starfarer Gemini | Wanderer | C | Quantum Drive | 19.0 | 39 | 487.2 | 460 |
+| 162 | MISC Starfarer Gemini | Impulse | B | Quantum Drive | 19.0 | 39 | 487.2 | 559 |
+| 163 | Tiburon | Drifter | D | Quantum Drive | 19.0 | 39 | 487.2 | 414 |
+| 164 | Tiburon | Ranger | B | Quantum Drive | 19.0 | 39 | 487.2 | 506 |
+| 165 | Tiburon | Erebos | A | Quantum Drive | 19.0 | 39 | 487.2 | 629 |
+| 166 | Tiburon | Fissure | C | Quantum Drive | 19.0 | 39 | 487.2 | 508 |
+| 167 | Tiburon | Tyche | B | Quantum Drive | 19.0 | 39 | 487.2 | 532 |
+| 168 | Tiburon | Echo | D | Quantum Drive | 19.0 | 39 | 487.2 | 457 |
+| 169 | Tiburon | Metis | C | Quantum Drive | 19.0 | 39 | 487.2 | 484 |
+| 170 | Tiburon | Wanderer | C | Quantum Drive | 19.0 | 39 | 487.2 | 460 |
+| 171 | Tiburon | Impulse | B | Quantum Drive | 19.0 | 39 | 487.2 | 559 |
 | 172 | Drake Caterpillar | Drifter | D | Quantum Drive | 18.8 | 39 | 482.1 | 414 |
 | 173 | Drake Caterpillar | Ranger | B | Quantum Drive | 18.8 | 39 | 482.1 | 506 |
 | 174 | Drake Caterpillar | Erebos | A | Quantum Drive | 18.8 | 39 | 482.1 | 629 |

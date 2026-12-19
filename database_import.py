@@ -55,6 +55,14 @@ class _JsonStream:
 
     def read_value(self):
         self.skip_whitespace()
+        if self.position < len(self.buffer) and self.buffer[self.position] in "-0123456789":
+            while True:
+                end = self.position
+                while end < len(self.buffer) and self.buffer[end] in "0123456789+-.eE":
+                    end += 1
+                if end < len(self.buffer) or self.eof:
+                    break
+                self._fill()
         while True:
             try:
                 value, end = self.decoder.raw_decode(self.buffer, self.position)
@@ -255,6 +263,7 @@ def _ship_record(record, allow_partial=False):
         "class_name": _record_class(record),
         "uuid": record.get("record_id"),
         "game_name_token": vehicle.get("vehicleName"),
+        "english_name": record.get("english_name"),
         "stock_drive": stock_drive,
         "tank_refs": tank_refs,
     }
@@ -273,6 +282,26 @@ def _drive_name(class_name):
     if name.casefold() == "mauler":
         return "Mauler Quantum Drive"
     return name or class_name
+
+
+def _export_name(value):
+    if not isinstance(value, str):
+        return None
+    value = value.strip()
+    if not value or value.casefold() == "unknown" or value.casefold().startswith(
+            ("@", "vehicle name", "vehicle_name")):
+        return None
+    return value
+
+
+def _drive_class(record):
+    value = _export_name(record.get("item_class"))
+    if value:
+        return value
+    for entry in record.get("description_data") or []:
+        if isinstance(entry, dict) and entry.get("name") == "Class":
+            return _export_name(entry.get("value"))
+    return None
 
 
 def _jump_mode(params, mode_type):
@@ -354,11 +383,11 @@ def _drive_record(record, cached, allow_partial=False):
     result.update(
         uuid=uuid,
         class_name=class_name,
-        name=(cached or {}).get("name") or _drive_name(class_name),
+        name=_export_name(record.get("english_name")) or (cached or {}).get("name") or _drive_name(class_name),
         size=attach_def.get("Size"),
         grade=(cached or {}).get("grade") or GRADE_LABELS.get(attach_def.get("Grade"), "Unknown"),
     )
-    result.setdefault("class", "Unknown")
+    result["class"] = _drive_class(record) or result.get("class") or "Unknown"
     result.setdefault("classification_label", "Quantum Drive")
 
     quantum = copy.deepcopy(result.get("quantum_drive") or {})
@@ -567,7 +596,8 @@ def _normalise_ship(ship, drive, tank_capacity, exact, aliases, prices_by_name,
                     flight_characteristics):
     cached = _cached_ship(ship["class_name"], exact, aliases, prices_by_name)
     game_name = (
-        SHIP_NAME_OVERRIDES.get(ship["class_name"])
+        _ship_export_name(ship)
+        or SHIP_NAME_OVERRIDES.get(ship["class_name"])
         or cached.get("game_name")
         or _fallback_ship_name(ship.get("game_name_token"), ship["class_name"])
     )
@@ -605,12 +635,21 @@ def _normalise_ship(ship, drive, tank_capacity, exact, aliases, prices_by_name,
     }
 
 
+def _ship_export_name(ship):
+    name = _export_name(ship.get("english_name"))
+    generated = _fallback_ship_name(ship.get("game_name_token"), ship["class_name"])
+    if name and name.casefold() == generated.casefold() and ship["class_name"] not in SHIP_NAME_OVERRIDES:
+        return None
+    return name
+
+
 def _fresh_ship(ship, drive, tank_capacity, flight_characteristics):
     characteristics = flight_characteristics.get(ship["class_name"].casefold()) or {}
+    name = _ship_export_name(ship)
     return {
         "uuid": ship["uuid"], "class_name": ship["class_name"],
-        "game_name": _fallback_ship_name(ship.get("game_name_token"), ship["class_name"]),
-        "_generated_name": ship["class_name"] not in SHIP_NAME_OVERRIDES,
+        "game_name": name or _fallback_ship_name(ship.get("game_name_token"), ship["class_name"]),
+        "_generated_name": not name and ship["class_name"] not in SHIP_NAME_OVERRIDES,
         "is_spaceship": True,
         "ports": [{"equipped_item": {
             "type": "QuantumDrive", "uuid": drive["uuid"],
@@ -648,7 +687,7 @@ def import_database(database_path, output_dir, cache_root, fresh_only=False):
             )
             if drive:
                 if fresh_only:
-                    drive["_generated_name"] = True
+                    drive["_generated_name"] = not bool(_export_name(record.get("english_name")))
                 drives[_record_class(record).casefold()] = drive
         elif array == "quantum_fuel_tanks":
             tank = _tank_record(record)
